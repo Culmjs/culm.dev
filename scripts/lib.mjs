@@ -132,3 +132,100 @@ export const withIds = (root, prefix) => {
 }
 export const count = (n) => 1 + (n.children || []).reduce((a, c) => a + count(c), 0)
 export const depth = (n) => 1 + Math.max(0, ...(n.children || []).map(depth))
+
+// ---------------------------------------------------------------- the shared vocabulary of every page
+// One object per text style: nodes that share a style share a class, which keeps a page inside Culm's 16,000-byte CSS ceiling.
+export const T = {
+  small: { size: 13, color: C.mute },
+  note: { size: 15, lineHeight: 1.5, color: C.mute },
+  body: { size: 15, lineHeight: 1.5 },
+  strong: { size: 17, weight: 700 },
+  key: { size: 15, weight: 700, color: C.amber },
+  val: { size: 15, weight: 700, nowrap: true },
+  valMute: { size: 15, color: C.mute, nowrap: true },
+  mult: { size: 26, weight: 800, letterSpacing: -0.02, color: C.amber, nowrap: true },
+  codeText: { font: MONO, size: 13.5, lineHeight: 1.7, nowrap: true, margin: [0, 0, 0, 0] },
+  kicker: { font: MONO, size: 13, color: C.amber, letterSpacing: 0.04 },
+  tile: { size: 24, weight: 800, lineHeight: 1.1, letterSpacing: -0.02 },
+  stepT: { size: 18, weight: 700, lineHeight: 1.25 },
+  stepCode: { font: MONO, size: 13, color: C.amber },
+  stepTag: { font: MONO, size: 12, color: C.mute },
+  stepTagOn: { font: MONO, size: 12, color: C.bg },
+  stepTOn: { size: 18, weight: 700, lineHeight: 1.25, color: C.bg },
+  stepNoteOn: { size: 15, lineHeight: 1.5, color: C.bg },
+  stat: { size: 72, weight: 800, letterSpacing: -0.045, lineHeight: 0.9, color: C.amber, nowrap: true, fluidSize: { min: 40, max: 72 } },
+  statMute: { size: 72, weight: 800, letterSpacing: -0.045, lineHeight: 0.9, color: C.mute, nowrap: true, fluidSize: { min: 40, max: 72 } },
+  big: { size: 32, weight: 600, lineHeight: 1.2 },
+}
+export const DOCS = process.env.CULM_DOCS_URL ?? 'https://docs.culm.dev'
+export const REC = GH + '/blob/main/docs/'
+export const LINE = { width: 1, color: C.line }
+export const PAD = [72, PADX, 72, PADX]
+export const ROWPAD = [16, PADX, 16, PADX]
+export const NOLEFT = { borderLeft: { width: 0, color: C.line } }
+
+/** Two equal cells side by side that stack on a phone. */
+export const twoUp = (a, b, base = {}) => row([a, b], { width: 'fill', align: 'stretch', ...base }, { phone: { direction: 'column' } })
+export const half = (children, base = {}, x = {}) => col(children, base, { ...x, slot: { grow: 1, basis: pct(50) } })
+export const padded = (children, base = {}, x = {}) => half(children, { padding: PAD, gap: 28, justify: 'center', align: 'start', ...base }, x)
+export const headPair = (title, text) => twoUp(half([h2(title)]), half([lead(text)]), { gap: 40 })
+export const paneLabel = (t) => tx('p', t, { ...T.small, padding: ROWPAD, borderBottom: LINE, width: 'fill' })
+// Culm stacks a row on a phone unless its phone layer says otherwise; these stay side by side.
+export const hrow = (children, base = {}, x = {}) => row(children, base, { ...x, phone: { direction: 'row', ...(x.phone || {}) } })
+export const kicker = (t) => tx('p', t, T.kicker)
+/** A term in amber beside what it means: the site's ledger row. */
+export const spec = (name, what) => row([tx('p', name, { ...T.key, width: px(150) }), tx('p', what, T.body, { slot: { grow: 1 } })], { gap: 14, padding: [16, 0, 16, 0], borderTop: LINE, width: 'fill', align: 'baseline' })
+export const specs = (rows) => col(rows.map(([a, b]) => spec(a, b)), { width: 'fill', borderBottom: LINE })
+
+/** The display heading of a page: the biggest type on the site. */
+export const display = (t, x = {}) =>
+  tx('h1', t, { size: 168, weight: 800, lineHeight: 0.9, letterSpacing: -0.05, balance: true, fluidSize: { min: 50, max: 168 } }, x)
+export const h2big = (t, x = {}) =>
+  tx('h2', t, { size: 112, weight: 800, lineHeight: 0.92, letterSpacing: -0.045, balance: true, fluidSize: { min: 44, max: 112 } }, x)
+
+/**
+ * A data flow as swimlanes: a lane per actor, one step per row, read top to bottom.
+ * At 1280 the lanes stand side by side with their names on top; at 834 and 390 the steps stack on one spine, each card naming its lane and stepping in by lane.
+ * `lanes` is [[name, sub], ...]; a step is [lane, title, note?, code?, kind?], kind 'agent' (amber frame) or 'out' (amber card).
+ */
+export const flow = (lanes, steps) => {
+  const n = lanes.length
+  const basis = pct(Math.floor(10000 / n) / 100)
+  const cell = { borderLeft: LINE, padding: [8, 12, 8, 12] }
+  const head = row(
+    lanes.map(([name, sub]) => col([tx('p', name, T.strong), tx('p', sub, T.small)], { ...cell, padding: [16, 12, 16, 12], gap: 2 }, { slot: { basis } })),
+    { width: 'fill', borderBottom: LINE, align: 'stretch' },
+    { hide: { tablet: true, phone: true } },
+  )
+  const card = ([lane, title, note, codeText, kind], i) => {
+    const on = kind === 'out'
+    const num = String(i + 1).padStart(2, '0')
+    return col(
+      [
+        tx('p', [{ text: num + '  ', style: { color: on ? C.bg : C.amber } }, { text: lanes[lane][0] }], on ? T.stepTagOn : T.stepTag),
+        tx('p', title, on ? T.stepTOn : T.stepT),
+        note ? tx('p', note, on ? T.stepNoteOn : T.note) : null,
+        codeText ? tx('p', codeText, on ? T.stepTagOn : T.stepCode) : null,
+      ],
+      on
+        ? { bg: C.amber, padding: [14, 16, 14, 16], gap: 6, width: 'fill' }
+        : { bg: C.inset, border: kind === 'agent' ? { width: 2, color: C.amber } : LINE, padding: [14, 16, 14, 16], gap: 6, width: 'fill' },
+    )
+  }
+  const rows = steps.map((s, i) =>
+    row(
+      lanes.map((_, j) =>
+        j === s[0]
+          ? col([card(s, i)], cell, { slot: { basis }, tablet: { padding: [8, 0, 8, 12 + 20 * j] } })
+          : box([], cell, { slot: { basis }, hide: { tablet: true, phone: true } }),
+      ),
+      { width: 'fill', align: 'stretch' },
+      { tablet: { direction: 'column' } },
+    ),
+  )
+  return col([head, ...rows], { width: 'fill', borderRight: LINE, borderBottom: LINE }, { tablet: { borderRight: { width: 0, color: C.line } } })
+}
+
+/** The one sentence every page with an agent-led flow carries. */
+export const modelNote = () =>
+  tx('p', 'Culm calls no model. The product, or the person\'s agent host, calls it. "An agent such as Claude Opus" names a role in these diagrams: the flows are exercised by tests with scripted callers, and nothing here was measured with Claude Opus.', { ...T.note, maxWidth: px(760) }, { slot: { align: 'start' } })

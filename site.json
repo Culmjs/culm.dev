@@ -145,6 +145,12 @@
   ],
   "pages": [
     "home.json",
+    "agents.json",
+    "webmcp.json",
+    "generative-ui.json",
+    "reading.json",
+    "motion.json",
+    "trust.json",
     "compare.json"
   ],
   "header": {
@@ -179,6 +185,7 @@
             "align": "center",
             "justify": "between",
             "gap": 14,
+            "wrap": true,
             "padding": [
               14,
               {
@@ -201,8 +208,7 @@
             }
           },
           "phone": {
-            "direction": "row",
-            "wrap": true
+            "direction": "row"
           }
         },
         "children": [
@@ -244,12 +250,12 @@
             "style": {
               "base": {
                 "align": "center",
-                "gap": 28
+                "gap": 24,
+                "wrap": true
               },
               "phone": {
                 "direction": "row",
-                "gap": 12,
-                "wrap": true
+                "gap": 12
               }
             },
             "children": [
@@ -282,9 +288,9 @@
                   "level": "p",
                   "runs": [
                     {
-                      "text": "Docs",
+                      "text": "WebMCP",
                       "link": {
-                        "url": "https://docs.culm.dev"
+                        "page": "/webmcp"
                       },
                       "style": {
                         "color": "#ADA897"
@@ -298,6 +304,29 @@
                   }
                 },
                 "id": "hd4"
+              },
+              {
+                "kind": "text",
+                "props": {
+                  "level": "p",
+                  "runs": [
+                    {
+                      "text": "Generative UI",
+                      "link": {
+                        "page": "/generative-ui"
+                      },
+                      "style": {
+                        "color": "#ADA897"
+                      }
+                    }
+                  ]
+                },
+                "style": {
+                  "base": {
+                    "size": 15
+                  }
+                },
+                "id": "hd5"
               },
               {
                 "kind": "text",
@@ -320,7 +349,30 @@
                     "size": 15
                   }
                 },
-                "id": "hd5"
+                "id": "hd6"
+              },
+              {
+                "kind": "text",
+                "props": {
+                  "level": "p",
+                  "runs": [
+                    {
+                      "text": "Docs",
+                      "link": {
+                        "url": "https://docs.culm.dev"
+                      },
+                      "style": {
+                        "color": "#ADA897"
+                      }
+                    }
+                  ]
+                },
+                "style": {
+                  "base": {
+                    "size": 15
+                  }
+                },
+                "id": "hd7"
               },
               {
                 "kind": "text",
@@ -343,7 +395,7 @@
                     "size": 15
                   }
                 },
-                "id": "hd6"
+                "id": "hd8"
               }
             ],
             "id": "hd2"
@@ -385,6 +437,7 @@
             "align": "center",
             "justify": "between",
             "gap": 14,
+            "wrap": true,
             "padding": [
               14,
               {
@@ -407,8 +460,7 @@
             }
           },
           "phone": {
-            "direction": "row",
-            "wrap": true
+            "direction": "row"
           }
         },
         "children": [
@@ -438,12 +490,12 @@
             "style": {
               "base": {
                 "align": "center",
-                "gap": 28
+                "gap": 24,
+                "wrap": true
               },
               "phone": {
                 "direction": "row",
-                "gap": 12,
-                "wrap": true
+                "gap": 12
               }
             },
             "children": [
@@ -453,9 +505,9 @@
                   "level": "p",
                   "runs": [
                     {
-                      "text": "Docs",
+                      "text": "Authoring",
                       "link": {
-                        "url": "https://docs.culm.dev"
+                        "page": "/agents"
                       },
                       "style": {
                         "color": "#ADA897"
@@ -469,6 +521,121 @@
                   }
                 },
                 "id": "ft3"
+              },
+              {
+                "kind": "text",
+                "props": {
+                  "level": "p",
+                  "runs": [
+                    {
+                      "text": "WebMCP",
+                      "link": {
+                        "page": "/webmcp"
+                      },
+                      "style": {
+                        "color": "#ADA897"
+                      }
+                    }
+                  ]
+                },
+                "style": {
+                  "base": {
+                    "size": 15
+                  }
+                },
+                "id": "ft4"
+              },
+              {
+                "kind": "text",
+                "props": {
+                  "level": "p",
+                  "runs": [
+                    {
+                      "text": "Generative UI",
+                      "link": {
+                        "page": "/generative-ui"
+                      },
+                      "style": {
+                        "color": "#ADA897"
+                      }
+                    }
+                  ]
+                },
+                "style": {
+                  "base": {
+                    "size": 15
+                  }
+                },
+                "id": "ft5"
+              },
+              {
+                "kind": "text",
+                "props": {
+                  "level": "p",
+                  "runs": [
+                    {
+                      "text": "Reading",
+                      "link": {
+                        "page": "/reading"
+                      },
+                      "style": {
+                        "color": "#ADA897"
+                      }
+                    }
+                  ]
+                },
+                "style": {
+                  "base": {
+                    "size": 15
+                  }
+                },
+                "id": "ft6"
+              },
+              {
+                "kind": "text",
+                "props": {
+                  "level": "p",
+                  "runs": [
+                    {
+                      "text": "Motion",
+                      "link": {
+                        "page": "/motion"
+                      },
+                      "style": {
+                        "color": "#ADA897"
+                      }
+                    }
+                  ]
+                },
+                "style": {
+                  "base": {
+                    "size": 15
+                  }
+                },
+                "id": "ft7"
+              },
+              {
+                "kind": "text",
+                "props": {
+                  "level": "p",
+                  "runs": [
+                    {
+                      "text": "Trust",
+                      "link": {
+                        "page": "/trust"
+                      },
+                      "style": {
+                        "color": "#ADA897"
+                      }
+                    }
+                  ]
+                },
+                "style": {
+                  "base": {
+                    "size": 15
+                  }
+                },
+                "id": "ft8"
               },
               {
                 "kind": "text",
@@ -491,7 +658,7 @@
                     "size": 15
                   }
                 },
-                "id": "ft4"
+                "id": "ft9"
               },
               {
                 "kind": "text",
@@ -499,9 +666,9 @@
                   "level": "p",
                   "runs": [
                     {
-                      "text": "MCP reference",
+                      "text": "Docs",
                       "link": {
-                        "url": "https://docs.culm.dev/mcp-server"
+                        "url": "https://docs.culm.dev"
                       },
                       "style": {
                         "color": "#ADA897"
@@ -514,7 +681,7 @@
                     "size": 15
                   }
                 },
-                "id": "ft5"
+                "id": "fta"
               },
               {
                 "kind": "text",
@@ -537,7 +704,7 @@
                     "size": 15
                   }
                 },
-                "id": "ft6"
+                "id": "ftb"
               }
             ],
             "id": "ft2"

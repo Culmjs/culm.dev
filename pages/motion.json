@@ -1,0 +1,3473 @@
+{
+  "$schema": "../culm.schema.json",
+  "id": "motion",
+  "title": "Motion, GPU and graphics · Culm",
+  "slug": "/motion",
+  "on": true,
+  "inMenu": false,
+  "inFooter": false,
+  "icon": "",
+  "root": {
+    "kind": "column",
+    "style": {
+      "base": {
+        "width": "fill",
+        "bg": "#262626",
+        "color": "#FFF9DF",
+        "align": "center"
+      }
+    },
+    "children": [
+      {
+        "kind": "column",
+        "slot": {
+          "align": "center"
+        },
+        "style": {
+          "base": {
+            "width": "fill",
+            "maxWidth": {
+              "n": 1200,
+              "unit": "px"
+            },
+            "borderLeft": {
+              "width": 1,
+              "color": "#3F3E39"
+            },
+            "borderRight": {
+              "width": 1,
+              "color": "#3F3E39"
+            }
+          }
+        },
+        "children": [
+          {
+            "kind": "column",
+            "props": {
+              "as": "section"
+            },
+            "style": {
+              "base": {
+                "width": "fill",
+                "padding": [
+                  96,
+                  {
+                    "n": 4,
+                    "unit": "%"
+                  },
+                  80,
+                  {
+                    "n": 4,
+                    "unit": "%"
+                  }
+                ],
+                "borderBottom": {
+                  "width": 1,
+                  "color": "#3F3E39"
+                },
+                "gap": 32
+              }
+            },
+            "children": [
+              {
+                "kind": "text",
+                "props": {
+                  "level": "p",
+                  "runs": [
+                    {
+                      "text": "05 / Motion, GPU, graphics"
+                    }
+                  ]
+                },
+                "style": {
+                  "base": {
+                    "font": "sys:mono",
+                    "size": 13,
+                    "color": "#FF9400",
+                    "letterSpacing": 0.04
+                  }
+                },
+                "id": "p5n3"
+              },
+              {
+                "kind": "text",
+                "props": {
+                  "level": "h1",
+                  "runs": [
+                    {
+                      "text": "Motion is a field on the node."
+                    }
+                  ]
+                },
+                "style": {
+                  "base": {
+                    "size": 168,
+                    "weight": 800,
+                    "lineHeight": 0.9,
+                    "letterSpacing": -0.05,
+                    "balance": true,
+                    "fluidSize": {
+                      "min": 50,
+                      "max": 168
+                    }
+                  }
+                },
+                "id": "p5n4"
+              },
+              {
+                "kind": "text",
+                "slot": {
+                  "align": "start"
+                },
+                "props": {
+                  "level": "p",
+                  "runs": [
+                    {
+                      "text": "Entrances, scroll tracks, pins, split text and pointer effects are checked steps on the node. CSS-only effects ship no timeline script, and every page still reads with JavaScript off and with reduced motion on."
+                    }
+                  ]
+                },
+                "style": {
+                  "base": {
+                    "size": 18,
+                    "lineHeight": 1.5,
+                    "color": "#ADA897",
+                    "maxWidth": {
+                      "n": 760,
+                      "unit": "px"
+                    }
+                  }
+                },
+                "id": "p5n5"
+              }
+            ],
+            "id": "p5n2"
+          },
+          {
+            "kind": "column",
+            "props": {
+              "as": "section"
+            },
+            "style": {
+              "base": {
+                "width": "fill",
+                "padding": [
+                  72,
+                  {
+                    "n": 4,
+                    "unit": "%"
+                  },
+                  72,
+                  {
+                    "n": 4,
+                    "unit": "%"
+                  }
+                ],
+                "borderBottom": {
+                  "width": 1,
+                  "color": "#3F3E39"
+                },
+                "gap": 40
+              }
+            },
+            "children": [
+              {
+                "kind": "row",
+                "style": {
+                  "base": {
+                    "width": "fill",
+                    "align": "stretch",
+                    "gap": 40
+                  },
+                  "phone": {
+                    "direction": "column"
+                  }
+                },
+                "children": [
+                  {
+                    "kind": "column",
+                    "slot": {
+                      "grow": 1,
+                      "basis": {
+                        "n": 50,
+                        "unit": "%"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "h2",
+                          "runs": [
+                            {
+                              "text": "A native scroll effect, in bytes."
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 50,
+                            "weight": 800,
+                            "lineHeight": 1.02,
+                            "letterSpacing": -0.03,
+                            "balance": true,
+                            "fluidSize": {
+                              "min": 32,
+                              "max": 50
+                            }
+                          }
+                        },
+                        "id": "p5n9"
+                      }
+                    ],
+                    "id": "p5n8"
+                  },
+                  {
+                    "kind": "column",
+                    "slot": {
+                      "grow": 1,
+                      "basis": {
+                        "n": 50,
+                        "unit": "%"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "slot": {
+                          "align": "start"
+                        },
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "The motion engine against GSAP 3.15.1 and ScrollTrigger on controlled scenes, median of five cold Chromium runs, recorded 2026-11-26."
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 18,
+                            "lineHeight": 1.5,
+                            "color": "#ADA897",
+                            "maxWidth": {
+                              "n": 560,
+                              "unit": "px"
+                            }
+                          }
+                        },
+                        "id": "p5nb"
+                      }
+                    ],
+                    "id": "p5na"
+                  }
+                ],
+                "id": "p5n7"
+              },
+              {
+                "kind": "grid",
+                "props": {
+                  "cols": 2,
+                  "tabletCols": 2,
+                  "phoneCols": 1
+                },
+                "style": {
+                  "base": {
+                    "width": "fill",
+                    "borderRight": {
+                      "width": 1,
+                      "color": "#3F3E39"
+                    },
+                    "borderBottom": {
+                      "width": 1,
+                      "color": "#3F3E39"
+                    },
+                    "gap": 0
+                  }
+                },
+                "children": [
+                  {
+                    "kind": "column",
+                    "style": {
+                      "base": {
+                        "gap": 10,
+                        "padding": [
+                          32,
+                          20,
+                          32,
+                          20
+                        ],
+                        "borderLeft": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        }
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "304 B"
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 72,
+                            "weight": 800,
+                            "letterSpacing": -0.045,
+                            "lineHeight": 0.9,
+                            "color": "#FF9400",
+                            "nowrap": true,
+                            "fluidSize": {
+                              "min": 40,
+                              "max": 72
+                            }
+                          }
+                        },
+                        "id": "p5ne"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Culm, native CSS"
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 17,
+                            "weight": 700
+                          }
+                        },
+                        "id": "p5nf"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Script for a view() opacity scroll"
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 13,
+                            "color": "#ADA897"
+                          }
+                        },
+                        "id": "p5ng"
+                      }
+                    ],
+                    "id": "p5nd"
+                  },
+                  {
+                    "kind": "column",
+                    "style": {
+                      "base": {
+                        "gap": 10,
+                        "padding": [
+                          32,
+                          20,
+                          32,
+                          20
+                        ],
+                        "borderLeft": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        }
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "118,275 B"
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 72,
+                            "weight": 800,
+                            "letterSpacing": -0.045,
+                            "lineHeight": 0.9,
+                            "color": "#ADA897",
+                            "nowrap": true,
+                            "fluidSize": {
+                              "min": 40,
+                              "max": 72
+                            }
+                          }
+                        },
+                        "id": "p5ni"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "GSAP + ScrollTrigger"
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 17,
+                            "weight": 700
+                          }
+                        },
+                        "id": "p5nj"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Script for the same scene"
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 13,
+                            "color": "#ADA897"
+                          }
+                        },
+                        "id": "p5nk"
+                      }
+                    ],
+                    "id": "p5nh"
+                  }
+                ],
+                "id": "p5nc"
+              },
+              {
+                "kind": "column",
+                "style": {
+                  "base": {
+                    "gap": 8,
+                    "padding": [
+                      24,
+                      24,
+                      24,
+                      24
+                    ],
+                    "border": {
+                      "width": 1,
+                      "color": "#3F3E39"
+                    },
+                    "bg": "#1D1D1C",
+                    "width": "fill"
+                  }
+                },
+                "children": [
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "Where GSAP leads"
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 15,
+                        "weight": 700,
+                        "color": "#FF9400"
+                      }
+                    },
+                    "id": "p5nm"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "On the masked-letter scene, the phone sweep script took 20.62 ms in Culm against 6.34 ms in GSAP. Every row, including that one, is on the comparison page."
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 15,
+                        "lineHeight": 1.5
+                      }
+                    },
+                    "id": "p5nn"
+                  }
+                ],
+                "id": "p5nl"
+              },
+              {
+                "kind": "row",
+                "style": {
+                  "base": {
+                    "gap": 28,
+                    "wrap": true,
+                    "align": "center"
+                  },
+                  "phone": {
+                    "direction": "row"
+                  }
+                },
+                "children": [
+                  {
+                    "kind": "button",
+                    "props": {
+                      "label": "Motion engine rows",
+                      "link": {
+                        "page": "/compare"
+                      }
+                    },
+                    "style": {
+                      "base": {
+                        "bg": "#FF9400",
+                        "color": "#262626",
+                        "radius": 0,
+                        "padding": [
+                          14,
+                          22,
+                          14,
+                          22
+                        ],
+                        "weight": 700,
+                        "size": 16
+                      }
+                    },
+                    "id": "p5np"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "Motion records",
+                          "link": {
+                            "url": "https://github.com/Culmjs/core/tree/main/docs/motion"
+                          },
+                          "style": {
+                            "color": "#FFF9DF"
+                          }
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 15
+                      }
+                    },
+                    "id": "p5nq"
+                  }
+                ],
+                "id": "p5no"
+              }
+            ],
+            "id": "p5n6"
+          },
+          {
+            "kind": "column",
+            "props": {
+              "as": "section"
+            },
+            "style": {
+              "base": {
+                "width": "fill",
+                "padding": [
+                  72,
+                  {
+                    "n": 4,
+                    "unit": "%"
+                  },
+                  72,
+                  {
+                    "n": 4,
+                    "unit": "%"
+                  }
+                ],
+                "borderBottom": {
+                  "width": 1,
+                  "color": "#3F3E39"
+                },
+                "gap": 40
+              }
+            },
+            "children": [
+              {
+                "kind": "row",
+                "style": {
+                  "base": {
+                    "width": "fill",
+                    "align": "stretch",
+                    "gap": 40
+                  },
+                  "phone": {
+                    "direction": "column"
+                  }
+                },
+                "children": [
+                  {
+                    "kind": "column",
+                    "slot": {
+                      "grow": 1,
+                      "basis": {
+                        "n": 50,
+                        "unit": "%"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "h2",
+                          "runs": [
+                            {
+                              "text": "Triggers and steps."
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 50,
+                            "weight": 800,
+                            "lineHeight": 1.02,
+                            "letterSpacing": -0.03,
+                            "balance": true,
+                            "fluidSize": {
+                              "min": 32,
+                              "max": 50
+                            }
+                          }
+                        },
+                        "id": "p5nu"
+                      }
+                    ],
+                    "id": "p5nt"
+                  },
+                  {
+                    "kind": "column",
+                    "slot": {
+                      "grow": 1,
+                      "basis": {
+                        "n": 50,
+                        "unit": "%"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "slot": {
+                          "align": "start"
+                        },
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "A motion is a trigger and either a registered effect or checked steps with matching from and to values."
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 18,
+                            "lineHeight": 1.5,
+                            "color": "#ADA897",
+                            "maxWidth": {
+                              "n": 560,
+                              "unit": "px"
+                            }
+                          }
+                        },
+                        "id": "p5nw"
+                      }
+                    ],
+                    "id": "p5nv"
+                  }
+                ],
+                "id": "p5ns"
+              },
+              {
+                "kind": "column",
+                "style": {
+                  "base": {
+                    "width": "fill",
+                    "borderBottom": {
+                      "width": 1,
+                      "color": "#3F3E39"
+                    }
+                  }
+                },
+                "children": [
+                  {
+                    "kind": "row",
+                    "style": {
+                      "base": {
+                        "gap": 14,
+                        "padding": [
+                          16,
+                          0,
+                          16,
+                          0
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "width": "fill",
+                        "align": "baseline"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Triggers"
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15,
+                            "weight": 700,
+                            "color": "#FF9400",
+                            "width": {
+                              "n": 150,
+                              "unit": "px"
+                            }
+                          }
+                        },
+                        "id": "p5nz"
+                      },
+                      {
+                        "kind": "text",
+                        "slot": {
+                          "grow": 1
+                        },
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "load, enter-view, hover, press, scroll and pointer-x."
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15,
+                            "lineHeight": 1.5
+                          }
+                        },
+                        "id": "p5n10"
+                      }
+                    ],
+                    "id": "p5ny"
+                  },
+                  {
+                    "kind": "row",
+                    "style": {
+                      "base": {
+                        "gap": 14,
+                        "padding": [
+                          16,
+                          0,
+                          16,
+                          0
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "width": "fill",
+                        "align": "baseline"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Targets"
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15,
+                            "weight": 700,
+                            "color": "#FF9400",
+                            "width": {
+                              "n": 150,
+                              "unit": "px"
+                            }
+                          }
+                        },
+                        "id": "p5n12"
+                      },
+                      {
+                        "kind": "text",
+                        "slot": {
+                          "grow": 1
+                        },
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "The node, its children, or its text split into lines, words or letters, with an optional mask. A stroked path can draw."
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15,
+                            "lineHeight": 1.5
+                          }
+                        },
+                        "id": "p5n13"
+                      }
+                    ],
+                    "id": "p5n11"
+                  },
+                  {
+                    "kind": "row",
+                    "style": {
+                      "base": {
+                        "gap": 14,
+                        "padding": [
+                          16,
+                          0,
+                          16,
+                          0
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "width": "fill",
+                        "align": "baseline"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Pins"
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15,
+                            "weight": 700,
+                            "color": "#FF9400",
+                            "width": {
+                              "n": 150,
+                              "unit": "px"
+                            }
+                          }
+                        },
+                        "id": "p5n15"
+                      },
+                      {
+                        "kind": "text",
+                        "slot": {
+                          "grow": 1
+                        },
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "A scroll track can pin a container for up to 4,000 px and seek in either direction."
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15,
+                            "lineHeight": 1.5
+                          }
+                        },
+                        "id": "p5n16"
+                      }
+                    ],
+                    "id": "p5n14"
+                  },
+                  {
+                    "kind": "row",
+                    "style": {
+                      "base": {
+                        "gap": 14,
+                        "padding": [
+                          16,
+                          0,
+                          16,
+                          0
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "width": "fill",
+                        "align": "baseline"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Tiers"
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15,
+                            "weight": 700,
+                            "color": "#FF9400",
+                            "width": {
+                              "n": 150,
+                              "unit": "px"
+                            }
+                          }
+                        },
+                        "id": "p5n18"
+                      },
+                      {
+                        "kind": "text",
+                        "slot": {
+                          "grow": 1
+                        },
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Native CSS where the browser can do it; a small host script, held to its byte ceiling, where it cannot."
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15,
+                            "lineHeight": 1.5
+                          }
+                        },
+                        "id": "p5n19"
+                      }
+                    ],
+                    "id": "p5n17"
+                  },
+                  {
+                    "kind": "row",
+                    "style": {
+                      "base": {
+                        "gap": 14,
+                        "padding": [
+                          16,
+                          0,
+                          16,
+                          0
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "width": "fill",
+                        "align": "baseline"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Fallbacks"
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15,
+                            "weight": 700,
+                            "color": "#FF9400",
+                            "width": {
+                              "n": 150,
+                              "unit": "px"
+                            }
+                          }
+                        },
+                        "id": "p5n1b"
+                      },
+                      {
+                        "kind": "text",
+                        "slot": {
+                          "grow": 1
+                        },
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "A page is built to read with JavaScript off and with reduced motion on. The 2026-11-26 trial gate checked both."
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15,
+                            "lineHeight": 1.5
+                          }
+                        },
+                        "id": "p5n1c"
+                      }
+                    ],
+                    "id": "p5n1a"
+                  }
+                ],
+                "id": "p5nx"
+              }
+            ],
+            "id": "p5nr"
+          },
+          {
+            "kind": "column",
+            "props": {
+              "as": "section"
+            },
+            "style": {
+              "base": {
+                "width": "fill",
+                "padding": [
+                  72,
+                  {
+                    "n": 4,
+                    "unit": "%"
+                  },
+                  72,
+                  {
+                    "n": 4,
+                    "unit": "%"
+                  }
+                ],
+                "borderBottom": {
+                  "width": 1,
+                  "color": "#3F3E39"
+                },
+                "gap": 40
+              }
+            },
+            "children": [
+              {
+                "kind": "row",
+                "style": {
+                  "base": {
+                    "width": "fill",
+                    "align": "stretch",
+                    "gap": 40
+                  },
+                  "phone": {
+                    "direction": "column"
+                  }
+                },
+                "children": [
+                  {
+                    "kind": "column",
+                    "slot": {
+                      "grow": 1,
+                      "basis": {
+                        "n": 50,
+                        "unit": "%"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "h2",
+                          "runs": [
+                            {
+                              "text": "GPU and WebAssembly, opt in."
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 50,
+                            "weight": 800,
+                            "lineHeight": 1.02,
+                            "letterSpacing": -0.03,
+                            "balance": true,
+                            "fluidSize": {
+                              "min": 32,
+                              "max": 50
+                            }
+                          }
+                        },
+                        "id": "p5n1g"
+                      }
+                    ],
+                    "id": "p5n1f"
+                  },
+                  {
+                    "kind": "column",
+                    "slot": {
+                      "grow": 1,
+                      "basis": {
+                        "n": 50,
+                        "unit": "%"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "slot": {
+                          "align": "start"
+                        },
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Shader regions and a bounded WebAssembly field run in a worker, under a generated strict Content Security Policy, and fall back to a static poster."
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 18,
+                            "lineHeight": 1.5,
+                            "color": "#ADA897",
+                            "maxWidth": {
+                              "n": 560,
+                              "unit": "px"
+                            }
+                          }
+                        },
+                        "id": "p5n1i"
+                      }
+                    ],
+                    "id": "p5n1h"
+                  }
+                ],
+                "id": "p5n1e"
+              },
+              {
+                "kind": "column",
+                "style": {
+                  "base": {
+                    "width": "fill",
+                    "borderBottom": {
+                      "width": 1,
+                      "color": "#3F3E39"
+                    }
+                  }
+                },
+                "children": [
+                  {
+                    "kind": "row",
+                    "style": {
+                      "base": {
+                        "gap": 14,
+                        "padding": [
+                          16,
+                          0,
+                          16,
+                          0
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "width": "fill",
+                        "align": "baseline"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Opt in"
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15,
+                            "weight": 700,
+                            "color": "#FF9400",
+                            "width": {
+                              "n": 150,
+                              "unit": "px"
+                            }
+                          }
+                        },
+                        "id": "p5n1l"
+                      },
+                      {
+                        "kind": "text",
+                        "slot": {
+                          "grow": 1
+                        },
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "\"features\": { \"gpu\": true } in culm.json. A site without it keeps identical HTML, scripts and build identity."
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15,
+                            "lineHeight": 1.5
+                          }
+                        },
+                        "id": "p5n1m"
+                      }
+                    ],
+                    "id": "p5n1k"
+                  },
+                  {
+                    "kind": "row",
+                    "style": {
+                      "base": {
+                        "gap": 14,
+                        "padding": [
+                          16,
+                          0,
+                          16,
+                          0
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "width": "fill",
+                        "align": "baseline"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Custom GLSL"
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15,
+                            "weight": 700,
+                            "color": "#FF9400",
+                            "width": {
+                              "n": 150,
+                              "unit": "px"
+                            }
+                          }
+                        },
+                        "id": "p5n1o"
+                      },
+                      {
+                        "kind": "text",
+                        "slot": {
+                          "grow": 1
+                        },
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "A static checker: read-only inputs, 4,096 bytes of source, 64 loop passes, 16 texture reads and an operation budget per pixel."
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15,
+                            "lineHeight": 1.5
+                          }
+                        },
+                        "id": "p5n1p"
+                      }
+                    ],
+                    "id": "p5n1n"
+                  },
+                  {
+                    "kind": "row",
+                    "style": {
+                      "base": {
+                        "gap": 14,
+                        "padding": [
+                          16,
+                          0,
+                          16,
+                          0
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "width": "fill",
+                        "align": "baseline"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "WebAssembly"
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15,
+                            "weight": 700,
+                            "color": "#FF9400",
+                            "width": {
+                              "n": 150,
+                              "unit": "px"
+                            }
+                          }
+                        },
+                        "id": "p5n1r"
+                      },
+                      {
+                        "kind": "text",
+                        "slot": {
+                          "grow": 1
+                        },
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "One fixed page of memory and no imports, at most 512 bytes. A failing region falls back to its poster while the others paint."
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15,
+                            "lineHeight": 1.5
+                          }
+                        },
+                        "id": "p5n1s"
+                      }
+                    ],
+                    "id": "p5n1q"
+                  },
+                  {
+                    "kind": "row",
+                    "style": {
+                      "base": {
+                        "gap": 14,
+                        "padding": [
+                          16,
+                          0,
+                          16,
+                          0
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "width": "fill",
+                        "align": "baseline"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Policy"
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15,
+                            "weight": 700,
+                            "color": "#FF9400",
+                            "width": {
+                              "n": 150,
+                              "unit": "px"
+                            }
+                          }
+                        },
+                        "id": "p5n1u"
+                      },
+                      {
+                        "kind": "text",
+                        "slot": {
+                          "grow": 1
+                        },
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "'wasm-unsafe-eval' only on a page that runs a WebAssembly region. The GPU host loads lazily and is skipped under reduced motion or Save-Data."
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15,
+                            "lineHeight": 1.5
+                          }
+                        },
+                        "id": "p5n1v"
+                      }
+                    ],
+                    "id": "p5n1t"
+                  },
+                  {
+                    "kind": "row",
+                    "style": {
+                      "base": {
+                        "gap": 14,
+                        "padding": [
+                          16,
+                          0,
+                          16,
+                          0
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "width": "fill",
+                        "align": "baseline"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Flash limits"
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15,
+                            "weight": 700,
+                            "color": "#FF9400",
+                            "width": {
+                              "n": 150,
+                              "unit": "px"
+                            }
+                          }
+                        },
+                        "id": "p5n1x"
+                      },
+                      {
+                        "kind": "text",
+                        "slot": {
+                          "grow": 1
+                        },
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "A last-pass limiter bounds how fast light can change, and slow frames lower the scale."
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15,
+                            "lineHeight": 1.5
+                          }
+                        },
+                        "id": "p5n1y"
+                      }
+                    ],
+                    "id": "p5n1w"
+                  }
+                ],
+                "id": "p5n1j"
+              },
+              {
+                "kind": "row",
+                "style": {
+                  "base": {
+                    "gap": 28,
+                    "wrap": true,
+                    "align": "center"
+                  },
+                  "phone": {
+                    "direction": "row"
+                  }
+                },
+                "children": [
+                  {
+                    "kind": "button",
+                    "props": {
+                      "label": "GPU",
+                      "link": {
+                        "url": "https://docs.culm.dev/gpu"
+                      }
+                    },
+                    "style": {
+                      "base": {
+                        "bg": "#FF9400",
+                        "color": "#262626",
+                        "radius": 0,
+                        "padding": [
+                          14,
+                          22,
+                          14,
+                          22
+                        ],
+                        "weight": 700,
+                        "size": 16
+                      }
+                    },
+                    "id": "p5n20"
+                  }
+                ],
+                "id": "p5n1z"
+              }
+            ],
+            "id": "p5n1d"
+          },
+          {
+            "kind": "column",
+            "props": {
+              "as": "section"
+            },
+            "style": {
+              "base": {
+                "width": "fill",
+                "padding": [
+                  72,
+                  {
+                    "n": 4,
+                    "unit": "%"
+                  },
+                  72,
+                  {
+                    "n": 4,
+                    "unit": "%"
+                  }
+                ],
+                "borderBottom": {
+                  "width": 1,
+                  "color": "#3F3E39"
+                },
+                "gap": 40
+              }
+            },
+            "children": [
+              {
+                "kind": "row",
+                "style": {
+                  "base": {
+                    "width": "fill",
+                    "align": "stretch",
+                    "gap": 40
+                  },
+                  "phone": {
+                    "direction": "column"
+                  }
+                },
+                "children": [
+                  {
+                    "kind": "column",
+                    "slot": {
+                      "grow": 1,
+                      "basis": {
+                        "n": 50,
+                        "unit": "%"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "h2",
+                          "runs": [
+                            {
+                              "text": "Graphics are nodes."
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 50,
+                            "weight": 800,
+                            "lineHeight": 1.02,
+                            "letterSpacing": -0.03,
+                            "balance": true,
+                            "fluidSize": {
+                              "min": 32,
+                              "max": 50
+                            }
+                          }
+                        },
+                        "id": "p5n24"
+                      }
+                    ],
+                    "id": "p5n23"
+                  },
+                  {
+                    "kind": "column",
+                    "slot": {
+                      "grow": 1,
+                      "basis": {
+                        "n": 50,
+                        "unit": "%"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "slot": {
+                          "align": "start"
+                        },
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Charts, diagrams, contours and stamps are shape nodes, drawn as SVG from data in the document. The diagram below is one."
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 18,
+                            "lineHeight": 1.5,
+                            "color": "#ADA897",
+                            "maxWidth": {
+                              "n": 560,
+                              "unit": "px"
+                            }
+                          }
+                        },
+                        "id": "p5n26"
+                      }
+                    ],
+                    "id": "p5n25"
+                  }
+                ],
+                "id": "p5n22"
+              },
+              {
+                "kind": "shape",
+                "props": {
+                  "label": "Diagram: an agent writes JSON, Culm checks it, the compiler writes HTML and CSS, and the build adds a Markdown twin.",
+                  "geometry": {
+                    "type": "diagram",
+                    "dir": "LR",
+                    "nodes": [
+                      {
+                        "id": "agent",
+                        "label": "Agent",
+                        "sub": "write",
+                        "fill": "brand"
+                      },
+                      {
+                        "id": "check",
+                        "label": "Check",
+                        "sub": "the document"
+                      },
+                      {
+                        "id": "compile",
+                        "label": "Compile",
+                        "sub": "HTML and CSS"
+                      },
+                      {
+                        "id": "twin",
+                        "label": "Twin",
+                        "sub": "index.html.md"
+                      }
+                    ],
+                    "edges": [
+                      [
+                        "agent",
+                        "check",
+                        "ops"
+                      ],
+                      [
+                        "check",
+                        "compile",
+                        "valid"
+                      ],
+                      [
+                        "compile",
+                        "twin"
+                      ]
+                    ]
+                  }
+                },
+                "style": {
+                  "base": {
+                    "width": "fill",
+                    "aspect": 3.4
+                  }
+                },
+                "hide": {
+                  "phone": true
+                },
+                "motion": {
+                  "trigger": "enter-view",
+                  "effect": "rise"
+                },
+                "id": "p5n27"
+              },
+              {
+                "kind": "column",
+                "style": {
+                  "base": {
+                    "width": "fill",
+                    "borderBottom": {
+                      "width": 1,
+                      "color": "#3F3E39"
+                    }
+                  }
+                },
+                "children": [
+                  {
+                    "kind": "row",
+                    "style": {
+                      "base": {
+                        "gap": 14,
+                        "padding": [
+                          16,
+                          0,
+                          16,
+                          0
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "width": "fill",
+                        "align": "baseline"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Shapes"
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15,
+                            "weight": 700,
+                            "color": "#FF9400",
+                            "width": {
+                              "n": 150,
+                              "unit": "px"
+                            }
+                          }
+                        },
+                        "id": "p5n2a"
+                      },
+                      {
+                        "kind": "text",
+                        "slot": {
+                          "grow": 1
+                        },
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "chart (bar, line, area, donut, spark), diagram, contours, stamp, wave, curve, arc, and marks up to 256."
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15,
+                            "lineHeight": 1.5
+                          }
+                        },
+                        "id": "p5n2b"
+                      }
+                    ],
+                    "id": "p5n29"
+                  },
+                  {
+                    "kind": "row",
+                    "style": {
+                      "base": {
+                        "gap": 14,
+                        "padding": [
+                          16,
+                          0,
+                          16,
+                          0
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "width": "fill",
+                        "align": "baseline"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Export"
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15,
+                            "weight": 700,
+                            "color": "#FF9400",
+                            "width": {
+                              "n": 150,
+                              "unit": "px"
+                            }
+                          }
+                        },
+                        "id": "p5n2d"
+                      },
+                      {
+                        "kind": "text",
+                        "slot": {
+                          "grow": 1
+                        },
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "render writes any node or section as a checked PNG, WebP or SVG, at og, square or poster size."
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15,
+                            "lineHeight": 1.5
+                          }
+                        },
+                        "id": "p5n2e"
+                      }
+                    ],
+                    "id": "p5n2c"
+                  }
+                ],
+                "id": "p5n28"
+              }
+            ],
+            "id": "p5n21"
+          },
+          {
+            "kind": "column",
+            "props": {
+              "as": "section"
+            },
+            "style": {
+              "base": {
+                "width": "fill",
+                "padding": [
+                  72,
+                  {
+                    "n": 4,
+                    "unit": "%"
+                  },
+                  72,
+                  {
+                    "n": 4,
+                    "unit": "%"
+                  }
+                ],
+                "borderBottom": {
+                  "width": 1,
+                  "color": "#3F3E39"
+                },
+                "gap": 40
+              }
+            },
+            "children": [
+              {
+                "kind": "row",
+                "style": {
+                  "base": {
+                    "width": "fill",
+                    "align": "stretch",
+                    "gap": 40
+                  },
+                  "phone": {
+                    "direction": "column"
+                  }
+                },
+                "children": [
+                  {
+                    "kind": "column",
+                    "slot": {
+                      "grow": 1,
+                      "basis": {
+                        "n": 50,
+                        "unit": "%"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "h2",
+                          "runs": [
+                            {
+                              "text": "Every feature."
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 50,
+                            "weight": 800,
+                            "lineHeight": 1.02,
+                            "letterSpacing": -0.03,
+                            "balance": true,
+                            "fluidSize": {
+                              "min": 32,
+                              "max": 50
+                            }
+                          }
+                        },
+                        "id": "p5n2i"
+                      }
+                    ],
+                    "id": "p5n2h"
+                  },
+                  {
+                    "kind": "column",
+                    "slot": {
+                      "grow": 1,
+                      "basis": {
+                        "n": 50,
+                        "unit": "%"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "slot": {
+                          "align": "start"
+                        },
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "The rest of Culm, one page each."
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 18,
+                            "lineHeight": 1.5,
+                            "color": "#ADA897",
+                            "maxWidth": {
+                              "n": 560,
+                              "unit": "px"
+                            }
+                          }
+                        },
+                        "id": "p5n2k"
+                      }
+                    ],
+                    "id": "p5n2j"
+                  }
+                ],
+                "id": "p5n2g"
+              },
+              {
+                "kind": "grid",
+                "props": {
+                  "cols": 4,
+                  "tabletCols": 2,
+                  "phoneCols": 1
+                },
+                "style": {
+                  "base": {
+                    "width": "fill",
+                    "borderRight": {
+                      "width": 1,
+                      "color": "#3F3E39"
+                    },
+                    "borderBottom": {
+                      "width": 1,
+                      "color": "#3F3E39"
+                    },
+                    "gap": 0
+                  }
+                },
+                "children": [
+                  {
+                    "kind": "column",
+                    "style": {
+                      "base": {
+                        "gap": 10,
+                        "padding": [
+                          24,
+                          24,
+                          28,
+                          24
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "borderLeft": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        }
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "One JSON document",
+                              "link": {
+                                "page": "/agents"
+                              },
+                              "style": {
+                                "color": "#FFF9DF",
+                                "weight": 800
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 24,
+                            "lineHeight": 1.1,
+                            "letterSpacing": -0.02
+                          }
+                        },
+                        "id": "p5n2n"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "A site is one versioned document. Culm compiles it to static HTML and CSS."
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15,
+                            "lineHeight": 1.5,
+                            "color": "#ADA897"
+                          }
+                        },
+                        "id": "p5n2o"
+                      }
+                    ],
+                    "id": "p5n2m"
+                  },
+                  {
+                    "kind": "column",
+                    "style": {
+                      "base": {
+                        "gap": 10,
+                        "padding": [
+                          24,
+                          24,
+                          28,
+                          24
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "borderLeft": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        }
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Six MCP tools",
+                              "link": {
+                                "page": "/agents"
+                              },
+                              "style": {
+                                "color": "#FFF9DF",
+                                "weight": 800
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 24,
+                            "lineHeight": 1.1,
+                            "letterSpacing": -0.02
+                          }
+                        },
+                        "id": "p5n2q"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "describe, write, find, measure, render and build, from your site folder."
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15,
+                            "lineHeight": 1.5,
+                            "color": "#ADA897"
+                          }
+                        },
+                        "id": "p5n2r"
+                      }
+                    ],
+                    "id": "p5n2p"
+                  },
+                  {
+                    "kind": "column",
+                    "style": {
+                      "base": {
+                        "gap": 10,
+                        "padding": [
+                          24,
+                          24,
+                          28,
+                          24
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "borderLeft": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        }
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Checked writes",
+                              "link": {
+                                "page": "/agents"
+                              },
+                              "style": {
+                                "color": "#FFF9DF",
+                                "weight": 800
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 24,
+                            "lineHeight": 1.1,
+                            "letterSpacing": -0.02
+                          }
+                        },
+                        "id": "p5n2t"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Required content and a text-size range. A broken rule saves nothing."
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15,
+                            "lineHeight": 1.5,
+                            "color": "#ADA897"
+                          }
+                        },
+                        "id": "p5n2u"
+                      }
+                    ],
+                    "id": "p5n2s"
+                  },
+                  {
+                    "kind": "column",
+                    "style": {
+                      "base": {
+                        "gap": 10,
+                        "padding": [
+                          24,
+                          24,
+                          28,
+                          24
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "borderLeft": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        }
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "31 layout checks",
+                              "link": {
+                                "page": "/agents"
+                              },
+                              "style": {
+                                "color": "#FFF9DF",
+                                "weight": 800
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 24,
+                            "lineHeight": 1.1,
+                            "letterSpacing": -0.02
+                          }
+                        },
+                        "id": "p5n2w"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Overflow, overlap, contrast and tap targets at three widths, light and dark."
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15,
+                            "lineHeight": 1.5,
+                            "color": "#ADA897"
+                          }
+                        },
+                        "id": "p5n2x"
+                      }
+                    ],
+                    "id": "p5n2v"
+                  },
+                  {
+                    "kind": "column",
+                    "style": {
+                      "base": {
+                        "gap": 10,
+                        "padding": [
+                          24,
+                          24,
+                          28,
+                          24
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "borderLeft": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        }
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Responsive, dark, states",
+                              "link": {
+                                "page": "/agents"
+                              },
+                              "style": {
+                                "color": "#FFF9DF",
+                                "weight": 800
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 24,
+                            "lineHeight": 1.1,
+                            "letterSpacing": -0.02
+                          }
+                        },
+                        "id": "p5n2z"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Layers for tablet, phone, dark mode and hover on every node."
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15,
+                            "lineHeight": 1.5,
+                            "color": "#ADA897"
+                          }
+                        },
+                        "id": "p5n30"
+                      }
+                    ],
+                    "id": "p5n2y"
+                  },
+                  {
+                    "kind": "column",
+                    "style": {
+                      "base": {
+                        "gap": 10,
+                        "padding": [
+                          24,
+                          24,
+                          28,
+                          24
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "borderLeft": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        }
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Data and live data",
+                              "link": {
+                                "page": "/agents"
+                              },
+                              "style": {
+                                "color": "#FFF9DF",
+                                "weight": 800
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 24,
+                            "lineHeight": 1.1,
+                            "letterSpacing": -0.02
+                          }
+                        },
+                        "id": "p5n32"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Lists over checked rows. Live loads, forms and sign-in in the browser."
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15,
+                            "lineHeight": 1.5,
+                            "color": "#ADA897"
+                          }
+                        },
+                        "id": "p5n33"
+                      }
+                    ],
+                    "id": "p5n31"
+                  },
+                  {
+                    "kind": "column",
+                    "style": {
+                      "base": {
+                        "gap": 10,
+                        "padding": [
+                          24,
+                          24,
+                          28,
+                          24
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "borderLeft": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        }
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "History and undo",
+                              "link": {
+                                "page": "/agents"
+                              },
+                              "style": {
+                                "color": "#FFF9DF",
+                                "weight": 800
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 24,
+                            "lineHeight": 1.1,
+                            "letterSpacing": -0.02
+                          }
+                        },
+                        "id": "p5n35"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Every change a revision, with diff and restore."
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15,
+                            "lineHeight": 1.5,
+                            "color": "#ADA897"
+                          }
+                        },
+                        "id": "p5n36"
+                      }
+                    ],
+                    "id": "p5n34"
+                  },
+                  {
+                    "kind": "column",
+                    "style": {
+                      "base": {
+                        "gap": 10,
+                        "padding": [
+                          24,
+                          24,
+                          28,
+                          24
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "borderLeft": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        }
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Import",
+                              "link": {
+                                "page": "/agents"
+                              },
+                              "style": {
+                                "color": "#FFF9DF",
+                                "weight": 800
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 24,
+                            "lineHeight": 1.1,
+                            "letterSpacing": -0.02
+                          }
+                        },
+                        "id": "p5n38"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Existing HTML and CSS, literal JSX or JSONC, into editable nodes."
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15,
+                            "lineHeight": 1.5,
+                            "color": "#ADA897"
+                          }
+                        },
+                        "id": "p5n39"
+                      }
+                    ],
+                    "id": "p5n37"
+                  },
+                  {
+                    "kind": "column",
+                    "style": {
+                      "base": {
+                        "gap": 10,
+                        "padding": [
+                          24,
+                          24,
+                          28,
+                          24
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "borderLeft": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        }
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Hosting the MCP server",
+                              "link": {
+                                "page": "/agents"
+                              },
+                              "style": {
+                                "color": "#FFF9DF",
+                                "weight": 800
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 24,
+                            "lineHeight": 1.1,
+                            "letterSpacing": -0.02
+                          }
+                        },
+                        "id": "p5n3b"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Your transport, your sign-in, Culm's guards."
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15,
+                            "lineHeight": 1.5,
+                            "color": "#ADA897"
+                          }
+                        },
+                        "id": "p5n3c"
+                      }
+                    ],
+                    "id": "p5n3a"
+                  },
+                  {
+                    "kind": "column",
+                    "style": {
+                      "base": {
+                        "gap": 10,
+                        "padding": [
+                          24,
+                          24,
+                          28,
+                          24
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "borderLeft": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        }
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "WebMCP tools",
+                              "link": {
+                                "page": "/webmcp"
+                              },
+                              "style": {
+                                "color": "#FFF9DF",
+                                "weight": 800
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 24,
+                            "lineHeight": 1.1,
+                            "letterSpacing": -0.02
+                          }
+                        },
+                        "id": "p5n3e"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Forms, loads and clicks declared as tools for a visiting agent. Experimental."
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15,
+                            "lineHeight": 1.5,
+                            "color": "#ADA897"
+                          }
+                        },
+                        "id": "p5n3f"
+                      }
+                    ],
+                    "id": "p5n3d"
+                  },
+                  {
+                    "kind": "column",
+                    "style": {
+                      "base": {
+                        "gap": 10,
+                        "padding": [
+                          24,
+                          24,
+                          28,
+                          24
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "borderLeft": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        }
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Generative UI",
+                              "link": {
+                                "page": "/generative-ui"
+                              },
+                              "style": {
+                                "color": "#FFF9DF",
+                                "weight": 800
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 24,
+                            "lineHeight": 1.1,
+                            "letterSpacing": -0.02
+                          }
+                        },
+                        "id": "p5n3h"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "A product's model streams a page, one checked line at a time."
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15,
+                            "lineHeight": 1.5,
+                            "color": "#ADA897"
+                          }
+                        },
+                        "id": "p5n3i"
+                      }
+                    ],
+                    "id": "p5n3g"
+                  },
+                  {
+                    "kind": "column",
+                    "style": {
+                      "base": {
+                        "gap": 10,
+                        "padding": [
+                          24,
+                          24,
+                          28,
+                          24
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "borderLeft": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        }
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "MCP Apps view",
+                              "link": {
+                                "page": "/generative-ui"
+                              },
+                              "style": {
+                                "color": "#FFF9DF",
+                                "weight": 800
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 24,
+                            "lineHeight": 1.1,
+                            "letterSpacing": -0.02
+                          }
+                        },
+                        "id": "p5n3k"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "The same surface, drawn inside an MCP Apps host."
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15,
+                            "lineHeight": 1.5,
+                            "color": "#ADA897"
+                          }
+                        },
+                        "id": "p5n3l"
+                      }
+                    ],
+                    "id": "p5n3j"
+                  },
+                  {
+                    "kind": "column",
+                    "style": {
+                      "base": {
+                        "gap": 10,
+                        "padding": [
+                          24,
+                          24,
+                          28,
+                          24
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "borderLeft": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        }
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Markdown twins",
+                              "link": {
+                                "page": "/reading"
+                              },
+                              "style": {
+                                "color": "#FFF9DF",
+                                "weight": 800
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 24,
+                            "lineHeight": 1.1,
+                            "letterSpacing": -0.02
+                          }
+                        },
+                        "id": "p5n3n"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "A Markdown file beside every page, and an llms.txt that lists them."
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15,
+                            "lineHeight": 1.5,
+                            "color": "#ADA897"
+                          }
+                        },
+                        "id": "p5n3o"
+                      }
+                    ],
+                    "id": "p5n3m"
+                  },
+                  {
+                    "kind": "column",
+                    "style": {
+                      "base": {
+                        "gap": 10,
+                        "padding": [
+                          24,
+                          24,
+                          28,
+                          24
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "borderLeft": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        }
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Motion",
+                              "link": {
+                                "page": "/motion"
+                              },
+                              "style": {
+                                "color": "#FFF9DF",
+                                "weight": 800
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 24,
+                            "lineHeight": 1.1,
+                            "letterSpacing": -0.02
+                          }
+                        },
+                        "id": "p5n3q"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "A field on the node. Native CSS first, a small host when needed."
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15,
+                            "lineHeight": 1.5,
+                            "color": "#ADA897"
+                          }
+                        },
+                        "id": "p5n3r"
+                      }
+                    ],
+                    "id": "p5n3p"
+                  },
+                  {
+                    "kind": "column",
+                    "style": {
+                      "base": {
+                        "gap": 10,
+                        "padding": [
+                          24,
+                          24,
+                          28,
+                          24
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "borderLeft": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        }
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "GPU and WebAssembly",
+                              "link": {
+                                "page": "/motion"
+                              },
+                              "style": {
+                                "color": "#FFF9DF",
+                                "weight": 800
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 24,
+                            "lineHeight": 1.1,
+                            "letterSpacing": -0.02
+                          }
+                        },
+                        "id": "p5n3t"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Opt-in shader regions in a worker, with a static poster."
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15,
+                            "lineHeight": 1.5,
+                            "color": "#ADA897"
+                          }
+                        },
+                        "id": "p5n3u"
+                      }
+                    ],
+                    "id": "p5n3s"
+                  },
+                  {
+                    "kind": "column",
+                    "style": {
+                      "base": {
+                        "gap": 10,
+                        "padding": [
+                          24,
+                          24,
+                          28,
+                          24
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "borderLeft": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        }
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Graphics",
+                              "link": {
+                                "page": "/motion"
+                              },
+                              "style": {
+                                "color": "#FFF9DF",
+                                "weight": 800
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 24,
+                            "lineHeight": 1.1,
+                            "letterSpacing": -0.02
+                          }
+                        },
+                        "id": "p5n3w"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Charts, diagrams and contours as nodes. Export PNG, WebP or SVG."
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15,
+                            "lineHeight": 1.5,
+                            "color": "#ADA897"
+                          }
+                        },
+                        "id": "p5n3x"
+                      }
+                    ],
+                    "id": "p5n3v"
+                  },
+                  {
+                    "kind": "column",
+                    "style": {
+                      "base": {
+                        "gap": 10,
+                        "padding": [
+                          24,
+                          24,
+                          28,
+                          24
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "borderLeft": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        }
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Safe output, one policy",
+                              "link": {
+                                "page": "/trust"
+                              },
+                              "style": {
+                                "color": "#FFF9DF",
+                                "weight": 800
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 24,
+                            "lineHeight": 1.1,
+                            "letterSpacing": -0.02
+                          }
+                        },
+                        "id": "p5n3z"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "One HTML writer, one escape, one Content Security Policy."
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15,
+                            "lineHeight": 1.5,
+                            "color": "#ADA897"
+                          }
+                        },
+                        "id": "p5n40"
+                      }
+                    ],
+                    "id": "p5n3y"
+                  },
+                  {
+                    "kind": "column",
+                    "style": {
+                      "base": {
+                        "gap": 10,
+                        "padding": [
+                          24,
+                          24,
+                          28,
+                          24
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "borderLeft": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        }
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Islands and trust",
+                              "link": {
+                                "page": "/trust"
+                              },
+                              "style": {
+                                "color": "#FFF9DF",
+                                "weight": 800
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 24,
+                            "lineHeight": 1.1,
+                            "letterSpacing": -0.02
+                          }
+                        },
+                        "id": "p5n42"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Declarative, in-page or framed, and what each can reach."
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15,
+                            "lineHeight": 1.5,
+                            "color": "#ADA897"
+                          }
+                        },
+                        "id": "p5n43"
+                      }
+                    ],
+                    "id": "p5n41"
+                  },
+                  {
+                    "kind": "column",
+                    "style": {
+                      "base": {
+                        "gap": 10,
+                        "padding": [
+                          24,
+                          24,
+                          28,
+                          24
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "borderLeft": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        }
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Packages from others",
+                              "link": {
+                                "page": "/trust"
+                              },
+                              "style": {
+                                "color": "#FFF9DF",
+                                "weight": 800
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 24,
+                            "lineHeight": 1.1,
+                            "letterSpacing": -0.02
+                          }
+                        },
+                        "id": "p5n45"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Disclosed before approval. The lock file holds the decision."
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15,
+                            "lineHeight": 1.5,
+                            "color": "#ADA897"
+                          }
+                        },
+                        "id": "p5n46"
+                      }
+                    ],
+                    "id": "p5n44"
+                  },
+                  {
+                    "kind": "column",
+                    "style": {
+                      "base": {
+                        "gap": 10,
+                        "padding": [
+                          24,
+                          24,
+                          28,
+                          24
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "borderLeft": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        }
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Every number",
+                              "link": {
+                                "page": "/compare"
+                              },
+                              "style": {
+                                "color": "#FFF9DF",
+                                "weight": 800
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 24,
+                            "lineHeight": 1.1,
+                            "letterSpacing": -0.02
+                          }
+                        },
+                        "id": "p5n48"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "The comparisons, each with its record, its date and its limits."
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15,
+                            "lineHeight": 1.5,
+                            "color": "#ADA897"
+                          }
+                        },
+                        "id": "p5n49"
+                      }
+                    ],
+                    "id": "p5n47"
+                  }
+                ],
+                "id": "p5n2l"
+              }
+            ],
+            "id": "p5n2f"
+          }
+        ],
+        "id": "p5n1"
+      }
+    ],
+    "id": "p5n0"
+  }
+}

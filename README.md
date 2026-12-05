@@ -26,18 +26,23 @@ npm run build    # generates the pages, then writes the site to dist/
 
 | Path | What it holds |
 | --- | --- |
-| `scripts/marketing.mjs` | The header, the footer, the home page and the comparison page. |
-| `scripts/build-site.mjs` | `site.json`: look, fonts, page order. |
-| `scripts/lib.mjs` | The helpers that write Culm nodes as data. |
+| `scripts/marketing.mjs` | The header, the footer, the home page (`/`) and the comparison page (`/compare`). |
+| `scripts/features.mjs` | One page per large feature: `/agents`, `/webmcp`, `/generative-ui`, `/reading`, `/motion`, `/trust`, and the feature index every page ends with. |
+| `scripts/flows.mjs` | The five data-flow diagrams (authoring, WebMCP, generative UI, reading, hosting the MCP server), as data for `flow()`. |
+| `scripts/build-site.mjs` | `site.json`: look, fonts, page order and the page list. |
+| `scripts/lib.mjs` | The helpers that write Culm nodes as data, the shared text styles (`T`), and `flow()`, which draws a data flow as swimlanes from nodes. |
+| `scripts/css-budget.mjs` | Prints each page's CSS, HTML, element count and depth against Culm's ceilings. |
 | `pages/`, `site.json` | Generated. Edit the scripts, then run `npm run gen`. |
 | `assets/`, `fonts/` | Images and the one web font. |
 | `.github/actions/culm` | The action that installs Culm, builds the site and uploads it for GitHub Pages. |
 
-A page may use at most 16,000 bytes of CSS; Culm refuses to build one that does. The home page sits just under it, so a new distinct style usually means removing another.
+A page may use at most 16,000 bytes of CSS; Culm refuses to build one that does. Nodes with the same style share a class, so every page draws from the same few style objects in `lib.mjs` (`T`, `spec`, `stat`, `bounds`, `flow`). Run `node scripts/css-budget.mjs` after a change: the home page sits near 14,800 bytes. A large new feature gets its own page rather than more of the home page.
+
+The diagrams are built from nodes, not from a `shape` diagram, so their step names are real text: they stack on a phone and appear in each page's Markdown twin. In the diagrams the actor is "an agent such as Claude Opus"; every page that has one says once that Culm calls no model and that the flows are exercised by tests with scripted callers, not measured with Claude Opus.
 
 ## What the site may say
 
-The site says only what a finished measurement shows, with its date. Every number on the comparison page links to its record in `docs/comparison` of the core repository. A change to a figure comes with the record it comes from.
+The site says only what a finished measurement or exit test shows, with its date. A comparative claim needs a favourable measurement; a capability claim needs a passing exit test. Every number names its record in `docs/comparison` of the core repository, and the conditions that bound a claim sit beside it (the `bounds()` boxes). A change to a figure comes with the record it comes from. Not for the site: the Build comparison against a coding agent, the four-verb claim, anything saying WebMCP tools help a visiting agent, and "on npm".
 
 ## Deploying
 
