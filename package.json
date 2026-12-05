@@ -1,0 +1,14 @@
+{
+  "name": "culm.dev",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "gen": "node scripts/build-site.mjs",
+    "dev": "node scripts/build-site.mjs && culm dev",
+    "build": "node scripts/build-site.mjs && culm build",
+    "check": "culm check"
+  },
+  "devDependencies": {
+    "jsonc-parser": "^3.3.1"
+  }
+}
