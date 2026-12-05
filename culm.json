@@ -3,5 +3,7 @@
   "$schema": "./culm.schema.json",
   "plugins": [],
   "out": "dist",
-  "features": { "llms": true }
+  "features": { "llms": true },
+  // Raised from the 16,000-byte default for the home page only (about 17,400 bytes); every other page stays under 16,000.
+  "limits": { "css": 18000 }
 }

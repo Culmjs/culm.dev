@@ -156,6 +156,9 @@ export const T = {
   stat: { size: 72, weight: 800, letterSpacing: -0.045, lineHeight: 0.9, color: C.amber, nowrap: true, fluidSize: { min: 40, max: 72 } },
   statMute: { size: 72, weight: 800, letterSpacing: -0.045, lineHeight: 0.9, color: C.mute, nowrap: true, fluidSize: { min: 40, max: 72 } },
   big: { size: 32, weight: 600, lineHeight: 1.2 },
+  barName: { size: 13, weight: 700, width: px(84) },
+  barNameMute: { size: 13, color: C.mute, width: px(84) },
+  fact: { size: 19, lineHeight: 1.55, color: C.mute },
 }
 export const DOCS = process.env.CULM_DOCS_URL ?? 'https://docs.culm.dev'
 export const REC = GH + '/blob/main/docs/'
@@ -173,9 +176,29 @@ export const paneLabel = (t) => tx('p', t, { ...T.small, padding: ROWPAD, border
 // Culm stacks a row on a phone unless its phone layer says otherwise; these stay side by side.
 export const hrow = (children, base = {}, x = {}) => row(children, base, { ...x, phone: { direction: 'row', ...(x.phone || {}) } })
 export const kicker = (t) => tx('p', t, T.kicker)
-/** A term in amber beside what it means: the site's ledger row. */
-export const spec = (name, what) => row([tx('p', name, { ...T.key, width: px(150) }), tx('p', what, T.body, { slot: { grow: 1 } })], { gap: 14, padding: [16, 0, 16, 0], borderTop: LINE, width: 'fill', align: 'baseline' })
-export const specs = (rows) => col(rows.map(([a, b]) => spec(a, b)), { width: 'fill', borderBottom: LINE })
+/** A term in amber run into what it means: a dense list, not a table. */
+export const spec = (name, what) => tx('p', [{ text: name + '  ', style: { weight: 700, color: C.amber } }, { text: what }], T.body)
+export const specs = (rows) => col(rows.map(([a, b]) => spec(a, b)), { width: 'fill', gap: 12 })
+
+/** A bar on a dark track; widths round to whole percents so equal shares reuse one class. */
+export const track = (share, strong, h) => box([box([], { width: pct(Math.max(2, Math.round(share / 4) * 4)), height: px(h), bg: strong ? C.amber : C.base })], { bg: C.inset, height: px(h) }, { slot: { grow: 1 } })
+/**
+ * A small multiple: one measure, two or three bars on one scale. `rows` is [[name, value, number, strong?]].
+ * The first row is Culm. `note` is the line under it (date, conditions).
+ */
+export const bars = (title, note, rows) => {
+  const max = Math.max(...rows.map((r) => r[2])) || 1
+  return col(
+    [
+      tx('p', title, T.strong),
+      ...rows.map(([name, value, n, strong]) => hrow([tx('p', name, strong ? T.barName : T.barNameMute), track((n / max) * 100, strong, 14), tx('p', value, strong ? T.val : T.valMute)], { gap: 12, width: 'fill', align: 'center' })),
+      note ? tx('p', note, T.small) : null,
+    ],
+    { gap: 8, width: 'fill' },
+  )
+}
+/** Small multiples side by side: two per row on desktop, one on a phone. */
+export const multiples = (cells, cols = 2) => grid(cells, cols, { width: 'fill', gap: 36 }, { tabletCols: cols, phoneCols: 1 })
 
 /** The display heading of a page: the biggest type on the site. */
 export const display = (t, x = {}) =>

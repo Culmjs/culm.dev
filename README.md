@@ -27,22 +27,22 @@ npm run build    # generates the pages, then writes the site to dist/
 | Path | What it holds |
 | --- | --- |
 | `scripts/marketing.mjs` | The header, the footer, the home page (`/`) and the comparison page (`/compare`). |
-| `scripts/features.mjs` | One page per large feature: `/agents`, `/webmcp`, `/generative-ui`, `/reading`, `/motion`, `/trust`, and the feature index every page ends with. |
+| `scripts/features.mjs` | One page per large feature: `/agents`, `/webmcp`, `/generative-ui`, `/reading`, `/motion`, `/trust`, and `FACTS`, the list of every feature as concrete facts that every page ends with. |
 | `scripts/flows.mjs` | The five data-flow diagrams (authoring, WebMCP, generative UI, reading, hosting the MCP server), as data for `flow()`. |
 | `scripts/build-site.mjs` | `site.json`: look, fonts, page order and the page list. |
-| `scripts/lib.mjs` | The helpers that write Culm nodes as data, the shared text styles (`T`), and `flow()`, which draws a data flow as swimlanes from nodes. |
+| `scripts/lib.mjs` | The helpers that write Culm nodes as data, the shared text styles (`T`), `flow()` (a data flow as swimlanes), and `bars()` / `multiples()` (paired bars on one scale, as small multiples). |
 | `scripts/css-budget.mjs` | Prints each page's CSS, HTML, element count and depth against Culm's ceilings. |
 | `pages/`, `site.json` | Generated. Edit the scripts, then run `npm run gen`. |
 | `assets/`, `fonts/` | Images and the one web font. |
 | `.github/actions/culm` | The action that installs Culm, builds the site and uploads it for GitHub Pages. |
 
-A page may use at most 16,000 bytes of CSS; Culm refuses to build one that does. Nodes with the same style share a class, so every page draws from the same few style objects in `lib.mjs` (`T`, `spec`, `stat`, `bounds`, `flow`). Run `node scripts/css-budget.mjs` after a change: the home page sits near 14,800 bytes. A large new feature gets its own page rather than more of the home page.
+Culm's default CSS ceiling is 16,000 bytes a page. This site raises it to 18,000 in `culm.json` (`"limits": { "css": 18000 }`) for the home page, which carries the three pillars, the bench tabs and two flow diagrams at about 17,300 bytes; every other page stays under 16,000. The `limits.css` setting is on the core repository's main branch, committed locally and not pushed yet when this was written, so CI (which builds Culm from `Culmjs/core` main) needs that commit before the build accepts it. Nodes with the same style share a class, so every page draws from the same few style objects in `lib.mjs` (`T`, `spec`, `bars`, `bounds`, `flow`); bar widths round to steps of 4% for the same reason. Run `node scripts/css-budget.mjs` after a change. Prefer reusing a style over raising the ceiling: a larger ceiling means more blocking CSS and a slower first paint.
 
 The diagrams are built from nodes, not from a `shape` diagram, so their step names are real text: they stack on a phone and appear in each page's Markdown twin. In the diagrams the actor is "an agent such as Claude Opus"; every page that has one says once that Culm calls no model and that the flows are exercised by tests with scripted callers, not measured with Claude Opus.
 
 ## What the site may say
 
-The site says only what a finished measurement or exit test shows, with its date. A comparative claim needs a favourable measurement; a capability claim needs a passing exit test. Every number names its record in `docs/comparison` of the core repository, and the conditions that bound a claim sit beside it (the `bounds()` boxes). A change to a figure comes with the record it comes from. Not for the site: the Build comparison against a coding agent, the four-verb claim, anything saying WebMCP tools help a visiting agent, and "on npm".
+The site says only what a finished measurement or exit test shows, with its date. A comparative claim needs a favourable measurement; a capability claim needs a passing exit test. Every number names its record in `docs/comparison` of the core repository, and the conditions that bound a claim sit beside it (the `bounds()` boxes). A change to a figure comes with the record it comes from. Not for the site: the Build comparison against a coding agent, the four-verb claim, anything saying WebMCP tools help a visiting agent, "on npm", "same quality" (both arms passed the same functional checks; the blind-judged design scores favour Astro, and the site shows them), and fewer input tokens (only fewer output tokens is supported).
 
 ## Deploying
 

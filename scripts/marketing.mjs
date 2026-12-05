@@ -1,7 +1,7 @@
 // The site header and footer, the home page and the full comparison page.
-import { C, GH, px, pct, PADX, tx, col, row, box, grid, img, link, btn, h1, h2, lead, section, frame, code, T, DOCS, LINE, PAD, ROWPAD, twoUp, half, hrow, headPair, kicker, display, h2big, modelNote } from './lib.mjs'
+import { C, GH, px, pct, PADX, tx, col, row, box, grid, img, link, btn, h1, h2, lead, section, frame, code, T, DOCS, LINE, PAD, ROWPAD, twoUp, half, hrow, headPair, kicker, display, h2big, modelNote, bars, multiples } from './lib.mjs'
 import { webmcpFlow, genuiFlow } from './flows.mjs'
-import { featureIndex, renderStats, renderBounds, readingBounds, stats, stat, bounds } from './features.mjs'
+import { featureIndex, renderStats, renderBounds, bounds } from './features.mjs'
 
 const navLink = (label, to, x = {}) => link(label, to, { size: 15, color: C.mute }, x)
 const PHONE_OFF = { hide: { phone: true } }
@@ -37,13 +37,23 @@ const track = (share, strong, h) => box([box([], { width: pct(Math.max(share, 0.
 
 
 // ---------------------------------------------------------------- home page
-/** One of the two doors under the hero: a feature name set big, what it does, where it stops. */
-const door = (name, what, edge, to, first) =>
-  col(
-    [tx('h2', name, { size: 72, weight: 800, lineHeight: 0.95, letterSpacing: -0.04, fluidSize: { min: 44, max: 72 } }), tx('p', what, T.big, { phone: { size: 22 } }), tx('p', edge, T.small), link('How it works', to, { size: 15, weight: 700, color: C.amber })],
-    { padding: PAD, gap: 20, justify: 'start', align: 'start', ...(first ? {} : { borderLeft: LINE }) },
-    { slot: { grow: 1, basis: pct(50) }, tablet: first ? {} : { borderLeft: { width: 0, color: C.line }, borderTop: LINE } },
-  )
+// Pillar one: the Astro comparison, Culm rerun on main 2026-12-05 (stage-10d-astro-rerun.md), Astro as recorded 2026-11-26.
+const BENCH = [
+  { key: 'session', label: 'Session', title: 'Agent session per static site', unit: 'median of 4 briefs · lower is better', a: '52.1 s', an: 52.1, b: '119.8 s', bn: 119.8, mult: '2.3×', word: 'shorter session', was: 'Recorded 2026-11-26: Culm 68.29 s' },
+  { key: 'tokens', label: 'Output tokens', title: 'Output tokens the agent wrote', unit: 'total for 4 static sites · lower is better', a: '9,982', an: 9982, b: '21,224', bn: 21224, mult: '2.1×', word: 'fewer output tokens', was: 'Recorded 2026-11-26: Culm 13,362' },
+  { key: 'cost', label: 'Cost', title: 'Model cost for 4 static sites', unit: 'cache-aware rates · lower is better', a: '$0.1111', an: 0.1111, b: '$0.2098', bn: 0.2098, mult: '1.9×', word: 'lower cost on these briefs', was: '$1.00 fresh input, $0.05 cached, $5.00 output per 1M tokens' },
+  { key: 'paint', label: 'Phone paint', title: 'Largest contentful paint on a phone', unit: '390×844, 4× CPU, 150 ms RTT · lower is better', a: '210 ms', an: 210, b: '426 ms', bn: 426, mult: '2×', word: 'faster first paint', was: 'Recorded 2026-11-26: Culm 214 ms' },
+  { key: 'js', label: 'Motion JS', title: 'JavaScript shipped by a motion site', unit: 'raw bytes, median · against Astro + GSAP 3.15.1', a: '7,796 B', an: 7796, b: '113,762 B', bn: 113762, mult: '14.6×', word: 'less JavaScript', was: 'Recorded 2026-11-26: Culm 8,768 B' },
+]
+const benchPanel = (s) =>
+  panel('bench', s.key, [
+    bars(s.title, s.unit, [['Culm', s.a, s.an, true], [s.key === 'js' ? 'Astro + GSAP' : 'Astro 7.4.13', s.b, s.bn]]),
+    hrow([tx('p', s.mult, T.stat), tx('p', s.word, T.strong)], { gap: 14, align: 'end', wrap: true }),
+    tx('p', 'Culm rerun 2026-12-05 · Astro recorded 2026-11-26 · ' + s.was, T.small),
+  ], { gap: 22 })
+
+/** Two halves that stack at tablet width and below: the bench tabs and the small multiples need the room. */
+const pair = (a, b, base) => row([a, b], { width: 'fill', align: 'start', ...base }, { tablet: { direction: 'column' } })
 
 export const home = () =>
   frame([
@@ -53,27 +63,48 @@ export const home = () =>
         kicker('Open source · MIT · Node.js 22.18+ · not on npm yet'),
         display([{ text: 'The modern JS framework for the AI era' }, { text: '.', style: { color: C.amber } }]),
         twoUp(
-          half([lead('Your agent edits one JSON document. Culm checks every change and compiles static HTML and CSS. No runtime, no hydration.', 560)]),
-          half([hrow([btn('Get started', DOCS, true), link('Read the docs', DOCS, { size: 15 })], { gap: 28, wrap: true, align: 'center' }), code('$ git clone https://github.com/Culmjs/core\n$ cd core && npm ci && npm run pack:all')], { gap: 20 }),
+          half([lead('Your agent edits one JSON document. Culm checks every change and compiles static HTML and CSS. No runtime, no hydration.', 560), hrow([btn('Get started', DOCS, true), link('Read the docs', DOCS, { size: 15 })], { gap: 28, wrap: true, align: 'center' })], { gap: 24 }),
+          half([
+            tx('p', [{ text: '01  ', style: { color: C.amber } }, { text: 'Agents build faster, with fewer output tokens', link: { page: '/compare' }, style: { color: C.text } }], T.big, { phone: { size: 22 } }),
+            tx('p', [{ text: '02  ', style: { color: C.amber } }, { text: 'WebMCP: your forms and buttons as tools', link: { page: '/webmcp' }, style: { color: C.text } }], T.big, { phone: { size: 22 } }),
+            tx('p', [{ text: '03  ', style: { color: C.amber } }, { text: 'Generative UI, checked line by line', link: { page: '/generative-ui' }, style: { color: C.text } }], T.big, { phone: { size: 22 } }),
+          ], { gap: 14 }),
           { gap: 40 },
         ),
       ],
       { gap: 40, padding: [104, PADX, 88, PADX] },
     ),
 
-    // the two doors
-    row(
-      [
-        door('WebMCP', 'Declare your forms and buttons as tools a visiting agent can call.', 'Experimental · proved in Chromium with the testing flag only', '/webmcp', true),
-        door('Generative UI', 'Let your product\'s model stream a page that is checked line by line.', 'Every applied line leaves a valid surface', '/generative-ui', false),
-      ],
-      { width: 'fill', align: 'stretch', borderBottom: LINE },
-      { tablet: { direction: 'column' } },
-    ),
-
-    // WebMCP flow
+    // pillar 1: agents build faster
     section([
-      kicker('WebMCP · experimental'),
+      kicker('01 · For the agent that builds your site'),
+      h2big('Faster builds. Fewer output tokens. The same functional checks.'),
+      lead('One agent built the same briefs with Culm and with Astro. With Culm it writes JSON over MCP, Culm checks every write, and the site compiles to static HTML and CSS.', 760),
+      pair(
+        half(
+          [tabList('bench', BENCH.map((s) => [s.key, s.label])), col(BENCH.map(benchPanel), { padding: [32, PADX, 32, PADX], width: 'fill' })],
+          { border: LINE },
+          { id: 'benchtabs', state: [{ name: 'bench', values: BENCH.map((s) => s.key), initial: 'session' }] },
+        ),
+        half([
+          multiples([
+            bars('Motion: agent session', 'Median of 4 briefs', [['Culm', '90.9 s', 90.9, true], ['Astro + GSAP', '114.8 s', 114.8]]),
+            bars('Motion: output tokens', 'Total for 4 sites', [['Culm', '18,425', 18425, true], ['Astro + GSAP', '22,585', 22585]]),
+            bars('Motion: cost', 'Inside the run-to-run noise', [['Culm', '$0.1532', 0.1532, true], ['Astro + GSAP', '$0.1588', 0.1588]]),
+            bars('Motion: phone paint', 'LCP, 4× CPU', [['Culm', '214 ms', 214, true], ['Astro + GSAP', '442 ms', 442]]),
+            bars('Functional checks passed', 'Desktop and phone, 2026-11-26', [['Culm', '8 of 8', 8, true], ['Astro', '8 of 8', 8]]),
+            bars('Design score, blind-judged', 'Out of 20 · Astro leads: 0 wins, 2 ties, 6 losses', [['Culm', '17.875', 17.875, true], ['Astro', '19.375', 19.375]]),
+          ]),
+        ]),
+        { gap: 40 },
+      ),
+      bounds('How these were measured', 'Four static and four motion briefs, built by gpt-6.1-terra at low reasoning and measured in headless Chromium. Culm was rerun on main on 2026-12-05 with one session per brief, so a single draw can move a lot. Astro and Astro + GSAP were not rerun: their figures are from 2026-11-26. The design scores were not rerun and favour Astro. Lab results on short briefs, not a framework ranking.'),
+      hrow([btn('Every row of the comparison', '/compare', true), link('The rerun record', GH + '/blob/main/docs/comparison/stage-10d-astro-rerun.md', { size: 15 }), link('The trial record', GH + '/blob/main/docs/comparison/README.md', { size: 15 })], { gap: 28, wrap: true, align: 'center' }),
+    ]),
+
+    // pillar 2: WebMCP
+    section([
+      kicker('02 · WebMCP · experimental'),
       h2big('Your forms and buttons, as tools.'),
       lead('A site declares which forms, live loads, clicks and island acts are tools. A person turns them on, and in a browser that has document.modelContext the page registers the ones a visitor can see.', 760),
       webmcpFlow(),
@@ -82,51 +113,24 @@ export const home = () =>
       hrow([btn('WebMCP, step by step', '/webmcp', true), link('Declared tools in the docs', DOCS + '/actions', { size: 15 })], { gap: 28, wrap: true, align: 'center' }),
     ]),
 
-    // Generative UI flow
+    // pillar 3: generative UI
     section([
-      kicker('Generative UI'),
+      kicker('03 · Generative UI'),
       h2big('A page a model writes, checked line by line.'),
       lead('Your product calls its model and passes the text on. Culm applies each line on its own, refuses a bad one with its reason, and the stream goes on. The mount draws the patch and reports what the person does.', 760),
       genuiFlow(),
+      tx('p', 'The same six briefs, written by one model in three formats: 270 runs, 2026-12-05.', T.strong),
       renderStats(),
       renderBounds(),
       hrow([btn('Generative UI, step by step', '/generative-ui', true), link('The record', GH + '/blob/main/docs/comparison/stage-10d-render.md', { size: 15 })], { gap: 28, wrap: true, align: 'center' }),
     ]),
 
-    // the idea
-    section([
-      kicker('The idea in three sentences'),
-      col(
-        [
-          ['1', 'A site is one versioned JSON document.'],
-          ['2', 'People and agents change the document, never page code.'],
-          ['3', 'Culm checks the document and compiles it to static HTML and CSS, and it compiles nothing from a document that has problems.'],
-        ].map(([n, t]) =>
-          row([tx('p', n, { ...T.key, width: px(96) }), tx('p', t, T.big, { slot: { grow: 1 }, phone: { size: 22 } })], { gap: 14, padding: [28, 0, 28, 0], borderTop: LINE, width: 'fill', align: 'baseline' }),
-        ),
-        { width: 'fill' },
-      ),
-    ]),
-
     featureIndex(),
-
-    // measured
-    section([
-      headPair('Measured, with dates.', 'Each figure names its trial and its date. The comparison page has every row, the method, and the rows where the other side leads.'),
-      stats([
-        stat('404', 'Tokens for seven pages as Markdown twins, against 21,787 as HTML', 'Reading · two models · 2026-12-05'),
-        stat('214 ms', 'Phone paint against 426 ms for Astro 7.4.13', 'Static trial · 2026-11-26 · Culm rerun 2026-12-05: 210 ms'),
-        stat('8,768 B', 'JavaScript on a motion site against 113,762 B for Astro + GSAP 3.15.1', 'Motion trial · median · 2026-11-26 · Culm rerun 2026-12-05: 7,796 B'),
-      ]),
-      readingBounds(),
-      bounds('Against Astro, 2026-11-26 · and where Astro leads', 'Four briefs per arm, built by gpt-6.1-terra at low reasoning and measured in headless Chromium; Astro was not rerun on 2026-12-05. The trial\'s design scores favour Astro: Culm 17.875, Astro 19.375, out of 20 (not rerun). These are lab results on short briefs, not a framework ranking.'),
-      hrow([btn('See the full comparison', '/compare', true), link('Reading record', GH + '/blob/main/docs/comparison/stage-10a.md', { size: 15 }), link('Method and records', GH + '/tree/main/docs/comparison', { size: 15 })], { gap: 28, wrap: true, align: 'center' }),
-    ]),
 
     // start
     twoUp(
       col([h2('Start a site.'), lead('init writes a blank one-page site. dev previews it and reloads on save. Until the packages are on npm, you build them from a checkout.'), hrow([btn('Quick start', DOCS, true), link('Source on GitHub', GH, { size: 15 })], { gap: 28, wrap: true, align: 'center' })], { padding: PAD, gap: 28, justify: 'center', align: 'start' }, { slot: { grow: 1, basis: pct(50) } }),
-      half([col([code('$ node packages/tools/bin/culm.js init my-site --from .pack\n$ cd my-site && npm install\n$ npx culm dev')], { padding: PAD, justify: 'center', align: 'start', gap: 28 }, { slot: { grow: 1 } })], { borderLeft: LINE, bg: C.inset }, { phone: { borderLeft: { width: 0, color: C.line } } }),
+      half([col([code('$ git clone https://github.com/Culmjs/core\n$ cd core && npm ci && npm run pack:all\n$ node packages/tools/bin/culm.js init my-site --from .pack\n$ cd my-site && npm install && npx culm dev')], { padding: PAD, justify: 'center', align: 'start', gap: 28 }, { slot: { grow: 1 } })], { borderLeft: LINE, bg: C.inset }, { phone: { borderLeft: { width: 0, color: C.line } } }),
     ),
   ])
 

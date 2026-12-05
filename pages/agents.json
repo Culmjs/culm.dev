@@ -2720,406 +2720,154 @@
                 },
                 "children": [
                   {
-                    "kind": "row",
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "describe  ",
+                          "style": {
+                            "weight": 700,
+                            "color": "#FF9400"
+                          }
+                        },
+                        {
+                          "text": "Get the revision, the pages and the authoring guide."
+                        }
+                      ]
+                    },
                     "style": {
                       "base": {
-                        "gap": 14,
-                        "padding": [
-                          16,
-                          0,
-                          16,
-                          0
-                        ],
-                        "borderTop": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        },
-                        "width": "fill",
-                        "align": "baseline"
+                        "size": 15,
+                        "lineHeight": 1.5
                       }
                     },
-                    "children": [
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "describe"
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 15,
-                            "weight": 700,
-                            "color": "#FF9400",
-                            "width": {
-                              "n": 150,
-                              "unit": "px"
-                            }
-                          }
-                        },
-                        "id": "p1n37"
-                      },
-                      {
-                        "kind": "text",
-                        "slot": {
-                          "grow": 1
-                        },
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "Get the revision, the pages and the authoring guide."
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 15,
-                            "lineHeight": 1.5
-                          }
-                        },
-                        "id": "p1n38"
-                      }
-                    ],
                     "id": "p1n36"
                   },
                   {
-                    "kind": "row",
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "write  ",
+                          "style": {
+                            "weight": 700,
+                            "color": "#FF9400"
+                          }
+                        },
+                        {
+                          "text": "Apply up to 32 ordered JSON edits: insert, update, move, remove, theme and pages."
+                        }
+                      ]
+                    },
                     "style": {
                       "base": {
-                        "gap": 14,
-                        "padding": [
-                          16,
-                          0,
-                          16,
-                          0
-                        ],
-                        "borderTop": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        },
-                        "width": "fill",
-                        "align": "baseline"
+                        "size": 15,
+                        "lineHeight": 1.5
                       }
                     },
-                    "children": [
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "write"
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 15,
+                    "id": "p1n37"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "find  ",
+                          "style": {
                             "weight": 700,
-                            "color": "#FF9400",
-                            "width": {
-                              "n": 150,
-                              "unit": "px"
-                            }
+                            "color": "#FF9400"
                           }
                         },
-                        "id": "p1n3a"
-                      },
-                      {
-                        "kind": "text",
-                        "slot": {
-                          "grow": 1
-                        },
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "Apply up to 32 ordered JSON edits: insert, update, move, remove, theme and pages."
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 15,
-                            "lineHeight": 1.5
-                          }
-                        },
-                        "id": "p1n3b"
+                        {
+                          "text": "List sections or look up the node to change."
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 15,
+                        "lineHeight": 1.5
                       }
-                    ],
+                    },
+                    "id": "p1n38"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "measure  ",
+                          "style": {
+                            "weight": 700,
+                            "color": "#FF9400"
+                          }
+                        },
+                        {
+                          "text": "Check the rendered layout in Chromium, including at phone width."
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 15,
+                        "lineHeight": 1.5
+                      }
+                    },
                     "id": "p1n39"
                   },
                   {
-                    "kind": "row",
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "render  ",
+                          "style": {
+                            "weight": 700,
+                            "color": "#FF9400"
+                          }
+                        },
+                        {
+                          "text": "Export a node or section as a checked PNG, WebP or SVG."
+                        }
+                      ]
+                    },
                     "style": {
                       "base": {
-                        "gap": 14,
-                        "padding": [
-                          16,
-                          0,
-                          16,
-                          0
-                        ],
-                        "borderTop": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        },
-                        "width": "fill",
-                        "align": "baseline"
+                        "size": 15,
+                        "lineHeight": 1.5
                       }
                     },
-                    "children": [
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "find"
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 15,
-                            "weight": 700,
-                            "color": "#FF9400",
-                            "width": {
-                              "n": 150,
-                              "unit": "px"
-                            }
-                          }
-                        },
-                        "id": "p1n3d"
-                      },
-                      {
-                        "kind": "text",
-                        "slot": {
-                          "grow": 1
-                        },
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "List sections or look up the node to change."
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 15,
-                            "lineHeight": 1.5
-                          }
-                        },
-                        "id": "p1n3e"
-                      }
-                    ],
-                    "id": "p1n3c"
+                    "id": "p1n3a"
                   },
                   {
-                    "kind": "row",
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "build  ",
+                          "style": {
+                            "weight": 700,
+                            "color": "#FF9400"
+                          }
+                        },
+                        {
+                          "text": "Export the checked site."
+                        }
+                      ]
+                    },
                     "style": {
                       "base": {
-                        "gap": 14,
-                        "padding": [
-                          16,
-                          0,
-                          16,
-                          0
-                        ],
-                        "borderTop": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        },
-                        "width": "fill",
-                        "align": "baseline"
+                        "size": 15,
+                        "lineHeight": 1.5
                       }
                     },
-                    "children": [
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "measure"
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 15,
-                            "weight": 700,
-                            "color": "#FF9400",
-                            "width": {
-                              "n": 150,
-                              "unit": "px"
-                            }
-                          }
-                        },
-                        "id": "p1n3g"
-                      },
-                      {
-                        "kind": "text",
-                        "slot": {
-                          "grow": 1
-                        },
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "Check the rendered layout in Chromium, including at phone width."
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 15,
-                            "lineHeight": 1.5
-                          }
-                        },
-                        "id": "p1n3h"
-                      }
-                    ],
-                    "id": "p1n3f"
-                  },
-                  {
-                    "kind": "row",
-                    "style": {
-                      "base": {
-                        "gap": 14,
-                        "padding": [
-                          16,
-                          0,
-                          16,
-                          0
-                        ],
-                        "borderTop": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        },
-                        "width": "fill",
-                        "align": "baseline"
-                      }
-                    },
-                    "children": [
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "render"
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 15,
-                            "weight": 700,
-                            "color": "#FF9400",
-                            "width": {
-                              "n": 150,
-                              "unit": "px"
-                            }
-                          }
-                        },
-                        "id": "p1n3j"
-                      },
-                      {
-                        "kind": "text",
-                        "slot": {
-                          "grow": 1
-                        },
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "Export a node or section as a checked PNG, WebP or SVG."
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 15,
-                            "lineHeight": 1.5
-                          }
-                        },
-                        "id": "p1n3k"
-                      }
-                    ],
-                    "id": "p1n3i"
-                  },
-                  {
-                    "kind": "row",
-                    "style": {
-                      "base": {
-                        "gap": 14,
-                        "padding": [
-                          16,
-                          0,
-                          16,
-                          0
-                        ],
-                        "borderTop": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        },
-                        "width": "fill",
-                        "align": "baseline"
-                      }
-                    },
-                    "children": [
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "build"
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 15,
-                            "weight": 700,
-                            "color": "#FF9400",
-                            "width": {
-                              "n": 150,
-                              "unit": "px"
-                            }
-                          }
-                        },
-                        "id": "p1n3m"
-                      },
-                      {
-                        "kind": "text",
-                        "slot": {
-                          "grow": 1
-                        },
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "Export the checked site."
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 15,
-                            "lineHeight": 1.5
-                          }
-                        },
-                        "id": "p1n3n"
-                      }
-                    ],
-                    "id": "p1n3l"
+                    "id": "p1n3b"
                   }
                 ],
                 "id": "p1n35"
@@ -3185,7 +2933,7 @@
                         }
                       }
                     },
-                    "id": "p1n3q"
+                    "id": "p1n3e"
                   },
                   {
                     "kind": "text",
@@ -3211,10 +2959,10 @@
                         }
                       }
                     },
-                    "id": "p1n3r"
+                    "id": "p1n3f"
                   }
                 ],
-                "id": "p1n3p"
+                "id": "p1n3d"
               },
               {
                 "kind": "row",
@@ -3280,7 +3028,7 @@
                             "width": "fill"
                           }
                         },
-                        "id": "p1n3u"
+                        "id": "p1n3i"
                       },
                       {
                         "kind": "column",
@@ -3480,16 +3228,16 @@
                                     ]
                                   }
                                 },
-                                "id": "p1n3x"
+                                "id": "p1n3l"
                               }
                             ],
-                            "id": "p1n3w"
+                            "id": "p1n3k"
                           }
                         ],
-                        "id": "p1n3v"
+                        "id": "p1n3j"
                       }
                     ],
-                    "id": "p1n3t"
+                    "id": "p1n3h"
                   },
                   {
                     "kind": "column",
@@ -3548,7 +3296,7 @@
                             "width": "fill"
                           }
                         },
-                        "id": "p1n3z"
+                        "id": "p1n3n"
                       },
                       {
                         "kind": "column",
@@ -3599,7 +3347,7 @@
                                 "size": 54
                               }
                             },
-                            "id": "p1n41"
+                            "id": "p1n3p"
                           },
                           {
                             "kind": "text",
@@ -3617,16 +3365,16 @@
                                 "weight": 700
                               }
                             },
-                            "id": "p1n42"
+                            "id": "p1n3q"
                           }
                         ],
-                        "id": "p1n40"
+                        "id": "p1n3o"
                       }
                     ],
-                    "id": "p1n3y"
+                    "id": "p1n3m"
                   }
                 ],
-                "id": "p1n3s"
+                "id": "p1n3g"
               },
               {
                 "kind": "row",
@@ -3675,7 +3423,7 @@
                         }
                       }
                     },
-                    "id": "p1n44"
+                    "id": "p1n3s"
                   },
                   {
                     "kind": "text",
@@ -3705,13 +3453,13 @@
                         "lineHeight": 1.5
                       }
                     },
-                    "id": "p1n45"
+                    "id": "p1n3t"
                   }
                 ],
-                "id": "p1n43"
+                "id": "p1n3r"
               }
             ],
-            "id": "p1n3o"
+            "id": "p1n3c"
           },
           {
             "kind": "column",
@@ -3787,10 +3535,10 @@
                             }
                           }
                         },
-                        "id": "p1n49"
+                        "id": "p1n3x"
                       }
                     ],
-                    "id": "p1n48"
+                    "id": "p1n3w"
                   },
                   {
                     "kind": "column",
@@ -3826,366 +3574,153 @@
                             }
                           }
                         },
-                        "id": "p1n4b"
+                        "id": "p1n3z"
                       }
                     ],
-                    "id": "p1n4a"
+                    "id": "p1n3y"
                   }
                 ],
-                "id": "p1n47"
+                "id": "p1n3v"
               },
               {
                 "kind": "column",
                 "style": {
                   "base": {
                     "width": "fill",
-                    "borderBottom": {
-                      "width": 1,
-                      "color": "#3F3E39"
-                    }
+                    "gap": 12
                   }
                 },
                 "children": [
                   {
-                    "kind": "row",
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "Required content  ",
+                          "style": {
+                            "weight": 700,
+                            "color": "#FF9400"
+                          }
+                        },
+                        {
+                          "text": "A node marked required cannot be removed, hidden or emptied. Forms and fields are required unless marked otherwise. Taking one out is a decision: change the mark first."
+                        }
+                      ]
+                    },
                     "style": {
                       "base": {
-                        "gap": 14,
-                        "padding": [
-                          16,
-                          0,
-                          16,
-                          0
-                        ],
-                        "borderTop": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        },
-                        "width": "fill",
-                        "align": "baseline"
+                        "size": 15,
+                        "lineHeight": 1.5
                       }
                     },
-                    "children": [
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "Required content"
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 15,
-                            "weight": 700,
-                            "color": "#FF9400",
-                            "width": {
-                              "n": 150,
-                              "unit": "px"
-                            }
-                          }
-                        },
-                        "id": "p1n4e"
-                      },
-                      {
-                        "kind": "text",
-                        "slot": {
-                          "grow": 1
-                        },
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "A node marked required cannot be removed, hidden or emptied. Forms and fields are required unless marked otherwise. Taking one out is a decision: change the mark first."
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 15,
-                            "lineHeight": 1.5
-                          }
-                        },
-                        "id": "p1n4f"
-                      }
-                    ],
-                    "id": "p1n4d"
+                    "id": "p1n41"
                   },
                   {
-                    "kind": "row",
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "Text range  ",
+                          "style": {
+                            "weight": 700,
+                            "color": "#FF9400"
+                          }
+                        },
+                        {
+                          "text": "A site-wide range of text sizes, with a larger one for display headings. A size outside it is refused with POLICY_VIOLATION, rule textRange."
+                        }
+                      ]
+                    },
                     "style": {
                       "base": {
-                        "gap": 14,
-                        "padding": [
-                          16,
-                          0,
-                          16,
-                          0
-                        ],
-                        "borderTop": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        },
-                        "width": "fill",
-                        "align": "baseline"
+                        "size": 15,
+                        "lineHeight": 1.5
                       }
                     },
-                    "children": [
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "Text range"
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 15,
-                            "weight": 700,
-                            "color": "#FF9400",
-                            "width": {
-                              "n": 150,
-                              "unit": "px"
-                            }
-                          }
-                        },
-                        "id": "p1n4h"
-                      },
-                      {
-                        "kind": "text",
-                        "slot": {
-                          "grow": 1
-                        },
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "A site-wide range of text sizes, with a larger one for display headings. A size outside it is refused with POLICY_VIOLATION, rule textRange."
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 15,
-                            "lineHeight": 1.5
-                          }
-                        },
-                        "id": "p1n4i"
-                      }
-                    ],
-                    "id": "p1n4g"
+                    "id": "p1n42"
                   },
                   {
-                    "kind": "row",
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "31 checks  ",
+                          "style": {
+                            "weight": 700,
+                            "color": "#FF9400"
+                          }
+                        },
+                        {
+                          "text": "Measure runs 31 checks on the rendered page at 1280, 834 and 390 wide, light and dark, in each text direction: overflow, overlap, contrast, tap targets, sideways scroll and design findings, each with a fix."
+                        }
+                      ]
+                    },
                     "style": {
                       "base": {
-                        "gap": 14,
-                        "padding": [
-                          16,
-                          0,
-                          16,
-                          0
-                        ],
-                        "borderTop": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        },
-                        "width": "fill",
-                        "align": "baseline"
+                        "size": 15,
+                        "lineHeight": 1.5
                       }
                     },
-                    "children": [
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "31 checks"
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 15,
-                            "weight": 700,
-                            "color": "#FF9400",
-                            "width": {
-                              "n": 150,
-                              "unit": "px"
-                            }
-                          }
-                        },
-                        "id": "p1n4k"
-                      },
-                      {
-                        "kind": "text",
-                        "slot": {
-                          "grow": 1
-                        },
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "Measure runs 31 checks on the rendered page at 1280, 834 and 390 wide, light and dark, in each text direction: overflow, overlap, contrast, tap targets, sideways scroll and design findings, each with a fix."
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 15,
-                            "lineHeight": 1.5
-                          }
-                        },
-                        "id": "p1n4l"
-                      }
-                    ],
-                    "id": "p1n4j"
+                    "id": "p1n43"
                   },
                   {
-                    "kind": "row",
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "Whole batches  ",
+                          "style": {
+                            "weight": 700,
+                            "color": "#FF9400"
+                          }
+                        },
+                        {
+                          "text": "A batch is saved whole or not at all, and a request key applies once."
+                        }
+                      ]
+                    },
                     "style": {
                       "base": {
-                        "gap": 14,
-                        "padding": [
-                          16,
-                          0,
-                          16,
-                          0
-                        ],
-                        "borderTop": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        },
-                        "width": "fill",
-                        "align": "baseline"
+                        "size": 15,
+                        "lineHeight": 1.5
                       }
                     },
-                    "children": [
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "Whole batches"
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 15,
-                            "weight": 700,
-                            "color": "#FF9400",
-                            "width": {
-                              "n": 150,
-                              "unit": "px"
-                            }
-                          }
-                        },
-                        "id": "p1n4n"
-                      },
-                      {
-                        "kind": "text",
-                        "slot": {
-                          "grow": 1
-                        },
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "A batch is saved whole or not at all, and a request key applies once."
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 15,
-                            "lineHeight": 1.5
-                          }
-                        },
-                        "id": "p1n4o"
-                      }
-                    ],
-                    "id": "p1n4m"
+                    "id": "p1n44"
                   },
                   {
-                    "kind": "row",
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "Budgets  ",
+                          "style": {
+                            "weight": 700,
+                            "color": "#FF9400"
+                          }
+                        },
+                        {
+                          "text": "A page may use 16,000 bytes of CSS, 2,000 elements and 12 levels of nesting. This site is held to them."
+                        }
+                      ]
+                    },
                     "style": {
                       "base": {
-                        "gap": 14,
-                        "padding": [
-                          16,
-                          0,
-                          16,
-                          0
-                        ],
-                        "borderTop": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        },
-                        "width": "fill",
-                        "align": "baseline"
+                        "size": 15,
+                        "lineHeight": 1.5
                       }
                     },
-                    "children": [
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "Budgets"
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 15,
-                            "weight": 700,
-                            "color": "#FF9400",
-                            "width": {
-                              "n": 150,
-                              "unit": "px"
-                            }
-                          }
-                        },
-                        "id": "p1n4q"
-                      },
-                      {
-                        "kind": "text",
-                        "slot": {
-                          "grow": 1
-                        },
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "A page may use 16,000 bytes of CSS, 2,000 elements and 12 levels of nesting. This site is held to them."
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 15,
-                            "lineHeight": 1.5
-                          }
-                        },
-                        "id": "p1n4r"
-                      }
-                    ],
-                    "id": "p1n4p"
+                    "id": "p1n45"
                   }
                 ],
-                "id": "p1n4c"
+                "id": "p1n40"
               }
             ],
-            "id": "p1n46"
+            "id": "p1n3u"
           },
           {
             "kind": "column",
@@ -4261,10 +3796,10 @@
                             }
                           }
                         },
-                        "id": "p1n4v"
+                        "id": "p1n49"
                       }
                     ],
-                    "id": "p1n4u"
+                    "id": "p1n48"
                   },
                   {
                     "kind": "column",
@@ -4300,425 +3835,178 @@
                             }
                           }
                         },
-                        "id": "p1n4x"
+                        "id": "p1n4b"
                       }
                     ],
-                    "id": "p1n4w"
+                    "id": "p1n4a"
                   }
                 ],
-                "id": "p1n4t"
+                "id": "p1n47"
               },
               {
-                "kind": "grid",
-                "props": {
-                  "cols": 3,
-                  "tabletCols": 2,
-                  "phoneCols": 1
-                },
+                "kind": "column",
                 "style": {
                   "base": {
                     "width": "fill",
-                    "borderRight": {
-                      "width": 1,
-                      "color": "#3F3E39"
-                    },
-                    "borderBottom": {
-                      "width": 1,
-                      "color": "#3F3E39"
-                    },
-                    "gap": 0
+                    "gap": 12
                   }
                 },
                 "children": [
                   {
-                    "kind": "column",
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "Layers  ",
+                          "style": {
+                            "weight": 700,
+                            "color": "#FF9400"
+                          }
+                        },
+                        {
+                          "text": "Style layers on every node for tablet, phone, dark mode, hover, pressed and focus, and for declared states that triggers change."
+                        }
+                      ]
+                    },
                     "style": {
                       "base": {
-                        "gap": 10,
-                        "padding": [
-                          24,
-                          24,
-                          28,
-                          24
-                        ],
-                        "borderTop": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        },
-                        "borderLeft": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        }
+                        "size": 15,
+                        "lineHeight": 1.5
                       }
                     },
-                    "children": [
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "h3",
-                          "runs": [
-                            {
-                              "text": "Layers"
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 24,
-                            "weight": 800,
-                            "lineHeight": 1.1,
-                            "letterSpacing": -0.02
-                          }
-                        },
-                        "id": "p1n50"
-                      },
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "Style layers on every node for tablet, phone, dark mode, hover, pressed and focus, and for declared states that triggers change."
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 15,
-                            "lineHeight": 1.5,
-                            "color": "#ADA897"
-                          }
-                        },
-                        "id": "p1n51"
-                      }
-                    ],
-                    "id": "p1n4z"
+                    "id": "p1n4d"
                   },
                   {
-                    "kind": "column",
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "Data  ",
+                          "style": {
+                            "weight": 700,
+                            "color": "#FF9400"
+                          }
+                        },
+                        {
+                          "text": "List nodes filter, sort, group and nest over rows you pass in. Rows are checked against declared fields before anything compiles."
+                        }
+                      ]
+                    },
                     "style": {
                       "base": {
-                        "gap": 10,
-                        "padding": [
-                          24,
-                          24,
-                          28,
-                          24
-                        ],
-                        "borderTop": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        },
-                        "borderLeft": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        }
+                        "size": 15,
+                        "lineHeight": 1.5
                       }
                     },
-                    "children": [
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "h3",
-                          "runs": [
-                            {
-                              "text": "Data"
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 24,
-                            "weight": 800,
-                            "lineHeight": 1.1,
-                            "letterSpacing": -0.02
-                          }
-                        },
-                        "id": "p1n53"
-                      },
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "List nodes filter, sort, group and nest over rows you pass in. Rows are checked against declared fields before anything compiles."
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 15,
-                            "lineHeight": 1.5,
-                            "color": "#ADA897"
-                          }
-                        },
-                        "id": "p1n54"
-                      }
-                    ],
-                    "id": "p1n52"
+                    "id": "p1n4e"
                   },
                   {
-                    "kind": "column",
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "Live data  ",
+                          "style": {
+                            "weight": 700,
+                            "color": "#FF9400"
+                          }
+                        },
+                        {
+                          "text": "A page can read a web service in the visitor's browser: a list, a form that saves, a sign-in. Opt-in, loaded only on a page that has a live node."
+                        }
+                      ]
+                    },
                     "style": {
                       "base": {
-                        "gap": 10,
-                        "padding": [
-                          24,
-                          24,
-                          28,
-                          24
-                        ],
-                        "borderTop": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        },
-                        "borderLeft": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        }
+                        "size": 15,
+                        "lineHeight": 1.5
                       }
                     },
-                    "children": [
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "h3",
-                          "runs": [
-                            {
-                              "text": "Live data"
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 24,
-                            "weight": 800,
-                            "lineHeight": 1.1,
-                            "letterSpacing": -0.02
-                          }
-                        },
-                        "id": "p1n56"
-                      },
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "A page can read a web service in the visitor's browser: a list, a form that saves, a sign-in. Opt-in, loaded only on a page that has a live node."
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 15,
-                            "lineHeight": 1.5,
-                            "color": "#ADA897"
-                          }
-                        },
-                        "id": "p1n57"
-                      }
-                    ],
-                    "id": "p1n55"
+                    "id": "p1n4f"
                   },
                   {
-                    "kind": "column",
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "History  ",
+                          "style": {
+                            "weight": 700,
+                            "color": "#FF9400"
+                          }
+                        },
+                        {
+                          "text": "Every change is a revision. diffSites compares two; restore commits an old one as a new revision, and the history is kept."
+                        }
+                      ]
+                    },
                     "style": {
                       "base": {
-                        "gap": 10,
-                        "padding": [
-                          24,
-                          24,
-                          28,
-                          24
-                        ],
-                        "borderTop": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        },
-                        "borderLeft": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        }
+                        "size": 15,
+                        "lineHeight": 1.5
                       }
                     },
-                    "children": [
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "h3",
-                          "runs": [
-                            {
-                              "text": "History"
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 24,
-                            "weight": 800,
-                            "lineHeight": 1.1,
-                            "letterSpacing": -0.02
-                          }
-                        },
-                        "id": "p1n59"
-                      },
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "Every change is a revision. diffSites compares two; restore commits an old one as a new revision, and the history is kept."
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 15,
-                            "lineHeight": 1.5,
-                            "color": "#ADA897"
-                          }
-                        },
-                        "id": "p1n5a"
-                      }
-                    ],
-                    "id": "p1n58"
+                    "id": "p1n4g"
                   },
                   {
-                    "kind": "column",
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "Import  ",
+                          "style": {
+                            "weight": 700,
+                            "color": "#FF9400"
+                          }
+                        },
+                        {
+                          "text": "In full mode, write imports HTML and CSS, literal JSX or JSONC into editable nodes. Unsupported elements and selectors are reported."
+                        }
+                      ]
+                    },
                     "style": {
                       "base": {
-                        "gap": 10,
-                        "padding": [
-                          24,
-                          24,
-                          28,
-                          24
-                        ],
-                        "borderTop": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        },
-                        "borderLeft": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        }
+                        "size": 15,
+                        "lineHeight": 1.5
                       }
                     },
-                    "children": [
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "h3",
-                          "runs": [
-                            {
-                              "text": "Import"
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 24,
-                            "weight": 800,
-                            "lineHeight": 1.1,
-                            "letterSpacing": -0.02
-                          }
-                        },
-                        "id": "p1n5c"
-                      },
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "In full mode, write imports HTML and CSS, literal JSX or JSONC into editable nodes. Unsupported elements and selectors are reported."
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 15,
-                            "lineHeight": 1.5,
-                            "color": "#ADA897"
-                          }
-                        },
-                        "id": "p1n5d"
-                      }
-                    ],
-                    "id": "p1n5b"
+                    "id": "p1n4h"
                   },
                   {
-                    "kind": "column",
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "Graphics  ",
+                          "style": {
+                            "weight": 700,
+                            "color": "#FF9400"
+                          }
+                        },
+                        {
+                          "text": "Charts, diagrams, contours and stamps are shape nodes. render exports a node as a checked PNG, WebP or SVG."
+                        }
+                      ]
+                    },
                     "style": {
                       "base": {
-                        "gap": 10,
-                        "padding": [
-                          24,
-                          24,
-                          28,
-                          24
-                        ],
-                        "borderTop": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        },
-                        "borderLeft": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        }
+                        "size": 15,
+                        "lineHeight": 1.5
                       }
                     },
-                    "children": [
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "h3",
-                          "runs": [
-                            {
-                              "text": "Graphics"
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 24,
-                            "weight": 800,
-                            "lineHeight": 1.1,
-                            "letterSpacing": -0.02
-                          }
-                        },
-                        "id": "p1n5f"
-                      },
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "Charts, diagrams, contours and stamps are shape nodes. render exports a node as a checked PNG, WebP or SVG."
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 15,
-                            "lineHeight": 1.5,
-                            "color": "#ADA897"
-                          }
-                        },
-                        "id": "p1n5g"
-                      }
-                    ],
-                    "id": "p1n5e"
+                    "id": "p1n4i"
                   }
                 ],
-                "id": "p1n4y"
+                "id": "p1n4c"
               }
             ],
-            "id": "p1n4s"
+            "id": "p1n46"
           },
           {
             "kind": "column",
@@ -4794,10 +4082,10 @@
                             }
                           }
                         },
-                        "id": "p1n5k"
+                        "id": "p1n4m"
                       }
                     ],
-                    "id": "p1n5j"
+                    "id": "p1n4l"
                   },
                   {
                     "kind": "column",
@@ -4833,13 +4121,13 @@
                             }
                           }
                         },
-                        "id": "p1n5m"
+                        "id": "p1n4o"
                       }
                     ],
-                    "id": "p1n5l"
+                    "id": "p1n4n"
                   }
                 ],
-                "id": "p1n5i"
+                "id": "p1n4k"
               },
               {
                 "kind": "row",
@@ -4886,7 +4174,7 @@
                             }
                           }
                         },
-                        "id": "p1n5p"
+                        "id": "p1n4r"
                       },
                       {
                         "kind": "row",
@@ -4919,7 +4207,7 @@
                                 "weight": 700
                               }
                             },
-                            "id": "p1n5r"
+                            "id": "p1n4t"
                           },
                           {
                             "kind": "text",
@@ -4937,13 +4225,13 @@
                                 "color": "#ADA897"
                               }
                             },
-                            "id": "p1n5s"
+                            "id": "p1n4u"
                           }
                         ],
-                        "id": "p1n5q"
+                        "id": "p1n4s"
                       }
                     ],
-                    "id": "p1n5o"
+                    "id": "p1n4q"
                   },
                   {
                     "kind": "column",
@@ -4977,7 +4265,7 @@
                             }
                           }
                         },
-                        "id": "p1n5u"
+                        "id": "p1n4w"
                       },
                       {
                         "kind": "row",
@@ -5010,7 +4298,7 @@
                                 "weight": 700
                               }
                             },
-                            "id": "p1n5w"
+                            "id": "p1n4y"
                           },
                           {
                             "kind": "text",
@@ -5028,16 +4316,16 @@
                                 "color": "#ADA897"
                               }
                             },
-                            "id": "p1n5x"
+                            "id": "p1n4z"
                           }
                         ],
-                        "id": "p1n5v"
+                        "id": "p1n4x"
                       }
                     ],
-                    "id": "p1n5t"
+                    "id": "p1n4v"
                   }
                 ],
-                "id": "p1n5n"
+                "id": "p1n4p"
               },
               {
                 "kind": "row",
@@ -5084,7 +4372,7 @@
                             }
                           }
                         },
-                        "id": "p1n60"
+                        "id": "p1n52"
                       },
                       {
                         "kind": "row",
@@ -5117,7 +4405,7 @@
                                 "weight": 700
                               }
                             },
-                            "id": "p1n62"
+                            "id": "p1n54"
                           },
                           {
                             "kind": "text",
@@ -5135,13 +4423,13 @@
                                 "color": "#ADA897"
                               }
                             },
-                            "id": "p1n63"
+                            "id": "p1n55"
                           }
                         ],
-                        "id": "p1n61"
+                        "id": "p1n53"
                       }
                     ],
-                    "id": "p1n5z"
+                    "id": "p1n51"
                   },
                   {
                     "kind": "column",
@@ -5175,7 +4463,7 @@
                             }
                           }
                         },
-                        "id": "p1n65"
+                        "id": "p1n57"
                       },
                       {
                         "kind": "row",
@@ -5208,7 +4496,7 @@
                                 "weight": 700
                               }
                             },
-                            "id": "p1n67"
+                            "id": "p1n59"
                           },
                           {
                             "kind": "text",
@@ -5226,19 +4514,19 @@
                                 "color": "#ADA897"
                               }
                             },
-                            "id": "p1n68"
+                            "id": "p1n5a"
                           }
                         ],
-                        "id": "p1n66"
+                        "id": "p1n58"
                       }
                     ],
-                    "id": "p1n64"
+                    "id": "p1n56"
                   }
                 ],
-                "id": "p1n5y"
+                "id": "p1n50"
               }
             ],
-            "id": "p1n5h"
+            "id": "p1n4j"
           },
           {
             "kind": "column",
@@ -5314,10 +4602,10 @@
                             }
                           }
                         },
-                        "id": "p1n6c"
+                        "id": "p1n5e"
                       }
                     ],
-                    "id": "p1n6b"
+                    "id": "p1n5d"
                   },
                   {
                     "kind": "column",
@@ -5353,13 +4641,13 @@
                             }
                           }
                         },
-                        "id": "p1n6e"
+                        "id": "p1n5g"
                       }
                     ],
-                    "id": "p1n6d"
+                    "id": "p1n5f"
                   }
                 ],
-                "id": "p1n6a"
+                "id": "p1n5c"
               },
               {
                 "kind": "column",
@@ -5440,7 +4728,7 @@
                                 "weight": 700
                               }
                             },
-                            "id": "p1n6i"
+                            "id": "p1n5k"
                           },
                           {
                             "kind": "text",
@@ -5458,10 +4746,10 @@
                                 "color": "#ADA897"
                               }
                             },
-                            "id": "p1n6j"
+                            "id": "p1n5l"
                           }
                         ],
-                        "id": "p1n6h"
+                        "id": "p1n5j"
                       },
                       {
                         "kind": "column",
@@ -5503,7 +4791,7 @@
                                 "weight": 700
                               }
                             },
-                            "id": "p1n6l"
+                            "id": "p1n5n"
                           },
                           {
                             "kind": "text",
@@ -5521,10 +4809,10 @@
                                 "color": "#ADA897"
                               }
                             },
-                            "id": "p1n6m"
+                            "id": "p1n5o"
                           }
                         ],
-                        "id": "p1n6k"
+                        "id": "p1n5m"
                       },
                       {
                         "kind": "column",
@@ -5566,7 +4854,7 @@
                                 "weight": 700
                               }
                             },
-                            "id": "p1n6o"
+                            "id": "p1n5q"
                           },
                           {
                             "kind": "text",
@@ -5584,10 +4872,10 @@
                                 "color": "#ADA897"
                               }
                             },
-                            "id": "p1n6p"
+                            "id": "p1n5r"
                           }
                         ],
-                        "id": "p1n6n"
+                        "id": "p1n5p"
                       },
                       {
                         "kind": "column",
@@ -5629,7 +4917,7 @@
                                 "weight": 700
                               }
                             },
-                            "id": "p1n6r"
+                            "id": "p1n5t"
                           },
                           {
                             "kind": "text",
@@ -5647,13 +4935,13 @@
                                 "color": "#ADA897"
                               }
                             },
-                            "id": "p1n6s"
+                            "id": "p1n5u"
                           }
                         ],
-                        "id": "p1n6q"
+                        "id": "p1n5s"
                       }
                     ],
-                    "id": "p1n6g"
+                    "id": "p1n5i"
                   },
                   {
                     "kind": "row",
@@ -5741,7 +5029,7 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "p1n6w"
+                                "id": "p1n5y"
                               },
                               {
                                 "kind": "text",
@@ -5760,7 +5048,7 @@
                                     "lineHeight": 1.25
                                   }
                                 },
-                                "id": "p1n6x"
+                                "id": "p1n5z"
                               },
                               {
                                 "kind": "text",
@@ -5779,13 +5067,13 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "p1n6y"
+                                "id": "p1n60"
                               }
                             ],
-                            "id": "p1n6v"
+                            "id": "p1n5x"
                           }
                         ],
-                        "id": "p1n6u"
+                        "id": "p1n5w"
                       },
                       {
                         "kind": "box",
@@ -5814,7 +5102,7 @@
                           }
                         },
                         "children": [],
-                        "id": "p1n6z"
+                        "id": "p1n61"
                       },
                       {
                         "kind": "box",
@@ -5843,7 +5131,7 @@
                           }
                         },
                         "children": [],
-                        "id": "p1n70"
+                        "id": "p1n62"
                       },
                       {
                         "kind": "box",
@@ -5872,10 +5160,10 @@
                           }
                         },
                         "children": [],
-                        "id": "p1n71"
+                        "id": "p1n63"
                       }
                     ],
-                    "id": "p1n6t"
+                    "id": "p1n5v"
                   },
                   {
                     "kind": "row",
@@ -5916,7 +5204,7 @@
                           }
                         },
                         "children": [],
-                        "id": "p1n73"
+                        "id": "p1n65"
                       },
                       {
                         "kind": "column",
@@ -5992,7 +5280,7 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "p1n76"
+                                "id": "p1n68"
                               },
                               {
                                 "kind": "text",
@@ -6011,7 +5299,7 @@
                                     "lineHeight": 1.25
                                   }
                                 },
-                                "id": "p1n77"
+                                "id": "p1n69"
                               },
                               {
                                 "kind": "text",
@@ -6030,7 +5318,7 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "p1n78"
+                                "id": "p1n6a"
                               },
                               {
                                 "kind": "text",
@@ -6049,13 +5337,13 @@
                                     "color": "#FF9400"
                                   }
                                 },
-                                "id": "p1n79"
+                                "id": "p1n6b"
                               }
                             ],
-                            "id": "p1n75"
+                            "id": "p1n67"
                           }
                         ],
-                        "id": "p1n74"
+                        "id": "p1n66"
                       },
                       {
                         "kind": "box",
@@ -6084,7 +5372,7 @@
                           }
                         },
                         "children": [],
-                        "id": "p1n7a"
+                        "id": "p1n6c"
                       },
                       {
                         "kind": "box",
@@ -6113,10 +5401,10 @@
                           }
                         },
                         "children": [],
-                        "id": "p1n7b"
+                        "id": "p1n6d"
                       }
                     ],
-                    "id": "p1n72"
+                    "id": "p1n64"
                   },
                   {
                     "kind": "row",
@@ -6157,7 +5445,7 @@
                           }
                         },
                         "children": [],
-                        "id": "p1n7d"
+                        "id": "p1n6f"
                       },
                       {
                         "kind": "box",
@@ -6186,7 +5474,7 @@
                           }
                         },
                         "children": [],
-                        "id": "p1n7e"
+                        "id": "p1n6g"
                       },
                       {
                         "kind": "column",
@@ -6262,7 +5550,7 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "p1n7h"
+                                "id": "p1n6j"
                               },
                               {
                                 "kind": "text",
@@ -6281,7 +5569,7 @@
                                     "lineHeight": 1.25
                                   }
                                 },
-                                "id": "p1n7i"
+                                "id": "p1n6k"
                               },
                               {
                                 "kind": "text",
@@ -6300,13 +5588,13 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "p1n7j"
+                                "id": "p1n6l"
                               }
                             ],
-                            "id": "p1n7g"
+                            "id": "p1n6i"
                           }
                         ],
-                        "id": "p1n7f"
+                        "id": "p1n6h"
                       },
                       {
                         "kind": "box",
@@ -6335,10 +5623,10 @@
                           }
                         },
                         "children": [],
-                        "id": "p1n7k"
+                        "id": "p1n6m"
                       }
                     ],
-                    "id": "p1n7c"
+                    "id": "p1n6e"
                   },
                   {
                     "kind": "row",
@@ -6379,7 +5667,7 @@
                           }
                         },
                         "children": [],
-                        "id": "p1n7m"
+                        "id": "p1n6o"
                       },
                       {
                         "kind": "box",
@@ -6408,7 +5696,7 @@
                           }
                         },
                         "children": [],
-                        "id": "p1n7n"
+                        "id": "p1n6p"
                       },
                       {
                         "kind": "column",
@@ -6484,7 +5772,7 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "p1n7q"
+                                "id": "p1n6s"
                               },
                               {
                                 "kind": "text",
@@ -6503,7 +5791,7 @@
                                     "lineHeight": 1.25
                                   }
                                 },
-                                "id": "p1n7r"
+                                "id": "p1n6t"
                               },
                               {
                                 "kind": "text",
@@ -6522,7 +5810,7 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "p1n7s"
+                                "id": "p1n6u"
                               },
                               {
                                 "kind": "text",
@@ -6541,13 +5829,13 @@
                                     "color": "#FF9400"
                                   }
                                 },
-                                "id": "p1n7t"
+                                "id": "p1n6v"
                               }
                             ],
-                            "id": "p1n7p"
+                            "id": "p1n6r"
                           }
                         ],
-                        "id": "p1n7o"
+                        "id": "p1n6q"
                       },
                       {
                         "kind": "box",
@@ -6576,10 +5864,10 @@
                           }
                         },
                         "children": [],
-                        "id": "p1n7u"
+                        "id": "p1n6w"
                       }
                     ],
-                    "id": "p1n7l"
+                    "id": "p1n6n"
                   },
                   {
                     "kind": "row",
@@ -6620,7 +5908,7 @@
                           }
                         },
                         "children": [],
-                        "id": "p1n7w"
+                        "id": "p1n6y"
                       },
                       {
                         "kind": "box",
@@ -6649,7 +5937,7 @@
                           }
                         },
                         "children": [],
-                        "id": "p1n7x"
+                        "id": "p1n6z"
                       },
                       {
                         "kind": "box",
@@ -6678,7 +5966,7 @@
                           }
                         },
                         "children": [],
-                        "id": "p1n7y"
+                        "id": "p1n70"
                       },
                       {
                         "kind": "column",
@@ -6750,7 +6038,7 @@
                                     "color": "#262626"
                                   }
                                 },
-                                "id": "p1n81"
+                                "id": "p1n73"
                               },
                               {
                                 "kind": "text",
@@ -6770,7 +6058,7 @@
                                     "color": "#262626"
                                   }
                                 },
-                                "id": "p1n82"
+                                "id": "p1n74"
                               },
                               {
                                 "kind": "text",
@@ -6789,19 +6077,19 @@
                                     "color": "#262626"
                                   }
                                 },
-                                "id": "p1n83"
+                                "id": "p1n75"
                               }
                             ],
-                            "id": "p1n80"
+                            "id": "p1n72"
                           }
                         ],
-                        "id": "p1n7z"
+                        "id": "p1n71"
                       }
                     ],
-                    "id": "p1n7v"
+                    "id": "p1n6x"
                   }
                 ],
-                "id": "p1n6f"
+                "id": "p1n5h"
               },
               {
                 "kind": "column",
@@ -6840,7 +6128,7 @@
                         "color": "#FF9400"
                       }
                     },
-                    "id": "p1n85"
+                    "id": "p1n77"
                   },
                   {
                     "kind": "text",
@@ -6858,10 +6146,10 @@
                         "lineHeight": 1.5
                       }
                     },
-                    "id": "p1n86"
+                    "id": "p1n78"
                   }
                 ],
-                "id": "p1n84"
+                "id": "p1n76"
               },
               {
                 "kind": "row",
@@ -6899,7 +6187,7 @@
                         "size": 16
                       }
                     },
-                    "id": "p1n88"
+                    "id": "p1n7a"
                   },
                   {
                     "kind": "text",
@@ -6922,13 +6210,13 @@
                         "size": 15
                       }
                     },
-                    "id": "p1n89"
+                    "id": "p1n7b"
                   }
                 ],
-                "id": "p1n87"
+                "id": "p1n79"
               }
             ],
-            "id": "p1n69"
+            "id": "p1n5b"
           },
           {
             "kind": "column",
@@ -7004,10 +6292,10 @@
                             }
                           }
                         },
-                        "id": "p1n8d"
+                        "id": "p1n7f"
                       }
                     ],
-                    "id": "p1n8c"
+                    "id": "p1n7e"
                   },
                   {
                     "kind": "column",
@@ -7043,1511 +6331,678 @@
                             }
                           }
                         },
-                        "id": "p1n8f"
+                        "id": "p1n7h"
                       }
                     ],
-                    "id": "p1n8e"
+                    "id": "p1n7g"
                   }
                 ],
-                "id": "p1n8b"
+                "id": "p1n7d"
               },
               {
-                "kind": "grid",
-                "props": {
-                  "cols": 3,
-                  "tabletCols": 3,
-                  "phoneCols": 1
-                },
+                "kind": "column",
                 "style": {
                   "base": {
-                    "width": "fill",
-                    "borderRight": {
-                      "width": 1,
-                      "color": "#3F3E39"
-                    },
-                    "borderBottom": {
-                      "width": 1,
-                      "color": "#3F3E39"
-                    },
-                    "gap": 0
+                    "gap": 18,
+                    "width": "fill"
                   }
                 },
                 "children": [
                   {
-                    "kind": "column",
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "Authoring",
+                          "link": {
+                            "page": "/agents"
+                          },
+                          "style": {
+                            "color": "#FF9400",
+                            "weight": 700
+                          }
+                        },
+                        {
+                          "text": "   "
+                        },
+                        {
+                          "text": "6 MCP tools",
+                          "style": {
+                            "color": "#FFF9DF",
+                            "weight": 700
+                          }
+                        },
+                        {
+                          "text": " describe, write, find, measure, render, build."
+                        },
+                        {
+                          "text": "   "
+                        },
+                        {
+                          "text": "32 edits",
+                          "style": {
+                            "color": "#FFF9DF",
+                            "weight": 700
+                          }
+                        },
+                        {
+                          "text": " in one write, saved whole or not at all."
+                        },
+                        {
+                          "text": "   "
+                        },
+                        {
+                          "text": "31 checks",
+                          "style": {
+                            "color": "#FFF9DF",
+                            "weight": 700
+                          }
+                        },
+                        {
+                          "text": " of the rendered layout at 1280, 834 and 390 px, light and dark."
+                        },
+                        {
+                          "text": "   "
+                        },
+                        {
+                          "text": "11 to 96 px",
+                          "style": {
+                            "color": "#FFF9DF",
+                            "weight": 700
+                          }
+                        },
+                        {
+                          "text": " a text range the site enforces; a broken rule saves nothing."
+                        },
+                        {
+                          "text": "   "
+                        },
+                        {
+                          "text": "required",
+                          "style": {
+                            "color": "#FFF9DF",
+                            "weight": 700
+                          }
+                        },
+                        {
+                          "text": " content cannot be removed, hidden or emptied."
+                        },
+                        {
+                          "text": "   "
+                        },
+                        {
+                          "text": "restore",
+                          "style": {
+                            "color": "#FFF9DF",
+                            "weight": 700
+                          }
+                        },
+                        {
+                          "text": " any revision as a new one, and diff two."
+                        },
+                        {
+                          "text": "   "
+                        },
+                        {
+                          "text": "--full",
+                          "style": {
+                            "color": "#FFF9DF",
+                            "weight": 700
+                          }
+                        },
+                        {
+                          "text": " imports HTML and CSS, literal JSX or JSONC."
+                        }
+                      ]
+                    },
                     "style": {
                       "base": {
-                        "gap": 10,
-                        "padding": [
-                          24,
-                          24,
-                          28,
-                          24
-                        ],
-                        "borderTop": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        },
-                        "borderLeft": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        }
+                        "size": 19,
+                        "lineHeight": 1.55,
+                        "color": "#ADA897"
                       }
                     },
-                    "children": [
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "One JSON document",
-                              "link": {
-                                "page": "/agents"
-                              },
-                              "style": {
-                                "color": "#FFF9DF",
-                                "weight": 800
-                              }
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 24,
-                            "lineHeight": 1.1,
-                            "letterSpacing": -0.02
-                          }
-                        },
-                        "id": "p1n8i"
-                      },
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "A site is one versioned document. Culm compiles it to static HTML and CSS."
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 15,
-                            "lineHeight": 1.5,
-                            "color": "#ADA897"
-                          }
-                        },
-                        "id": "p1n8j"
-                      }
-                    ],
-                    "id": "p1n8h"
+                    "id": "p1n7j"
                   },
                   {
-                    "kind": "column",
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "The document",
+                          "link": {
+                            "page": "/agents"
+                          },
+                          "style": {
+                            "color": "#FF9400",
+                            "weight": 700
+                          }
+                        },
+                        {
+                          "text": "   "
+                        },
+                        {
+                          "text": "one JSON document",
+                          "style": {
+                            "color": "#FFF9DF",
+                            "weight": 700
+                          }
+                        },
+                        {
+                          "text": " compiled to static HTML and CSS, the same bytes every time."
+                        },
+                        {
+                          "text": "   "
+                        },
+                        {
+                          "text": "layers",
+                          "style": {
+                            "color": "#FFF9DF",
+                            "weight": 700
+                          }
+                        },
+                        {
+                          "text": " for tablet, phone, dark mode, hover, focus and declared states on every node."
+                        },
+                        {
+                          "text": "   "
+                        },
+                        {
+                          "text": "rows",
+                          "style": {
+                            "color": "#FFF9DF",
+                            "weight": 700
+                          }
+                        },
+                        {
+                          "text": " checked against declared fields before anything compiles."
+                        },
+                        {
+                          "text": "   "
+                        },
+                        {
+                          "text": "live data",
+                          "style": {
+                            "color": "#FFF9DF",
+                            "weight": 700
+                          }
+                        },
+                        {
+                          "text": " lists, saving forms and sign-in, in the visitor's browser."
+                        },
+                        {
+                          "text": "   "
+                        },
+                        {
+                          "text": "16,000 B",
+                          "style": {
+                            "color": "#FFF9DF",
+                            "weight": 700
+                          }
+                        },
+                        {
+                          "text": " of CSS a page by default, 2,000 elements, 12 levels."
+                        }
+                      ]
+                    },
                     "style": {
                       "base": {
-                        "gap": 10,
-                        "padding": [
-                          24,
-                          24,
-                          28,
-                          24
-                        ],
-                        "borderTop": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        },
-                        "borderLeft": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        }
+                        "size": 19,
+                        "lineHeight": 1.55,
+                        "color": "#ADA897"
                       }
                     },
-                    "children": [
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "Six MCP tools",
-                              "link": {
-                                "page": "/agents"
-                              },
-                              "style": {
-                                "color": "#FFF9DF",
-                                "weight": 800
-                              }
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 24,
-                            "lineHeight": 1.1,
-                            "letterSpacing": -0.02
-                          }
-                        },
-                        "id": "p1n8l"
-                      },
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "describe, write, find, measure, render and build, from your site folder."
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 15,
-                            "lineHeight": 1.5,
-                            "color": "#ADA897"
-                          }
-                        },
-                        "id": "p1n8m"
-                      }
-                    ],
-                    "id": "p1n8k"
+                    "id": "p1n7k"
                   },
                   {
-                    "kind": "column",
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "Hosting the MCP server",
+                          "link": {
+                            "page": "/agents"
+                          },
+                          "style": {
+                            "color": "#FF9400",
+                            "weight": 700
+                          }
+                        },
+                        {
+                          "text": "   "
+                        },
+                        {
+                          "text": "401",
+                          "style": {
+                            "color": "#FFF9DF",
+                            "weight": 700
+                          }
+                        },
+                        {
+                          "text": " before any tool runs, with your own sign-in."
+                        },
+                        {
+                          "text": "   "
+                        },
+                        {
+                          "text": "7 rules",
+                          "style": {
+                            "color": "#FFF9DF",
+                            "weight": 700
+                          }
+                        },
+                        {
+                          "text": " refused for every remote caller."
+                        },
+                        {
+                          "text": "   "
+                        },
+                        {
+                          "text": "agents",
+                          "style": {
+                            "color": "#FFF9DF",
+                            "weight": 700
+                          }
+                        },
+                        {
+                          "text": " no remote caller can turn tools on."
+                        }
+                      ]
+                    },
                     "style": {
                       "base": {
-                        "gap": 10,
-                        "padding": [
-                          24,
-                          24,
-                          28,
-                          24
-                        ],
-                        "borderTop": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        },
-                        "borderLeft": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        }
+                        "size": 19,
+                        "lineHeight": 1.55,
+                        "color": "#ADA897"
                       }
                     },
-                    "children": [
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "Checked writes",
-                              "link": {
-                                "page": "/agents"
-                              },
-                              "style": {
-                                "color": "#FFF9DF",
-                                "weight": 800
-                              }
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 24,
-                            "lineHeight": 1.1,
-                            "letterSpacing": -0.02
-                          }
-                        },
-                        "id": "p1n8o"
-                      },
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "Required content and a text-size range. A broken rule saves nothing."
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 15,
-                            "lineHeight": 1.5,
-                            "color": "#ADA897"
-                          }
-                        },
-                        "id": "p1n8p"
-                      }
-                    ],
-                    "id": "p1n8n"
+                    "id": "p1n7l"
                   },
                   {
-                    "kind": "column",
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "WebMCP",
+                          "link": {
+                            "page": "/webmcp"
+                          },
+                          "style": {
+                            "color": "#FF9400",
+                            "weight": 700
+                          }
+                        },
+                        {
+                          "text": "   "
+                        },
+                        {
+                          "text": "6 origins",
+                          "style": {
+                            "color": "#FFF9DF",
+                            "weight": 700
+                          }
+                        },
+                        {
+                          "text": " live form, static form, live load, click, layer, island act."
+                        },
+                        {
+                          "text": "   "
+                        },
+                        {
+                          "text": "culm agents on",
+                          "style": {
+                            "color": "#FFF9DF",
+                            "weight": 700
+                          }
+                        },
+                        {
+                          "text": " a person, typing the site's name."
+                        },
+                        {
+                          "text": "   "
+                        },
+                        {
+                          "text": "3,000 B",
+                          "style": {
+                            "color": "#FFF9DF",
+                            "weight": 700
+                          }
+                        },
+                        {
+                          "text": " ceiling of the tool script."
+                        },
+                        {
+                          "text": "   "
+                        },
+                        {
+                          "text": "experimental",
+                          "style": {
+                            "color": "#FFF9DF",
+                            "weight": 700
+                          }
+                        },
+                        {
+                          "text": " Chromium with the testing flag only."
+                        }
+                      ]
+                    },
                     "style": {
                       "base": {
-                        "gap": 10,
-                        "padding": [
-                          24,
-                          24,
-                          28,
-                          24
-                        ],
-                        "borderTop": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        },
-                        "borderLeft": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        }
+                        "size": 19,
+                        "lineHeight": 1.55,
+                        "color": "#ADA897"
                       }
                     },
-                    "children": [
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "31 layout checks",
-                              "link": {
-                                "page": "/agents"
-                              },
-                              "style": {
-                                "color": "#FFF9DF",
-                                "weight": 800
-                              }
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 24,
-                            "lineHeight": 1.1,
-                            "letterSpacing": -0.02
-                          }
-                        },
-                        "id": "p1n8r"
-                      },
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "Overflow, overlap, contrast and tap targets at three widths, light and dark."
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 15,
-                            "lineHeight": 1.5,
-                            "color": "#ADA897"
-                          }
-                        },
-                        "id": "p1n8s"
-                      }
-                    ],
-                    "id": "p1n8q"
+                    "id": "p1n7m"
                   },
                   {
-                    "kind": "column",
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "Generative UI",
+                          "link": {
+                            "page": "/generative-ui"
+                          },
+                          "style": {
+                            "color": "#FF9400",
+                            "weight": 700
+                          }
+                        },
+                        {
+                          "text": "   "
+                        },
+                        {
+                          "text": "500 lines",
+                          "style": {
+                            "color": "#FFF9DF",
+                            "weight": 700
+                          }
+                        },
+                        {
+                          "text": " a stream; a refused line changes nothing and the stream goes on."
+                        },
+                        {
+                          "text": "   "
+                        },
+                        {
+                          "text": "6,000 characters",
+                          "style": {
+                            "color": "#FFF9DF",
+                            "weight": 700
+                          }
+                        },
+                        {
+                          "text": " of surface description for the model."
+                        },
+                        {
+                          "text": "   "
+                        },
+                        {
+                          "text": "1 tool",
+                          "style": {
+                            "color": "#FFF9DF",
+                            "weight": 700
+                          }
+                        },
+                        {
+                          "text": " culm_surface_event, all an MCP Apps view calls."
+                        }
+                      ]
+                    },
                     "style": {
                       "base": {
-                        "gap": 10,
-                        "padding": [
-                          24,
-                          24,
-                          28,
-                          24
-                        ],
-                        "borderTop": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        },
-                        "borderLeft": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        }
+                        "size": 19,
+                        "lineHeight": 1.55,
+                        "color": "#ADA897"
                       }
                     },
-                    "children": [
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "Responsive, dark, states",
-                              "link": {
-                                "page": "/agents"
-                              },
-                              "style": {
-                                "color": "#FFF9DF",
-                                "weight": 800
-                              }
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 24,
-                            "lineHeight": 1.1,
-                            "letterSpacing": -0.02
-                          }
-                        },
-                        "id": "p1n8u"
-                      },
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "Layers for tablet, phone, dark mode and hover on every node."
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 15,
-                            "lineHeight": 1.5,
-                            "color": "#ADA897"
-                          }
-                        },
-                        "id": "p1n8v"
-                      }
-                    ],
-                    "id": "p1n8t"
+                    "id": "p1n7n"
                   },
                   {
-                    "kind": "column",
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "Reading",
+                          "link": {
+                            "page": "/reading"
+                          },
+                          "style": {
+                            "color": "#FF9400",
+                            "weight": 700
+                          }
+                        },
+                        {
+                          "text": "   "
+                        },
+                        {
+                          "text": "index.html.md",
+                          "style": {
+                            "color": "#FFF9DF",
+                            "weight": 700
+                          }
+                        },
+                        {
+                          "text": " a Markdown twin beside every page."
+                        },
+                        {
+                          "text": "   "
+                        },
+                        {
+                          "text": "llms.txt",
+                          "style": {
+                            "color": "#FFF9DF",
+                            "weight": 700
+                          }
+                        },
+                        {
+                          "text": " one link per page."
+                        },
+                        {
+                          "text": "   "
+                        },
+                        {
+                          "text": "features.llms",
+                          "style": {
+                            "color": "#FFF9DF",
+                            "weight": 700
+                          }
+                        },
+                        {
+                          "text": " one setting, on for new projects."
+                        }
+                      ]
+                    },
                     "style": {
                       "base": {
-                        "gap": 10,
-                        "padding": [
-                          24,
-                          24,
-                          28,
-                          24
-                        ],
-                        "borderTop": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        },
-                        "borderLeft": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        }
+                        "size": 19,
+                        "lineHeight": 1.55,
+                        "color": "#ADA897"
                       }
                     },
-                    "children": [
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "Data and live data",
-                              "link": {
-                                "page": "/agents"
-                              },
-                              "style": {
-                                "color": "#FFF9DF",
-                                "weight": 800
-                              }
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 24,
-                            "lineHeight": 1.1,
-                            "letterSpacing": -0.02
-                          }
-                        },
-                        "id": "p1n8x"
-                      },
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "Lists over checked rows. Live loads, forms and sign-in in the browser."
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 15,
-                            "lineHeight": 1.5,
-                            "color": "#ADA897"
-                          }
-                        },
-                        "id": "p1n8y"
-                      }
-                    ],
-                    "id": "p1n8w"
+                    "id": "p1n7o"
                   },
                   {
-                    "kind": "column",
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "Motion, GPU, graphics",
+                          "link": {
+                            "page": "/motion"
+                          },
+                          "style": {
+                            "color": "#FF9400",
+                            "weight": 700
+                          }
+                        },
+                        {
+                          "text": "   "
+                        },
+                        {
+                          "text": "6 triggers",
+                          "style": {
+                            "color": "#FFF9DF",
+                            "weight": 700
+                          }
+                        },
+                        {
+                          "text": " load, enter-view, hover, press, scroll, pointer-x."
+                        },
+                        {
+                          "text": "   "
+                        },
+                        {
+                          "text": "304 B",
+                          "style": {
+                            "color": "#FFF9DF",
+                            "weight": 700
+                          }
+                        },
+                        {
+                          "text": " of script for a native scroll effect, 2026-11-26."
+                        },
+                        {
+                          "text": "   "
+                        },
+                        {
+                          "text": "4,096 B",
+                          "style": {
+                            "color": "#FFF9DF",
+                            "weight": 700
+                          }
+                        },
+                        {
+                          "text": " of checked GLSL a shader."
+                        },
+                        {
+                          "text": "   "
+                        },
+                        {
+                          "text": "512 B",
+                          "style": {
+                            "color": "#FFF9DF",
+                            "weight": 700
+                          }
+                        },
+                        {
+                          "text": " at most for a WebAssembly field, no imports."
+                        },
+                        {
+                          "text": "   "
+                        },
+                        {
+                          "text": "PNG, WebP, SVG",
+                          "style": {
+                            "color": "#FFF9DF",
+                            "weight": 700
+                          }
+                        },
+                        {
+                          "text": " from any node, with render."
+                        }
+                      ]
+                    },
                     "style": {
                       "base": {
-                        "gap": 10,
-                        "padding": [
-                          24,
-                          24,
-                          28,
-                          24
-                        ],
-                        "borderTop": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        },
-                        "borderLeft": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        }
+                        "size": 19,
+                        "lineHeight": 1.55,
+                        "color": "#ADA897"
                       }
                     },
-                    "children": [
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "History and undo",
-                              "link": {
-                                "page": "/agents"
-                              },
-                              "style": {
-                                "color": "#FFF9DF",
-                                "weight": 800
-                              }
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 24,
-                            "lineHeight": 1.1,
-                            "letterSpacing": -0.02
-                          }
-                        },
-                        "id": "p1n90"
-                      },
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "Every change a revision, with diff and restore."
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 15,
-                            "lineHeight": 1.5,
-                            "color": "#ADA897"
-                          }
-                        },
-                        "id": "p1n91"
-                      }
-                    ],
-                    "id": "p1n8z"
+                    "id": "p1n7p"
                   },
                   {
-                    "kind": "column",
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "Trust",
+                          "link": {
+                            "page": "/trust"
+                          },
+                          "style": {
+                            "color": "#FF9400",
+                            "weight": 700
+                          }
+                        },
+                        {
+                          "text": "   "
+                        },
+                        {
+                          "text": "1 writer",
+                          "style": {
+                            "color": "#FFF9DF",
+                            "weight": 700
+                          }
+                        },
+                        {
+                          "text": " and one escape for every byte of HTML."
+                        },
+                        {
+                          "text": "   "
+                        },
+                        {
+                          "text": "1 policy",
+                          "style": {
+                            "color": "#FFF9DF",
+                            "weight": 700
+                          }
+                        },
+                        {
+                          "text": " scripts allowed by hash only."
+                        },
+                        {
+                          "text": "   "
+                        },
+                        {
+                          "text": "3 kinds of island",
+                          "style": {
+                            "color": "#FFF9DF",
+                            "weight": 700
+                          }
+                        },
+                        {
+                          "text": " declarative, in-page, framed."
+                        },
+                        {
+                          "text": "   "
+                        },
+                        {
+                          "text": "culm approve",
+                          "style": {
+                            "color": "#FFF9DF",
+                            "weight": 700
+                          }
+                        },
+                        {
+                          "text": " a person types the package name; the lock file holds it."
+                        }
+                      ]
+                    },
                     "style": {
                       "base": {
-                        "gap": 10,
-                        "padding": [
-                          24,
-                          24,
-                          28,
-                          24
-                        ],
-                        "borderTop": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        },
-                        "borderLeft": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        }
+                        "size": 19,
+                        "lineHeight": 1.55,
+                        "color": "#ADA897"
                       }
                     },
-                    "children": [
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "Import",
-                              "link": {
-                                "page": "/agents"
-                              },
-                              "style": {
-                                "color": "#FFF9DF",
-                                "weight": 800
-                              }
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 24,
-                            "lineHeight": 1.1,
-                            "letterSpacing": -0.02
-                          }
-                        },
-                        "id": "p1n93"
-                      },
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "Existing HTML and CSS, literal JSX or JSONC, into editable nodes."
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 15,
-                            "lineHeight": 1.5,
-                            "color": "#ADA897"
-                          }
-                        },
-                        "id": "p1n94"
-                      }
-                    ],
-                    "id": "p1n92"
-                  },
-                  {
-                    "kind": "column",
-                    "style": {
-                      "base": {
-                        "gap": 10,
-                        "padding": [
-                          24,
-                          24,
-                          28,
-                          24
-                        ],
-                        "borderTop": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        },
-                        "borderLeft": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        }
-                      }
-                    },
-                    "children": [
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "Hosting the MCP server",
-                              "link": {
-                                "page": "/agents"
-                              },
-                              "style": {
-                                "color": "#FFF9DF",
-                                "weight": 800
-                              }
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 24,
-                            "lineHeight": 1.1,
-                            "letterSpacing": -0.02
-                          }
-                        },
-                        "id": "p1n96"
-                      },
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "Your transport, your sign-in, Culm's guards."
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 15,
-                            "lineHeight": 1.5,
-                            "color": "#ADA897"
-                          }
-                        },
-                        "id": "p1n97"
-                      }
-                    ],
-                    "id": "p1n95"
-                  },
-                  {
-                    "kind": "column",
-                    "style": {
-                      "base": {
-                        "gap": 10,
-                        "padding": [
-                          24,
-                          24,
-                          28,
-                          24
-                        ],
-                        "borderTop": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        },
-                        "borderLeft": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        }
-                      }
-                    },
-                    "children": [
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "WebMCP tools",
-                              "link": {
-                                "page": "/webmcp"
-                              },
-                              "style": {
-                                "color": "#FFF9DF",
-                                "weight": 800
-                              }
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 24,
-                            "lineHeight": 1.1,
-                            "letterSpacing": -0.02
-                          }
-                        },
-                        "id": "p1n99"
-                      },
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "Forms, loads and clicks declared as tools for a visiting agent. Experimental."
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 15,
-                            "lineHeight": 1.5,
-                            "color": "#ADA897"
-                          }
-                        },
-                        "id": "p1n9a"
-                      }
-                    ],
-                    "id": "p1n98"
-                  },
-                  {
-                    "kind": "column",
-                    "style": {
-                      "base": {
-                        "gap": 10,
-                        "padding": [
-                          24,
-                          24,
-                          28,
-                          24
-                        ],
-                        "borderTop": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        },
-                        "borderLeft": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        }
-                      }
-                    },
-                    "children": [
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "Generative UI",
-                              "link": {
-                                "page": "/generative-ui"
-                              },
-                              "style": {
-                                "color": "#FFF9DF",
-                                "weight": 800
-                              }
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 24,
-                            "lineHeight": 1.1,
-                            "letterSpacing": -0.02
-                          }
-                        },
-                        "id": "p1n9c"
-                      },
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "A product's model streams a page, one checked line at a time."
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 15,
-                            "lineHeight": 1.5,
-                            "color": "#ADA897"
-                          }
-                        },
-                        "id": "p1n9d"
-                      }
-                    ],
-                    "id": "p1n9b"
-                  },
-                  {
-                    "kind": "column",
-                    "style": {
-                      "base": {
-                        "gap": 10,
-                        "padding": [
-                          24,
-                          24,
-                          28,
-                          24
-                        ],
-                        "borderTop": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        },
-                        "borderLeft": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        }
-                      }
-                    },
-                    "children": [
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "MCP Apps view",
-                              "link": {
-                                "page": "/generative-ui"
-                              },
-                              "style": {
-                                "color": "#FFF9DF",
-                                "weight": 800
-                              }
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 24,
-                            "lineHeight": 1.1,
-                            "letterSpacing": -0.02
-                          }
-                        },
-                        "id": "p1n9f"
-                      },
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "The same surface, drawn inside an MCP Apps host."
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 15,
-                            "lineHeight": 1.5,
-                            "color": "#ADA897"
-                          }
-                        },
-                        "id": "p1n9g"
-                      }
-                    ],
-                    "id": "p1n9e"
-                  },
-                  {
-                    "kind": "column",
-                    "style": {
-                      "base": {
-                        "gap": 10,
-                        "padding": [
-                          24,
-                          24,
-                          28,
-                          24
-                        ],
-                        "borderTop": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        },
-                        "borderLeft": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        }
-                      }
-                    },
-                    "children": [
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "Markdown twins",
-                              "link": {
-                                "page": "/reading"
-                              },
-                              "style": {
-                                "color": "#FFF9DF",
-                                "weight": 800
-                              }
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 24,
-                            "lineHeight": 1.1,
-                            "letterSpacing": -0.02
-                          }
-                        },
-                        "id": "p1n9i"
-                      },
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "A Markdown file beside every page, and an llms.txt that lists them."
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 15,
-                            "lineHeight": 1.5,
-                            "color": "#ADA897"
-                          }
-                        },
-                        "id": "p1n9j"
-                      }
-                    ],
-                    "id": "p1n9h"
-                  },
-                  {
-                    "kind": "column",
-                    "style": {
-                      "base": {
-                        "gap": 10,
-                        "padding": [
-                          24,
-                          24,
-                          28,
-                          24
-                        ],
-                        "borderTop": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        },
-                        "borderLeft": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        }
-                      }
-                    },
-                    "children": [
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "Motion",
-                              "link": {
-                                "page": "/motion"
-                              },
-                              "style": {
-                                "color": "#FFF9DF",
-                                "weight": 800
-                              }
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 24,
-                            "lineHeight": 1.1,
-                            "letterSpacing": -0.02
-                          }
-                        },
-                        "id": "p1n9l"
-                      },
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "A field on the node. Native CSS first, a small host when needed."
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 15,
-                            "lineHeight": 1.5,
-                            "color": "#ADA897"
-                          }
-                        },
-                        "id": "p1n9m"
-                      }
-                    ],
-                    "id": "p1n9k"
-                  },
-                  {
-                    "kind": "column",
-                    "style": {
-                      "base": {
-                        "gap": 10,
-                        "padding": [
-                          24,
-                          24,
-                          28,
-                          24
-                        ],
-                        "borderTop": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        },
-                        "borderLeft": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        }
-                      }
-                    },
-                    "children": [
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "GPU and WebAssembly",
-                              "link": {
-                                "page": "/motion"
-                              },
-                              "style": {
-                                "color": "#FFF9DF",
-                                "weight": 800
-                              }
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 24,
-                            "lineHeight": 1.1,
-                            "letterSpacing": -0.02
-                          }
-                        },
-                        "id": "p1n9o"
-                      },
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "Opt-in shader regions in a worker, with a static poster."
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 15,
-                            "lineHeight": 1.5,
-                            "color": "#ADA897"
-                          }
-                        },
-                        "id": "p1n9p"
-                      }
-                    ],
-                    "id": "p1n9n"
-                  },
-                  {
-                    "kind": "column",
-                    "style": {
-                      "base": {
-                        "gap": 10,
-                        "padding": [
-                          24,
-                          24,
-                          28,
-                          24
-                        ],
-                        "borderTop": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        },
-                        "borderLeft": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        }
-                      }
-                    },
-                    "children": [
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "Graphics",
-                              "link": {
-                                "page": "/motion"
-                              },
-                              "style": {
-                                "color": "#FFF9DF",
-                                "weight": 800
-                              }
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 24,
-                            "lineHeight": 1.1,
-                            "letterSpacing": -0.02
-                          }
-                        },
-                        "id": "p1n9r"
-                      },
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "Charts, diagrams and contours as nodes. Export PNG, WebP or SVG."
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 15,
-                            "lineHeight": 1.5,
-                            "color": "#ADA897"
-                          }
-                        },
-                        "id": "p1n9s"
-                      }
-                    ],
-                    "id": "p1n9q"
-                  },
-                  {
-                    "kind": "column",
-                    "style": {
-                      "base": {
-                        "gap": 10,
-                        "padding": [
-                          24,
-                          24,
-                          28,
-                          24
-                        ],
-                        "borderTop": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        },
-                        "borderLeft": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        }
-                      }
-                    },
-                    "children": [
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "Safe output, one policy",
-                              "link": {
-                                "page": "/trust"
-                              },
-                              "style": {
-                                "color": "#FFF9DF",
-                                "weight": 800
-                              }
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 24,
-                            "lineHeight": 1.1,
-                            "letterSpacing": -0.02
-                          }
-                        },
-                        "id": "p1n9u"
-                      },
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "One HTML writer, one escape, one Content Security Policy."
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 15,
-                            "lineHeight": 1.5,
-                            "color": "#ADA897"
-                          }
-                        },
-                        "id": "p1n9v"
-                      }
-                    ],
-                    "id": "p1n9t"
-                  },
-                  {
-                    "kind": "column",
-                    "style": {
-                      "base": {
-                        "gap": 10,
-                        "padding": [
-                          24,
-                          24,
-                          28,
-                          24
-                        ],
-                        "borderTop": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        },
-                        "borderLeft": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        }
-                      }
-                    },
-                    "children": [
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "Islands and trust",
-                              "link": {
-                                "page": "/trust"
-                              },
-                              "style": {
-                                "color": "#FFF9DF",
-                                "weight": 800
-                              }
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 24,
-                            "lineHeight": 1.1,
-                            "letterSpacing": -0.02
-                          }
-                        },
-                        "id": "p1n9x"
-                      },
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "Declarative, in-page or framed, and what each can reach."
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 15,
-                            "lineHeight": 1.5,
-                            "color": "#ADA897"
-                          }
-                        },
-                        "id": "p1n9y"
-                      }
-                    ],
-                    "id": "p1n9w"
-                  },
-                  {
-                    "kind": "column",
-                    "style": {
-                      "base": {
-                        "gap": 10,
-                        "padding": [
-                          24,
-                          24,
-                          28,
-                          24
-                        ],
-                        "borderTop": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        },
-                        "borderLeft": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        }
-                      }
-                    },
-                    "children": [
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "Packages from others",
-                              "link": {
-                                "page": "/trust"
-                              },
-                              "style": {
-                                "color": "#FFF9DF",
-                                "weight": 800
-                              }
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 24,
-                            "lineHeight": 1.1,
-                            "letterSpacing": -0.02
-                          }
-                        },
-                        "id": "p1na0"
-                      },
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "Disclosed before approval. The lock file holds the decision."
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 15,
-                            "lineHeight": 1.5,
-                            "color": "#ADA897"
-                          }
-                        },
-                        "id": "p1na1"
-                      }
-                    ],
-                    "id": "p1n9z"
-                  },
-                  {
-                    "kind": "column",
-                    "style": {
-                      "base": {
-                        "gap": 10,
-                        "padding": [
-                          24,
-                          24,
-                          28,
-                          24
-                        ],
-                        "borderTop": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        },
-                        "borderLeft": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        }
-                      }
-                    },
-                    "children": [
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "Every number",
-                              "link": {
-                                "page": "/compare"
-                              },
-                              "style": {
-                                "color": "#FFF9DF",
-                                "weight": 800
-                              }
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 24,
-                            "lineHeight": 1.1,
-                            "letterSpacing": -0.02
-                          }
-                        },
-                        "id": "p1na3"
-                      },
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "The comparisons, each with its record, its date and its limits."
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 15,
-                            "lineHeight": 1.5,
-                            "color": "#ADA897"
-                          }
-                        },
-                        "id": "p1na4"
-                      }
-                    ],
-                    "id": "p1na2"
-                  },
-                  {
-                    "kind": "column",
-                    "style": {
-                      "base": {
-                        "gap": 10,
-                        "padding": [
-                          24,
-                          24,
-                          28,
-                          24
-                        ],
-                        "borderTop": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        },
-                        "borderLeft": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        }
-                      }
-                    },
-                    "children": [
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "The documentation",
-                              "link": {
-                                "url": "https://docs.culm.dev"
-                              },
-                              "style": {
-                                "color": "#FFF9DF",
-                                "weight": 800
-                              }
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 24,
-                            "lineHeight": 1.1,
-                            "letterSpacing": -0.02
-                          }
-                        },
-                        "id": "p1na6"
-                      },
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "Behaviour references for every part, at docs.culm.dev."
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 15,
-                            "lineHeight": 1.5,
-                            "color": "#ADA897"
-                          }
-                        },
-                        "id": "p1na7"
-                      }
-                    ],
-                    "id": "p1na5"
+                    "id": "p1n7q"
                   }
                 ],
-                "id": "p1n8g"
+                "id": "p1n7i"
               }
             ],
-            "id": "p1n8a"
+            "id": "p1n7c"
           }
         ],
         "id": "p1n1"
