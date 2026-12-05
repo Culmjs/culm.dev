@@ -337,7 +337,8 @@
                             "height": {
                               "n": 14,
                               "unit": "px"
-                            }
+                            },
+                            "overflow": "clip"
                           }
                         },
                         "children": [
@@ -430,7 +431,8 @@
                             "height": {
                               "n": 14,
                               "unit": "px"
-                            }
+                            },
+                            "overflow": "clip"
                           }
                         },
                         "children": [
@@ -1310,6 +1312,24 @@
                 "id": "p5n1m"
               },
               {
+                "kind": "text",
+                "props": {
+                  "level": "p",
+                  "runs": [
+                    {
+                      "text": "Native CSS first: the diagram drifts as you scroll on a CSS view() timeline, with no motion script. This page ships 304 bytes of inline script in this build, Culm's base script alone. With reduced motion on, or in a browser without scroll timelines, it stands still."
+                    }
+                  ]
+                },
+                "style": {
+                  "base": {
+                    "size": 13,
+                    "color": "#ADA897"
+                  }
+                },
+                "id": "p5n1r"
+              },
+              {
                 "kind": "shape",
                 "props": {
                   "label": "Diagram: an agent writes JSON, Culm checks it, the compiler writes HTML and CSS, and the build adds a Markdown twin.",
@@ -1367,10 +1387,23 @@
                   "phone": true
                 },
                 "motion": {
-                  "trigger": "enter-view",
-                  "effect": "rise"
+                  "trigger": "scroll",
+                  "steps": [
+                    {
+                      "target": "self",
+                      "from": {
+                        "xPercent": -3,
+                        "opacity": 0.6
+                      },
+                      "to": {
+                        "xPercent": 3,
+                        "opacity": 1
+                      },
+                      "durationMs": 1000
+                    }
+                  ]
                 },
-                "id": "p5n1r"
+                "id": "p5n1s"
               },
               {
                 "kind": "column",
@@ -1404,7 +1437,7 @@
                         "lineHeight": 1.5
                       }
                     },
-                    "id": "p5n1t"
+                    "id": "p5n1u"
                   },
                   {
                     "kind": "text",
@@ -1429,10 +1462,10 @@
                         "lineHeight": 1.5
                       }
                     },
-                    "id": "p5n1u"
+                    "id": "p5n1v"
                   }
                 ],
-                "id": "p5n1s"
+                "id": "p5n1t"
               }
             ],
             "id": "p5n1l"
@@ -1511,10 +1544,10 @@
                             }
                           }
                         },
-                        "id": "p5n1y"
+                        "id": "p5n1z"
                       }
                     ],
-                    "id": "p5n1x"
+                    "id": "p5n1y"
                   },
                   {
                     "kind": "column",
@@ -1550,13 +1583,13 @@
                             }
                           }
                         },
-                        "id": "p5n20"
+                        "id": "p5n21"
                       }
                     ],
-                    "id": "p5n1z"
+                    "id": "p5n20"
                   }
                 ],
-                "id": "p5n1w"
+                "id": "p5n1x"
               },
               {
                 "kind": "column",
@@ -1682,7 +1715,7 @@
                         "color": "#ADA897"
                       }
                     },
-                    "id": "p5n22"
+                    "id": "p5n23"
                   },
                   {
                     "kind": "text",
@@ -1773,7 +1806,7 @@
                         "color": "#ADA897"
                       }
                     },
-                    "id": "p5n23"
+                    "id": "p5n24"
                   },
                   {
                     "kind": "text",
@@ -1838,7 +1871,7 @@
                         "color": "#ADA897"
                       }
                     },
-                    "id": "p5n24"
+                    "id": "p5n25"
                   },
                   {
                     "kind": "text",
@@ -1916,7 +1949,7 @@
                         "color": "#ADA897"
                       }
                     },
-                    "id": "p5n25"
+                    "id": "p5n26"
                   },
                   {
                     "kind": "text",
@@ -1981,7 +2014,7 @@
                         "color": "#ADA897"
                       }
                     },
-                    "id": "p5n26"
+                    "id": "p5n27"
                   },
                   {
                     "kind": "text",
@@ -2046,7 +2079,7 @@
                         "color": "#ADA897"
                       }
                     },
-                    "id": "p5n27"
+                    "id": "p5n28"
                   },
                   {
                     "kind": "text",
@@ -2137,7 +2170,7 @@
                         "color": "#ADA897"
                       }
                     },
-                    "id": "p5n28"
+                    "id": "p5n29"
                   },
                   {
                     "kind": "text",
@@ -2215,13 +2248,13 @@
                         "color": "#ADA897"
                       }
                     },
-                    "id": "p5n29"
+                    "id": "p5n2a"
                   }
                 ],
-                "id": "p5n21"
+                "id": "p5n22"
               }
             ],
-            "id": "p5n1v"
+            "id": "p5n1w"
           }
         ],
         "id": "p5n1"

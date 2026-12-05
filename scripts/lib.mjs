@@ -28,7 +28,7 @@ const styleOf = (base, x) => {
 }
 const node = (kind, base, x = {}, children) => {
   const n = { kind }
-  for (const k of ['id', 'name', 'slot', 'props', 'state', 'on', 'hide', 'placement']) if (x[k] !== undefined) n[k] = x[k]
+  for (const k of ['id', 'name', 'slot', 'props', 'state', 'on', 'hide', 'placement', 'motion']) if (x[k] !== undefined) n[k] = x[k]
   const s = styleOf(base, x)
   if (s) n.style = s
   if (children) n.children = children.filter(Boolean)
@@ -156,6 +156,9 @@ export const T = {
   stat: { size: 72, weight: 800, letterSpacing: -0.045, lineHeight: 0.9, color: C.amber, nowrap: true, fluidSize: { min: 40, max: 72 } },
   statMute: { size: 72, weight: 800, letterSpacing: -0.045, lineHeight: 0.9, color: C.mute, nowrap: true, fluidSize: { min: 40, max: 72 } },
   big: { size: 32, weight: 600, lineHeight: 1.2 },
+  railNum: { font: MONO, size: 13, weight: 700, color: C.amber },
+  railNumOn: { font: MONO, size: 13, weight: 700, color: C.bg },
+  packet: { font: MONO, size: 13, lineHeight: 1.6, color: C.amber, nowrap: true, margin: [0, 0, 0, 0] },
   barName: { size: 13, weight: 700, width: px(84) },
   barNameMute: { size: 13, color: C.mute, width: px(84) },
   fact: { size: 19, lineHeight: 1.55, color: C.mute },
@@ -181,22 +184,20 @@ export const spec = (name, what) => tx('p', [{ text: name + '  ', style: { weigh
 export const specs = (rows) => col(rows.map(([a, b]) => spec(a, b)), { width: 'fill', gap: 12 })
 
 /** A bar on a dark track; widths round to whole percents so equal shares reuse one class. */
-export const track = (share, strong, h) => box([box([], { width: pct(Math.max(2, Math.round(share / 4) * 4)), height: px(h), bg: strong ? C.amber : C.base })], { bg: C.inset, height: px(h) }, { slot: { grow: 1 } })
+export const track = (share, strong, h, motion) => box([box([], { width: pct(Math.max(2, Math.round(share / 4) * 4)), height: px(h), bg: strong ? C.amber : C.base }, motion ? { motion } : {})], { bg: C.inset, height: px(h), overflow: 'clip' }, { slot: { grow: 1 } })
+// A bar slides in from the left of its clipped track when it enters view, each row a little after the one above.
+// The track clips it, so nothing moves outside its box and nothing shifts. With JavaScript off or reduced motion the bar simply stands.
+export const grow = (i) => ({ trigger: 'enter-view', steps: [{ target: 'self', from: { xPercent: -100 }, to: { xPercent: 0 }, durationMs: 900, delayMs: i * 140, ease: 'expo-out' }] })
 /**
  * A small multiple: one measure, two or three bars on one scale. `rows` is [[name, value, number, strong?]].
  * The first row is Culm. `note` is the line under it (date, conditions).
  */
-export const bars = (title, note, rows) => {
+export const barRows = (rows, animate = false) => {
   const max = Math.max(...rows.map((r) => r[2])) || 1
-  return col(
-    [
-      tx('p', title, T.strong),
-      ...rows.map(([name, value, n, strong]) => hrow([tx('p', name, strong ? T.barName : T.barNameMute), track((n / max) * 100, strong, 14), tx('p', value, strong ? T.val : T.valMute)], { gap: 12, width: 'fill', align: 'center' })),
-      note ? tx('p', note, T.small) : null,
-    ],
-    { gap: 8, width: 'fill' },
-  )
+  return rows.map(([name, value, n, strong], i) => hrow([tx('p', name, strong ? T.barName : T.barNameMute), track((n / max) * 100, strong, 14, animate ? grow(i) : undefined), tx('p', value, strong ? T.val : T.valMute)], { gap: 12, width: 'fill', align: 'center' }))
 }
+export const bars = (title, note, rows, animate = false) =>
+  col([title ? tx('p', title, T.strong) : null, ...barRows(rows, animate), note ? tx('p', note, T.small) : null], { gap: 8, width: 'fill' })
 /** Small multiples side by side: two per row on desktop, one on a phone. */
 export const multiples = (cells, cols = 2) => grid(cells, cols, { width: 'fill', gap: 36 }, { tabletCols: cols, phoneCols: 1 })
 
@@ -206,49 +207,57 @@ export const display = (t, x = {}) =>
 export const h2big = (t, x = {}) =>
   tx('h2', t, { size: 112, weight: 800, lineHeight: 0.92, letterSpacing: -0.045, balance: true, fluidSize: { min: 44, max: 112 } }, x)
 
+/** Who acts in a flow, as a small chip: the agent amber, Culm cream, a person outlined, the browser grey, the product dark. */
+const CHIP = { font: MONO, size: 12, weight: 700, padding: [3, 8, 3, 8], nowrap: true }
+export const TONE = {
+  agent: { ...CHIP, bg: C.amber, color: C.bg },
+  culm: { ...CHIP, bg: C.text, color: C.bg },
+  person: { ...CHIP, color: C.text, border: { width: 1, color: C.text } },
+  browser: { ...CHIP, bg: C.base, color: C.text },
+  product: { ...CHIP, bg: C.chip, color: C.text, border: { width: 1, color: C.edge } },
+}
+export const chip = (label, tone) => tx('p', label, TONE[tone], { keepColor: true })
+// The steps rise in order when the flow enters view: one motion on the spine, staggered over its children (Culm's motion host).
+const STEP_MOTION = { trigger: 'enter-view', steps: [{ target: 'children', from: { opacity: 0, yPx: 28 }, to: { opacity: 1, yPx: 0 }, durationMs: 600, staggerMs: 110, ease: 'expo-out' }] }
+
 /**
- * A data flow as swimlanes: a lane per actor, one step per row, read top to bottom.
- * At 1280 the lanes stand side by side with their names on top; at 834 and 390 the steps stack on one spine, each card naming its lane and stepping in by lane.
- * `lanes` is [[name, sub], ...]; a step is [lane, title, note?, code?, kind?], kind 'agent' (amber frame) or 'out' (amber card).
+ * A data flow as one numbered spine, read top to bottom, with what travels at each step.
+ * `lanes` is [[name, sub, tone], ...] (the legend and each step's chip); a step is [lane, title, note?, payload?, kind?].
+ * The payload is the data that moves at that step (a declaration, a call, a JSON line, a result), set in mono.
+ * kind 'out' marks the end of the flow.
  */
 export const flow = (lanes, steps) => {
-  const n = lanes.length
-  const basis = pct(Math.floor(10000 / n) / 100)
-  const cell = { borderLeft: LINE, padding: [8, 12, 8, 12] }
-  const head = row(
-    lanes.map(([name, sub]) => col([tx('p', name, T.strong), tx('p', sub, T.small)], { ...cell, padding: [16, 12, 16, 12], gap: 2 }, { slot: { basis } })),
-    { width: 'fill', borderBottom: LINE, align: 'stretch' },
-    { hide: { tablet: true, phone: true } },
+  const legend = row(
+    lanes.map(([name, sub, tone]) => hrow([chip(name, tone), tx('p', sub, T.small)], { gap: 8, align: 'center' })),
+    { gap: 24, wrap: true, width: 'fill', align: 'center' },
+    { phone: { direction: 'column', align: 'start', gap: 10 } },
   )
-  const card = ([lane, title, note, codeText, kind], i) => {
-    const on = kind === 'out'
-    const num = String(i + 1).padStart(2, '0')
-    return col(
+  const step = ([lane, title, note, payload, kind], i) => {
+    const last = i === steps.length - 1
+    const end = kind === 'out'
+    const rail = col(
       [
-        tx('p', [{ text: num + '  ', style: { color: on ? C.bg : C.amber } }, { text: lanes[lane][0] }], on ? T.stepTagOn : T.stepTag),
-        tx('p', title, on ? T.stepTOn : T.stepT),
-        note ? tx('p', note, on ? T.stepNoteOn : T.note) : null,
-        codeText ? tx('p', codeText, on ? T.stepTagOn : T.stepCode) : null,
+        col([tx('p', String(i + 1).padStart(2, '0'), end ? T.railNumOn : T.railNum)], end ? { ...RAILNODE, bg: C.amber, border: { width: 2, color: C.amber } } : RAILNODE),
+        last ? null : box([], { width: px(2), bg: C.line }, { slot: { grow: 1 } }),
       ],
-      on
-        ? { bg: C.amber, padding: [14, 16, 14, 16], gap: 6, width: 'fill' }
-        : { bg: C.inset, border: kind === 'agent' ? { width: 2, color: C.amber } : LINE, padding: [14, 16, 14, 16], gap: 6, width: 'fill' },
+      { align: 'center', width: px(40) },
+    )
+    const text = col([chip(lanes[lane][0], lanes[lane][2]), tx('p', title, T.stepT), note ? tx('p', note, T.note) : null], { gap: 8, align: 'start' }, { slot: { grow: 1, basis: pct(48) } })
+    const packet = payload
+      ? box([tx('code', payload, T.packet)], { bg: C.inset, border: end ? { width: 1, color: C.amber } : LINE, padding: [12, 14, 12, 14], overflow: 'scroll-x', width: 'fill' }, { slot: { grow: 1, basis: pct(52) } })
+      : null
+    return hrow(
+      [rail, row([text, packet], { gap: 24, align: 'start', width: 'fill', padding: [6, 0, last ? 0 : 32, 0] }, { slot: { grow: 1 }, tablet: { direction: 'column', gap: 14 } })],
+      { gap: 20, align: 'stretch', width: 'fill' },
     )
   }
-  const rows = steps.map((s, i) =>
-    row(
-      lanes.map((_, j) =>
-        j === s[0]
-          ? col([card(s, i)], cell, { slot: { basis }, tablet: { padding: [8, 0, 8, 12 + 20 * j] } })
-          : box([], cell, { slot: { basis }, hide: { tablet: true, phone: true } }),
-      ),
-      { width: 'fill', align: 'stretch' },
-      { tablet: { direction: 'column' } },
-    ),
-  )
-  return col([head, ...rows], { width: 'fill', borderRight: LINE, borderBottom: LINE }, { tablet: { borderRight: { width: 0, color: C.line } } })
+  return col([legend, col(steps.map(step), { width: 'fill' }, { motion: STEP_MOTION })], { gap: 32, width: 'fill' })
 }
+const RAILNODE = { width: px(40), height: px(40), border: { width: 2, color: C.edge }, bg: C.bg, align: 'center', justify: 'center' }
 
 /** The one sentence every page with an agent-led flow carries. */
 export const modelNote = () =>
   tx('p', 'Culm calls no model. The product, or the person\'s agent host, calls it. "An agent such as Claude Opus" names a role in these diagrams: the flows are exercised by tests with scripted callers, and nothing here was measured with Claude Opus.', { ...T.note, maxWidth: px(760) }, { slot: { align: 'start' } })
+
+// Inline script bytes of the built pages that state them, read from dist/ after a build. scripts/check-script-bytes.mjs fails when they drift.
+export const SCRIPT_BYTES = { '/': 9198, '/motion': 304 }

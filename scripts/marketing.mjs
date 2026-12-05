@@ -1,5 +1,5 @@
 // The site header and footer, the home page and the full comparison page.
-import { C, GH, px, pct, PADX, tx, col, row, box, grid, img, link, btn, h1, h2, lead, section, frame, code, T, DOCS, LINE, PAD, ROWPAD, twoUp, half, hrow, headPair, kicker, display, h2big, modelNote, bars, multiples } from './lib.mjs'
+import { C, GH, px, pct, PADX, tx, col, row, box, grid, img, link, btn, h1, h2, lead, section, frame, code, T, DOCS, LINE, PAD, ROWPAD, twoUp, half, hrow, headPair, kicker, display, h2big, modelNote, bars, barRows, multiples, SCRIPT_BYTES } from './lib.mjs'
 import { webmcpFlow, genuiFlow } from './flows.mjs'
 import { featureIndex, renderStats, renderBounds, bounds } from './features.mjs'
 
@@ -31,29 +31,41 @@ const tabButton = (state, value, label) => ({
   on: [{ on: 'click', do: { set: state, to: value } }],
   style: { base: { bg: C.inset, color: C.mute, radius: 0, padding: 16 }, when: [{ state, is: value, decl: { bg: C.bg, color: C.text } }] },
 })
-const tabList = (state, tabs) => hrow(tabs.map(([v, l]) => tabButton(state, v, l)), { width: 'fill', bg: C.inset, wrap: true, borderBottom: LINE, padding: [0, PADX, 0, PADX] }, { props: { tabs: 'list' } })
+const tabList = (state, tabs) => hrow(tabs.map(([v, l]) => tabButton(state, v, l)), { width: 'fill', bg: C.inset, wrap: true, borderBottom: LINE }, { props: { tabs: 'list' } })
 const panel = (state, value, children, base = {}) => col(children, { hidden: true, width: 'fill', ...base }, { props: { tabs: 'panel' }, when: [{ state, is: value, decl: { hidden: false } }] })
-const track = (share, strong, h) => box([box([], { width: pct(Math.max(share, 0.6)), height: px(h), bg: strong ? C.amber : C.base })], { bg: C.inset, height: px(h) }, { slot: { grow: 1 } })
 
 
 // ---------------------------------------------------------------- home page
 // Pillar one: the Astro comparison, Culm rerun on main 2026-12-05 (stage-10d-astro-rerun.md), Astro as recorded 2026-11-26.
+// Each tab sets one measure; the panel shows it for static sites (against Astro 7.4.13) and motion sites (against Astro + GSAP 3.15.1), side by side.
+const A = 'Astro 7.4.13', G = 'Astro + GSAP'
 const BENCH = [
-  { key: 'session', label: 'Session', title: 'Agent session per static site', unit: 'median of 4 briefs · lower is better', a: '52.1 s', an: 52.1, b: '119.8 s', bn: 119.8, mult: '2.3×', word: 'shorter session', was: 'Recorded 2026-11-26: Culm 68.29 s' },
-  { key: 'tokens', label: 'Output tokens', title: 'Output tokens the agent wrote', unit: 'total for 4 static sites · lower is better', a: '9,982', an: 9982, b: '21,224', bn: 21224, mult: '2.1×', word: 'fewer output tokens', was: 'Recorded 2026-11-26: Culm 13,362' },
-  { key: 'cost', label: 'Cost', title: 'Model cost for 4 static sites', unit: 'cache-aware rates · lower is better', a: '$0.1111', an: 0.1111, b: '$0.2098', bn: 0.2098, mult: '1.9×', word: 'lower cost on these briefs', was: '$1.00 fresh input, $0.05 cached, $5.00 output per 1M tokens' },
-  { key: 'paint', label: 'Phone paint', title: 'Largest contentful paint on a phone', unit: '390×844, 4× CPU, 150 ms RTT · lower is better', a: '210 ms', an: 210, b: '426 ms', bn: 426, mult: '2×', word: 'faster first paint', was: 'Recorded 2026-11-26: Culm 214 ms' },
-  { key: 'js', label: 'Motion JS', title: 'JavaScript shipped by a motion site', unit: 'raw bytes, median · against Astro + GSAP 3.15.1', a: '7,796 B', an: 7796, b: '113,762 B', bn: 113762, mult: '14.6×', word: 'less JavaScript', was: 'Recorded 2026-11-26: Culm 8,768 B' },
+  { key: 'session', label: 'Session', title: 'Median agent session per site, 4 briefs', static: ['52.1 s', 52.1, '119.8 s', 119.8, A, '2.3×', 'shorter', 'Recorded 2026-11-26: Culm 68.29 s'], motion: ['90.9 s', 90.9, '114.8 s', 114.8, G, '1.3×', 'shorter', 'Recorded 2026-11-26: Culm 71.13 s'] },
+  { key: 'tokens', label: 'Output tokens', title: 'Output tokens the agent wrote, total for 4 sites', static: ['9,982', 9982, '21,224', 21224, A, '2.1×', 'fewer output tokens', 'Recorded 2026-11-26: Culm 13,362'], motion: ['18,425', 18425, '22,585', 22585, G, '1.2×', 'fewer output tokens', 'Recorded 2026-11-26: Culm 12,689'] },
+  { key: 'cost', label: 'Cost', title: 'Model cost for 4 sites, cache-aware rates', static: ['$0.1111', 0.1111, '$0.2098', 0.2098, A, '1.9×', 'lower on these briefs', '$1.00 fresh input, $0.05 cached, $5.00 output per 1M tokens'], motion: ['$0.1532', 0.1532, '$0.1588', 0.1588, G, '3.5%', 'inside the run-to-run noise', 'Not a difference to read anything into'] },
+  { key: 'paint', label: 'Phone paint', title: 'Largest contentful paint, 390×844, 4× CPU, 150 ms RTT', static: ['210 ms', 210, '426 ms', 426, A, '2×', 'faster first paint', 'Recorded 2026-11-26: Culm 214 ms'], motion: ['214 ms', 214, '442 ms', 442, G, '2.1×', 'faster first paint', 'Recorded 2026-11-26: Culm 218 ms'] },
+  { key: 'js', label: 'JavaScript', title: 'JavaScript the built site ships, raw bytes, median', static: ['581 B', 581, '0 B', 0, A, 'Astro', 'ships none: Astro leads', 'Recorded 2026-11-26'], motion: ['7,796 B', 7796, '113,762 B', 113762, G, '14.6×', 'less JavaScript', 'Recorded 2026-11-26: Culm 8,768 B'] },
+  { key: 'quality', label: 'Quality', title: 'What both arms passed, and how the designs were judged, 2026-11-26', static: ['8 of 8', 8, '8 of 8', 8, 'Astro', 'Equal', 'functional checks', 'Every site, desktop and phone, none repaired by hand', 'Functional checks'], motion: ['17.875', 17.875, '19.375', 19.375, 'Astro', 'Astro', 'leads on design', 'Blind-judged, out of 20 · 0 wins, 2 ties, 6 losses · not rerun', 'Design score'] },
 ]
+const side = (heading, [a, an, b, bn, bname, mult, word, note, title]) =>
+  col(
+    [
+      tx('p', title || heading, T.kicker),
+      ...barRows([['Culm', a, an, true], [bname, b, bn]]),
+      hrow([tx('p', mult, T.stat), tx('p', word, T.strong)], { gap: 14, align: 'end', wrap: true }),
+      tx('p', note, T.small),
+    ],
+    { gap: 16 },
+    { slot: { grow: 1, basis: pct(50) } },
+  )
 const benchPanel = (s) =>
   panel('bench', s.key, [
-    bars(s.title, s.unit, [['Culm', s.a, s.an, true], [s.key === 'js' ? 'Astro + GSAP' : 'Astro 7.4.13', s.b, s.bn]]),
-    hrow([tx('p', s.mult, T.stat), tx('p', s.word, T.strong)], { gap: 14, align: 'end', wrap: true }),
-    tx('p', 'Culm rerun 2026-12-05 · Astro recorded 2026-11-26 · ' + s.was, T.small),
-  ], { gap: 22 })
+    tx('p', s.title, T.strong),
+    row([side('Static sites', s.static), side('Motion sites', s.motion)], { gap: 48, width: 'fill', align: 'start' }, { phone: { direction: 'column', gap: 32 } }),
+  ], { gap: 24 })
 
-/** Two halves that stack at tablet width and below: the bench tabs and the small multiples need the room. */
-const pair = (a, b, base) => row([a, b], { width: 'fill', align: 'start', ...base }, { tablet: { direction: 'column' } })
+// The headline's words rise out of a mask when the page loads: the boldest motion on the site, and the only one on load.
+const HEADLINE = { trigger: 'load', steps: [{ target: 'words', from: { yPx: 80 }, to: { yPx: 0 }, durationMs: 900, staggerMs: 70, ease: 'expo-out', mask: true }] }
 
 export const home = () =>
   frame([
@@ -61,7 +73,7 @@ export const home = () =>
     section(
       [
         kicker('Open source · MIT · Node.js 22.18+ · not on npm yet'),
-        display([{ text: 'The modern JS framework for the AI era' }, { text: '.', style: { color: C.amber } }]),
+        display([{ text: 'The modern JS framework for the AI era' }, { text: '.', style: { color: C.amber } }], { motion: HEADLINE }),
         twoUp(
           half([lead('Your agent edits one JSON document. Culm checks every change and compiles static HTML and CSS. No runtime, no hydration.', 560), hrow([btn('Get started', DOCS, true), link('Read the docs', DOCS, { size: 15 })], { gap: 28, wrap: true, align: 'center' })], { gap: 24 }),
           half([
@@ -74,29 +86,18 @@ export const home = () =>
       ],
       { gap: 40, padding: [104, PADX, 88, PADX] },
     ),
+    tx('p', 'Moving on this page: the headline\'s words, the steps of each flow and the bars, each a motion field on its node. The page\'s inline script, motion host included, is ' + SCRIPT_BYTES['/'].toLocaleString('en-US') + ' bytes in this build. With JavaScript off or reduced motion on, nothing moves and everything is in place.', { ...T.small, padding: [16, PADX, 16, PADX], borderBottom: LINE, width: 'fill' }
+    ),
 
     // pillar 1: agents build faster
     section([
       kicker('01 · For the agent that builds your site'),
       h2big('Faster builds. Fewer output tokens. The same functional checks.'),
       lead('One agent built the same briefs with Culm and with Astro. With Culm it writes JSON over MCP, Culm checks every write, and the site compiles to static HTML and CSS.', 760),
-      pair(
-        half(
-          [tabList('bench', BENCH.map((s) => [s.key, s.label])), col(BENCH.map(benchPanel), { padding: [32, PADX, 32, PADX], width: 'fill' })],
-          { border: LINE },
-          { id: 'benchtabs', state: [{ name: 'bench', values: BENCH.map((s) => s.key), initial: 'session' }] },
-        ),
-        half([
-          multiples([
-            bars('Motion: agent session', 'Median of 4 briefs', [['Culm', '90.9 s', 90.9, true], ['Astro + GSAP', '114.8 s', 114.8]]),
-            bars('Motion: output tokens', 'Total for 4 sites', [['Culm', '18,425', 18425, true], ['Astro + GSAP', '22,585', 22585]]),
-            bars('Motion: cost', 'Inside the run-to-run noise', [['Culm', '$0.1532', 0.1532, true], ['Astro + GSAP', '$0.1588', 0.1588]]),
-            bars('Motion: phone paint', 'LCP, 4× CPU', [['Culm', '214 ms', 214, true], ['Astro + GSAP', '442 ms', 442]]),
-            bars('Functional checks passed', 'Desktop and phone, 2026-11-26', [['Culm', '8 of 8', 8, true], ['Astro', '8 of 8', 8]]),
-            bars('Design score, blind-judged', 'Out of 20 · Astro leads: 0 wins, 2 ties, 6 losses', [['Culm', '17.875', 17.875, true], ['Astro', '19.375', 19.375]]),
-          ]),
-        ]),
-        { gap: 40 },
+      col(
+        [tabList('bench', BENCH.map((s) => [s.key, s.label])), col(BENCH.map(benchPanel), { padding: [32, PADX, 36, PADX], width: 'fill' })],
+        { border: LINE, width: 'fill' },
+        { id: 'benchtabs', state: [{ name: 'bench', values: BENCH.map((s) => s.key), initial: 'session' }] },
       ),
       bounds('How these were measured', 'Four static and four motion briefs, built by gpt-6.1-terra at low reasoning and measured in headless Chromium. Culm was rerun on main on 2026-12-05 with one session per brief, so a single draw can move a lot. Astro and Astro + GSAP were not rerun: their figures are from 2026-11-26. The design scores were not rerun and favour Astro. Lab results on short briefs, not a framework ranking.'),
       hrow([btn('Every row of the comparison', '/compare', true), link('The rerun record', GH + '/blob/main/docs/comparison/stage-10d-astro-rerun.md', { size: 15 }), link('The trial record', GH + '/blob/main/docs/comparison/README.md', { size: 15 })], { gap: 28, wrap: true, align: 'center' }),
@@ -152,7 +153,7 @@ const SETS = [
     ],
   },
   {
-    key: 'read', label: 'Reading', a: 'Markdown twin', b: 'The same page as HTML', short: 'HTML', note: 'Reading a built page · 7 pages, 5 questions each, 10 runs per page and arm · 2026-12-05',
+    key: 'read', label: 'Reading', aShort: 'Markdown', a: 'Markdown twin', b: 'The same page as HTML', short: 'HTML', note: 'Reading a built page · 7 pages, 5 questions each, 10 runs per page and arm · 2026-12-05',
     foot: 'Two models, each its own comparison, with the same settings for both arms. Both forms scored 350 of 350 for both models, so the result shows no loss from Markdown, not a gain in answers. The HTML in the test is mostly inline CSS and JavaScript, which is why the token ratio is so large; it is not a typical page. Tokens are counted with o200k_base.',
     rows: [
       ['Input tokens, Claude Sonnet 5.5', 'Per request: one page, five questions', '222', '4,755', 222, 4755],
@@ -225,16 +226,13 @@ const SETS = [
   },
 ]
 const mult = (x) => (!isFinite(x) || x <= 0 ? 'ahead' : x >= 100 ? Math.round(x) + '× ahead' : x >= 10 ? x.toFixed(1) + '× ahead' : x.toFixed(2) + '× ahead')
-// bar widths are rounded to whole percents so rows with the same share reuse one class
-const share = (v, max) => Math.max(1, Math.round((v / max) * 100))
+// One measure as a small multiple: its name and who leads, the two bars on one scale, and what was measured.
 const cmpRow = (set, r) => {
   const [label, sub, a, b, av, bv, higher] = r
-  const max = Math.max(av, bv) || 1
   const tie = av === bv
   const aWins = !tie && (higher ? av > bv : av < bv)
-  const badge = tie ? tx('p', 'Tie', T.note) : aWins ? tx('p', 'Culm ' + mult(higher ? av / bv : bv / av), T.mult) : tx('p', set.short + ' ' + mult(higher ? bv / av : av / bv), T.strong)
-  const line = (v, text, strong) => hrow([track(share(v, max), strong, 16), tx('p', text, strong ? T.val : T.valMute, { slot: { basis: px(190) } })], { gap: 14, width: 'fill', align: 'center' })
-  return twoUp(half([row([col([tx('p', label, T.strong), tx('p', sub, T.small)], { gap: 2 }, { slot: { grow: 1 } }), badge], { gap: 14, width: 'fill', align: 'start' })]), half([line(av, a, true), line(bv, b, false)], { gap: 14 }), { gap: 40, padding: ROWPAD, borderTop: LINE })
+  const badge = tie ? tx('p', 'Tie', T.note) : aWins ? tx('p', (set.aShort ?? 'Culm') + ' ' + mult(higher ? av / bv : bv / av), T.mult) : tx('p', set.short + ' ' + mult(higher ? bv / av : av / bv), T.strong)
+  return col([hrow([tx('p', label, T.strong, { slot: { grow: 1 } }), badge], { gap: 14, width: 'fill', align: 'baseline', wrap: true }), ...barRows([[set.aShort ?? 'Culm', a, av, true], [set.short, b, bv]]), tx('p', sub, T.small)], { gap: 8, width: 'fill' })
 }
 const legend = (color, label) => hrow([box([], { width: px(14), height: px(14), bg: color }), tx('p', label, T.body)], { gap: 14, align: 'center' })
 
@@ -247,7 +245,7 @@ export const compare = () =>
         ...SETS.map((s) =>
           panel('cmp', s.key, [
             row([tx('p', s.note + ' · lower is better unless a row says otherwise', T.note, { slot: { grow: 1 } }), legend(C.amber, s.a), legend(C.base, s.b)], { gap: 28, wrap: true, padding: ROWPAD, width: 'fill', align: 'center' }),
-            ...s.rows.map((r) => cmpRow(s, r)),
+            col([multiples(s.rows.map((r) => cmpRow(s, r)))], { padding: [24, PADX, 32, PADX], width: 'fill' }),
             tx('p', s.foot, { ...T.note, padding: ROWPAD, borderTop: LINE, width: 'fill' }),
           ]),
         ),

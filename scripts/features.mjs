@@ -1,6 +1,6 @@
 // One page per large feature: /agents, /webmcp, /generative-ui, /reading, /motion, /trust.
 // Every statement is from a behaviour reference in core/docs; every number names its record and its date.
-import { toLink, bars, multiples, C, MONO, GH, px, pct, PADX, tx, col, row, box, grid, link, btn, h2, lead, section, frame, code, T, DOCS, REC, LINE, PAD, ROWPAD, twoUp, half, padded, headPair, paneLabel, hrow, kicker, spec, specs, display, h2big, modelNote, NOLEFT } from './lib.mjs'
+import { SCRIPT_BYTES, toLink, bars, multiples, C, MONO, GH, px, pct, PADX, tx, col, row, box, grid, link, btn, h2, lead, section, frame, code, T, DOCS, REC, LINE, PAD, ROWPAD, twoUp, half, padded, headPair, paneLabel, hrow, kicker, spec, specs, display, h2big, modelNote, NOLEFT } from './lib.mjs'
 import { authoringFlow, webmcpFlow, genuiFlow, readingFlow, hostingFlow } from './flows.mjs'
 
 // ---------------------------------------------------------------- shared parts
@@ -208,10 +208,10 @@ const OUTLINE = '# Contact us\nWe answer within two days.\nform.f !contact="Send
 
 export const renderStats = () =>
   multiples([
-    bars('Code tokens per page', 'Mean of 90 runs per format · lower is better', [['Culm', '72.4', 72.4, true], ['A2UI', '241.6', 241.6], ['json-render', '614.2', 614.2]]),
-    bars('Cost per page', 'Mean of 90 runs per format', [['Culm', '$0.00046', 0.00046, true], ['A2UI', '$0.00168', 0.00168], ['json-render', '$0.00350', 0.0035]]),
+    bars('Code tokens per page', 'Mean of 90 runs per format · lower is better', [['Culm', '72.4', 72.4, true], ['A2UI', '241.6', 241.6], ['json-render', '614.2', 614.2]], true),
+    bars('Cost per page', 'Mean of 90 runs per format', [['Culm', '$0.00046', 0.00046, true], ['A2UI', '$0.00168', 0.00168], ['json-render', '$0.00350', 0.0035]], true),
     bars('Pages with a defect, of 90', 'All 14 A2UI defects are on one brief · json-render equal to Culm', [['Culm', '0', 0, true], ['A2UI', '14', 14], ['json-render', '0', 0]]),
-    bars('Renderer size, Brotli', 'What the product ships to draw', [['Culm', '4,315 B', 4315, true], ['A2UI', '233,049 B', 233049], ['json-render', '242,238 B', 242238]]),
+    bars('Renderer size, Brotli', 'What the product ships to draw', [['Culm', '4,315 B', 4315, true], ['A2UI', '233,049 B', 233049], ['json-render', '242,238 B', 242238]], true),
   ])
 export const renderBounds = () =>
   bounds(
@@ -287,7 +287,8 @@ export const reading = () =>
   ])
 
 // ---------------------------------------------------------------- /motion
-const rise = { trigger: 'enter-view', effect: 'rise' }
+// Scroll-linked and self-targeted, so Culm compiles it to a native CSS view() timeline: no motion script for it.
+const drift = { trigger: 'scroll', steps: [{ target: 'self', from: { xPercent: -3, opacity: 0.6 }, to: { xPercent: 3, opacity: 1 }, durationMs: 1000 }] }
 export const motion = () =>
   frame([
     pageHead('05', 'Motion, GPU, graphics', 'Motion is a field on the node.', 'Entrances, scroll tracks, pins, split text and pointer effects are checked steps on the node. CSS-only effects ship no timeline script, and every page still reads with JavaScript off and with reduced motion on.'),
@@ -320,6 +321,7 @@ export const motion = () =>
     ]),
     section([
       subhead('Graphics are nodes.', 'Charts, diagrams, contours and stamps are shape nodes, drawn as SVG from data in the document. The diagram below is one.'),
+      tx('p', 'Native CSS first: the diagram drifts as you scroll on a CSS view() timeline, with no motion script. This page ships ' + SCRIPT_BYTES['/motion'] + ' bytes of inline script in this build, Culm\'s base script alone. With reduced motion on, or in a browser without scroll timelines, it stands still.', T.small),
       {
         kind: 'shape',
         props: {
@@ -328,7 +330,7 @@ export const motion = () =>
         },
         style: { base: { width: 'fill', aspect: 3.4 } },
         hide: { phone: true },
-        motion: rise,
+        motion: drift,
       },
       specs([
         ['Shapes', 'chart (bar, line, area, donut, spark), diagram, contours, stamp, wave, curve, arc, and marks up to 256.'],
