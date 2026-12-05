@@ -2000,8 +2000,8 @@
               {
                 "kind": "grid",
                 "props": {
-                  "cols": 4,
-                  "tabletCols": 2,
+                  "cols": 3,
+                  "tabletCols": 3,
                   "phoneCols": 1
                 },
                 "style": {
@@ -3418,6 +3418,76 @@
                       }
                     ],
                     "id": "p6n48"
+                  },
+                  {
+                    "kind": "column",
+                    "style": {
+                      "base": {
+                        "gap": 10,
+                        "padding": [
+                          24,
+                          24,
+                          28,
+                          24
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "borderLeft": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        }
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "The documentation",
+                              "link": {
+                                "url": "https://docs.culm.dev"
+                              },
+                              "style": {
+                                "color": "#FFF9DF",
+                                "weight": 800
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 24,
+                            "lineHeight": 1.1,
+                            "letterSpacing": -0.02
+                          }
+                        },
+                        "id": "p6n4c"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Behaviour references for every part, at docs.culm.dev."
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15,
+                            "lineHeight": 1.5,
+                            "color": "#ADA897"
+                          }
+                        },
+                        "id": "p6n4d"
+                      }
+                    ],
+                    "id": "p6n4b"
                   }
                 ],
                 "id": "p6n2m"

@@ -3672,6 +3672,145 @@
                     },
                     "children": [
                       {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 25,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "borderLeft": {
+                              "width": 1,
+                              "color": "#3F3E39"
+                            },
+                            "padding": [
+                              8,
+                              12,
+                              8,
+                              12
+                            ]
+                          },
+                          "tablet": {
+                            "padding": [
+                              8,
+                              0,
+                              8,
+                              12
+                            ]
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "column",
+                            "style": {
+                              "base": {
+                                "bg": "#1D1D1C",
+                                "border": {
+                                  "width": 2,
+                                  "color": "#FF9400"
+                                },
+                                "padding": [
+                                  14,
+                                  16,
+                                  14,
+                                  16
+                                ],
+                                "gap": 6,
+                                "width": "fill"
+                              }
+                            },
+                            "children": [
+                              {
+                                "kind": "text",
+                                "props": {
+                                  "level": "p",
+                                  "runs": [
+                                    {
+                                      "text": "01  ",
+                                      "style": {
+                                        "color": "#FF9400"
+                                      }
+                                    },
+                                    {
+                                      "text": "Agent"
+                                    }
+                                  ]
+                                },
+                                "style": {
+                                  "base": {
+                                    "font": "sys:mono",
+                                    "size": 12,
+                                    "color": "#ADA897"
+                                  }
+                                },
+                                "id": "p0n4f"
+                              },
+                              {
+                                "kind": "text",
+                                "props": {
+                                  "level": "p",
+                                  "runs": [
+                                    {
+                                      "text": "Writes one operation per line"
+                                    }
+                                  ]
+                                },
+                                "style": {
+                                  "base": {
+                                    "size": 18,
+                                    "weight": 700,
+                                    "lineHeight": 1.25
+                                  }
+                                },
+                                "id": "p0n4g"
+                              },
+                              {
+                                "kind": "text",
+                                "props": {
+                                  "level": "p",
+                                  "runs": [
+                                    {
+                                      "text": "As JSON, or in the shorter outline spelling. The product gives it the surface's grammar, kinds and ceilings from describeSurface."
+                                    }
+                                  ]
+                                },
+                                "style": {
+                                  "base": {
+                                    "size": 15,
+                                    "lineHeight": 1.5,
+                                    "color": "#ADA897"
+                                  }
+                                },
+                                "id": "p0n4h"
+                              },
+                              {
+                                "kind": "text",
+                                "props": {
+                                  "level": "p",
+                                  "runs": [
+                                    {
+                                      "text": "{\"op\":\"add\",…}"
+                                    }
+                                  ]
+                                },
+                                "style": {
+                                  "base": {
+                                    "font": "sys:mono",
+                                    "size": 13,
+                                    "color": "#FF9400"
+                                  }
+                                },
+                                "id": "p0n4i"
+                              }
+                            ],
+                            "id": "p0n4e"
+                          }
+                        ],
+                        "id": "p0n4d"
+                      },
+                      {
                         "kind": "box",
                         "slot": {
                           "basis": {
@@ -3698,146 +3837,7 @@
                           }
                         },
                         "children": [],
-                        "id": "p0n4d"
-                      },
-                      {
-                        "kind": "column",
-                        "slot": {
-                          "basis": {
-                            "n": 25,
-                            "unit": "%"
-                          }
-                        },
-                        "style": {
-                          "base": {
-                            "borderLeft": {
-                              "width": 1,
-                              "color": "#3F3E39"
-                            },
-                            "padding": [
-                              8,
-                              12,
-                              8,
-                              12
-                            ]
-                          },
-                          "tablet": {
-                            "padding": [
-                              8,
-                              0,
-                              8,
-                              32
-                            ]
-                          }
-                        },
-                        "children": [
-                          {
-                            "kind": "column",
-                            "style": {
-                              "base": {
-                                "bg": "#1D1D1C",
-                                "border": {
-                                  "width": 1,
-                                  "color": "#3F3E39"
-                                },
-                                "padding": [
-                                  14,
-                                  16,
-                                  14,
-                                  16
-                                ],
-                                "gap": 6,
-                                "width": "fill"
-                              }
-                            },
-                            "children": [
-                              {
-                                "kind": "text",
-                                "props": {
-                                  "level": "p",
-                                  "runs": [
-                                    {
-                                      "text": "01  ",
-                                      "style": {
-                                        "color": "#FF9400"
-                                      }
-                                    },
-                                    {
-                                      "text": "Product"
-                                    }
-                                  ]
-                                },
-                                "style": {
-                                  "base": {
-                                    "font": "sys:mono",
-                                    "size": 12,
-                                    "color": "#ADA897"
-                                  }
-                                },
-                                "id": "p0n4g"
-                              },
-                              {
-                                "kind": "text",
-                                "props": {
-                                  "level": "p",
-                                  "runs": [
-                                    {
-                                      "text": "Describes the surface"
-                                    }
-                                  ]
-                                },
-                                "style": {
-                                  "base": {
-                                    "size": 18,
-                                    "weight": 700,
-                                    "lineHeight": 1.25
-                                  }
-                                },
-                                "id": "p0n4h"
-                              },
-                              {
-                                "kind": "text",
-                                "props": {
-                                  "level": "p",
-                                  "runs": [
-                                    {
-                                      "text": "The grammar, the kinds and the ceilings of one profile, in at most 6,000 characters."
-                                    }
-                                  ]
-                                },
-                                "style": {
-                                  "base": {
-                                    "size": 15,
-                                    "lineHeight": 1.5,
-                                    "color": "#ADA897"
-                                  }
-                                },
-                                "id": "p0n4i"
-                              },
-                              {
-                                "kind": "text",
-                                "props": {
-                                  "level": "p",
-                                  "runs": [
-                                    {
-                                      "text": "describeSurface()"
-                                    }
-                                  ]
-                                },
-                                "style": {
-                                  "base": {
-                                    "font": "sys:mono",
-                                    "size": 13,
-                                    "color": "#FF9400"
-                                  }
-                                },
-                                "id": "p0n4j"
-                              }
-                            ],
-                            "id": "p0n4f"
-                          }
-                        ],
-                        "id": "p0n4e"
+                        "id": "p0n4j"
                       },
                       {
                         "kind": "box",
@@ -3913,145 +3913,6 @@
                     },
                     "children": [
                       {
-                        "kind": "column",
-                        "slot": {
-                          "basis": {
-                            "n": 25,
-                            "unit": "%"
-                          }
-                        },
-                        "style": {
-                          "base": {
-                            "borderLeft": {
-                              "width": 1,
-                              "color": "#3F3E39"
-                            },
-                            "padding": [
-                              8,
-                              12,
-                              8,
-                              12
-                            ]
-                          },
-                          "tablet": {
-                            "padding": [
-                              8,
-                              0,
-                              8,
-                              12
-                            ]
-                          }
-                        },
-                        "children": [
-                          {
-                            "kind": "column",
-                            "style": {
-                              "base": {
-                                "bg": "#1D1D1C",
-                                "border": {
-                                  "width": 2,
-                                  "color": "#FF9400"
-                                },
-                                "padding": [
-                                  14,
-                                  16,
-                                  14,
-                                  16
-                                ],
-                                "gap": 6,
-                                "width": "fill"
-                              }
-                            },
-                            "children": [
-                              {
-                                "kind": "text",
-                                "props": {
-                                  "level": "p",
-                                  "runs": [
-                                    {
-                                      "text": "02  ",
-                                      "style": {
-                                        "color": "#FF9400"
-                                      }
-                                    },
-                                    {
-                                      "text": "Agent"
-                                    }
-                                  ]
-                                },
-                                "style": {
-                                  "base": {
-                                    "font": "sys:mono",
-                                    "size": 12,
-                                    "color": "#ADA897"
-                                  }
-                                },
-                                "id": "p0n4p"
-                              },
-                              {
-                                "kind": "text",
-                                "props": {
-                                  "level": "p",
-                                  "runs": [
-                                    {
-                                      "text": "Writes one operation per line"
-                                    }
-                                  ]
-                                },
-                                "style": {
-                                  "base": {
-                                    "size": 18,
-                                    "weight": 700,
-                                    "lineHeight": 1.25
-                                  }
-                                },
-                                "id": "p0n4q"
-                              },
-                              {
-                                "kind": "text",
-                                "props": {
-                                  "level": "p",
-                                  "runs": [
-                                    {
-                                      "text": "As JSON, or in the shorter outline spelling."
-                                    }
-                                  ]
-                                },
-                                "style": {
-                                  "base": {
-                                    "size": 15,
-                                    "lineHeight": 1.5,
-                                    "color": "#ADA897"
-                                  }
-                                },
-                                "id": "p0n4r"
-                              },
-                              {
-                                "kind": "text",
-                                "props": {
-                                  "level": "p",
-                                  "runs": [
-                                    {
-                                      "text": "{\"op\":\"add\",…}"
-                                    }
-                                  ]
-                                },
-                                "style": {
-                                  "base": {
-                                    "font": "sys:mono",
-                                    "size": 13,
-                                    "color": "#FF9400"
-                                  }
-                                },
-                                "id": "p0n4s"
-                              }
-                            ],
-                            "id": "p0n4o"
-                          }
-                        ],
-                        "id": "p0n4n"
-                      },
-                      {
                         "kind": "box",
                         "slot": {
                           "basis": {
@@ -4078,7 +3939,146 @@
                           }
                         },
                         "children": [],
-                        "id": "p0n4t"
+                        "id": "p0n4n"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 25,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "borderLeft": {
+                              "width": 1,
+                              "color": "#3F3E39"
+                            },
+                            "padding": [
+                              8,
+                              12,
+                              8,
+                              12
+                            ]
+                          },
+                          "tablet": {
+                            "padding": [
+                              8,
+                              0,
+                              8,
+                              32
+                            ]
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "column",
+                            "style": {
+                              "base": {
+                                "bg": "#1D1D1C",
+                                "border": {
+                                  "width": 1,
+                                  "color": "#3F3E39"
+                                },
+                                "padding": [
+                                  14,
+                                  16,
+                                  14,
+                                  16
+                                ],
+                                "gap": 6,
+                                "width": "fill"
+                              }
+                            },
+                            "children": [
+                              {
+                                "kind": "text",
+                                "props": {
+                                  "level": "p",
+                                  "runs": [
+                                    {
+                                      "text": "02  ",
+                                      "style": {
+                                        "color": "#FF9400"
+                                      }
+                                    },
+                                    {
+                                      "text": "Product"
+                                    }
+                                  ]
+                                },
+                                "style": {
+                                  "base": {
+                                    "font": "sys:mono",
+                                    "size": 12,
+                                    "color": "#ADA897"
+                                  }
+                                },
+                                "id": "p0n4q"
+                              },
+                              {
+                                "kind": "text",
+                                "props": {
+                                  "level": "p",
+                                  "runs": [
+                                    {
+                                      "text": "Passes the text on as it comes"
+                                    }
+                                  ]
+                                },
+                                "style": {
+                                  "base": {
+                                    "size": 18,
+                                    "weight": 700,
+                                    "lineHeight": 1.25
+                                  }
+                                },
+                                "id": "p0n4r"
+                              },
+                              {
+                                "kind": "text",
+                                "props": {
+                                  "level": "p",
+                                  "runs": [
+                                    {
+                                      "text": "A chunk may end anywhere, even inside a line."
+                                    }
+                                  ]
+                                },
+                                "style": {
+                                  "base": {
+                                    "size": 15,
+                                    "lineHeight": 1.5,
+                                    "color": "#ADA897"
+                                  }
+                                },
+                                "id": "p0n4s"
+                              },
+                              {
+                                "kind": "text",
+                                "props": {
+                                  "level": "p",
+                                  "runs": [
+                                    {
+                                      "text": "stream().write(chunk)"
+                                    }
+                                  ]
+                                },
+                                "style": {
+                                  "base": {
+                                    "font": "sys:mono",
+                                    "size": 13,
+                                    "color": "#FF9400"
+                                  }
+                                },
+                                "id": "p0n4t"
+                              }
+                            ],
+                            "id": "p0n4p"
+                          }
+                        ],
+                        "id": "p0n4o"
                       },
                       {
                         "kind": "box",
@@ -4183,6 +4183,35 @@
                         "id": "p0n4x"
                       },
                       {
+                        "kind": "box",
+                        "slot": {
+                          "basis": {
+                            "n": 25,
+                            "unit": "%"
+                          }
+                        },
+                        "hide": {
+                          "tablet": true,
+                          "phone": true
+                        },
+                        "style": {
+                          "base": {
+                            "borderLeft": {
+                              "width": 1,
+                              "color": "#3F3E39"
+                            },
+                            "padding": [
+                              8,
+                              12,
+                              8,
+                              12
+                            ]
+                          }
+                        },
+                        "children": [],
+                        "id": "p0n4y"
+                      },
+                      {
                         "kind": "column",
                         "slot": {
                           "basis": {
@@ -4208,7 +4237,7 @@
                               8,
                               0,
                               8,
-                              32
+                              52
                             ]
                           }
                         },
@@ -4245,7 +4274,7 @@
                                       }
                                     },
                                     {
-                                      "text": "Product"
+                                      "text": "Culm surface"
                                     }
                                   ]
                                 },
@@ -4256,7 +4285,7 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "p0n50"
+                                "id": "p0n51"
                               },
                               {
                                 "kind": "text",
@@ -4264,7 +4293,7 @@
                                   "level": "p",
                                   "runs": [
                                     {
-                                      "text": "Passes the text on as it comes"
+                                      "text": "Applies each line alone"
                                     }
                                   ]
                                 },
@@ -4275,7 +4304,7 @@
                                     "lineHeight": 1.25
                                   }
                                 },
-                                "id": "p0n51"
+                                "id": "p0n52"
                               },
                               {
                                 "kind": "text",
@@ -4283,7 +4312,7 @@
                                   "level": "p",
                                   "runs": [
                                     {
-                                      "text": "A chunk may end anywhere, even inside a line."
+                                      "text": "Against the surface's profile: its kinds, blocks, elements and depth. 500 lines a stream."
                                     }
                                   ]
                                 },
@@ -4294,32 +4323,13 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "p0n52"
-                              },
-                              {
-                                "kind": "text",
-                                "props": {
-                                  "level": "p",
-                                  "runs": [
-                                    {
-                                      "text": "stream().write(chunk)"
-                                    }
-                                  ]
-                                },
-                                "style": {
-                                  "base": {
-                                    "font": "sys:mono",
-                                    "size": 13,
-                                    "color": "#FF9400"
-                                  }
-                                },
                                 "id": "p0n53"
                               }
                             ],
-                            "id": "p0n4z"
+                            "id": "p0n50"
                           }
                         ],
-                        "id": "p0n4y"
+                        "id": "p0n4z"
                       },
                       {
                         "kind": "box",
@@ -4349,35 +4359,6 @@
                         },
                         "children": [],
                         "id": "p0n54"
-                      },
-                      {
-                        "kind": "box",
-                        "slot": {
-                          "basis": {
-                            "n": 25,
-                            "unit": "%"
-                          }
-                        },
-                        "hide": {
-                          "tablet": true,
-                          "phone": true
-                        },
-                        "style": {
-                          "base": {
-                            "borderLeft": {
-                              "width": 1,
-                              "color": "#3F3E39"
-                            },
-                            "padding": [
-                              8,
-                              12,
-                              8,
-                              12
-                            ]
-                          }
-                        },
-                        "children": [],
-                        "id": "p0n55"
                       }
                     ],
                     "id": "p0n4w"
@@ -4421,7 +4402,7 @@
                           }
                         },
                         "children": [],
-                        "id": "p0n57"
+                        "id": "p0n56"
                       },
                       {
                         "kind": "box",
@@ -4450,7 +4431,7 @@
                           }
                         },
                         "children": [],
-                        "id": "p0n58"
+                        "id": "p0n57"
                       },
                       {
                         "kind": "column",
@@ -4526,7 +4507,7 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "p0n5b"
+                                "id": "p0n5a"
                               },
                               {
                                 "kind": "text",
@@ -4534,7 +4515,7 @@
                                   "level": "p",
                                   "runs": [
                                     {
-                                      "text": "Applies each line alone"
+                                      "text": "Refuses a bad line, and goes on"
                                     }
                                   ]
                                 },
@@ -4545,7 +4526,7 @@
                                     "lineHeight": 1.25
                                   }
                                 },
-                                "id": "p0n5c"
+                                "id": "p0n5b"
                               },
                               {
                                 "kind": "text",
@@ -4553,7 +4534,7 @@
                                   "level": "p",
                                   "runs": [
                                     {
-                                      "text": "Against the surface's profile: its kinds, blocks, elements and depth. 500 lines a stream."
+                                      "text": "It gives back the code, path and node id. The line changes nothing."
                                     }
                                   ]
                                 },
@@ -4564,13 +4545,32 @@
                                     "color": "#ADA897"
                                   }
                                 },
+                                "id": "p0n5c"
+                              },
+                              {
+                                "kind": "text",
+                                "props": {
+                                  "level": "p",
+                                  "runs": [
+                                    {
+                                      "text": "INVALID_OPERATION"
+                                    }
+                                  ]
+                                },
+                                "style": {
+                                  "base": {
+                                    "font": "sys:mono",
+                                    "size": 13,
+                                    "color": "#FF9400"
+                                  }
+                                },
                                 "id": "p0n5d"
                               }
                             ],
-                            "id": "p0n5a"
+                            "id": "p0n59"
                           }
                         ],
-                        "id": "p0n59"
+                        "id": "p0n58"
                       },
                       {
                         "kind": "box",
@@ -4602,7 +4602,7 @@
                         "id": "p0n5e"
                       }
                     ],
-                    "id": "p0n56"
+                    "id": "p0n55"
                   },
                   {
                     "kind": "row",
@@ -4646,35 +4646,6 @@
                         "id": "p0n5g"
                       },
                       {
-                        "kind": "box",
-                        "slot": {
-                          "basis": {
-                            "n": 25,
-                            "unit": "%"
-                          }
-                        },
-                        "hide": {
-                          "tablet": true,
-                          "phone": true
-                        },
-                        "style": {
-                          "base": {
-                            "borderLeft": {
-                              "width": 1,
-                              "color": "#3F3E39"
-                            },
-                            "padding": [
-                              8,
-                              12,
-                              8,
-                              12
-                            ]
-                          }
-                        },
-                        "children": [],
-                        "id": "p0n5h"
-                      },
-                      {
                         "kind": "column",
                         "slot": {
                           "basis": {
@@ -4700,7 +4671,7 @@
                               8,
                               0,
                               8,
-                              52
+                              32
                             ]
                           }
                         },
@@ -4737,7 +4708,7 @@
                                       }
                                     },
                                     {
-                                      "text": "Culm surface"
+                                      "text": "Product"
                                     }
                                   ]
                                 },
@@ -4748,7 +4719,7 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "p0n5k"
+                                "id": "p0n5j"
                               },
                               {
                                 "kind": "text",
@@ -4756,7 +4727,7 @@
                                   "level": "p",
                                   "runs": [
                                     {
-                                      "text": "Refuses a bad line, and goes on"
+                                      "text": "Draws each patch"
                                     }
                                   ]
                                 },
@@ -4767,7 +4738,7 @@
                                     "lineHeight": 1.25
                                   }
                                 },
-                                "id": "p0n5l"
+                                "id": "p0n5k"
                               },
                               {
                                 "kind": "text",
@@ -4775,7 +4746,7 @@
                                   "level": "p",
                                   "runs": [
                                     {
-                                      "text": "It gives back the code, path and node id. The line changes nothing."
+                                      "text": "An applied line gives a patch. Queued patches drain in one frame."
                                     }
                                   ]
                                 },
@@ -4786,7 +4757,7 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "p0n5m"
+                                "id": "p0n5l"
                               },
                               {
                                 "kind": "text",
@@ -4794,7 +4765,7 @@
                                   "level": "p",
                                   "runs": [
                                     {
-                                      "text": "INVALID_OPERATION"
+                                      "text": "view.patch(patch)"
                                     }
                                   ]
                                 },
@@ -4805,13 +4776,42 @@
                                     "color": "#FF9400"
                                   }
                                 },
-                                "id": "p0n5n"
+                                "id": "p0n5m"
                               }
                             ],
-                            "id": "p0n5j"
+                            "id": "p0n5i"
                           }
                         ],
-                        "id": "p0n5i"
+                        "id": "p0n5h"
+                      },
+                      {
+                        "kind": "box",
+                        "slot": {
+                          "basis": {
+                            "n": 25,
+                            "unit": "%"
+                          }
+                        },
+                        "hide": {
+                          "tablet": true,
+                          "phone": true
+                        },
+                        "style": {
+                          "base": {
+                            "borderLeft": {
+                              "width": 1,
+                              "color": "#3F3E39"
+                            },
+                            "padding": [
+                              8,
+                              12,
+                              8,
+                              12
+                            ]
+                          }
+                        },
+                        "children": [],
+                        "id": "p0n5n"
                       },
                       {
                         "kind": "box",
@@ -4887,12 +4887,16 @@
                         "id": "p0n5q"
                       },
                       {
-                        "kind": "column",
+                        "kind": "box",
                         "slot": {
                           "basis": {
                             "n": 25,
                             "unit": "%"
                           }
+                        },
+                        "hide": {
+                          "tablet": true,
+                          "phone": true
                         },
                         "style": {
                           "base": {
@@ -4906,123 +4910,9 @@
                               8,
                               12
                             ]
-                          },
-                          "tablet": {
-                            "padding": [
-                              8,
-                              0,
-                              8,
-                              32
-                            ]
                           }
                         },
-                        "children": [
-                          {
-                            "kind": "column",
-                            "style": {
-                              "base": {
-                                "bg": "#1D1D1C",
-                                "border": {
-                                  "width": 1,
-                                  "color": "#3F3E39"
-                                },
-                                "padding": [
-                                  14,
-                                  16,
-                                  14,
-                                  16
-                                ],
-                                "gap": 6,
-                                "width": "fill"
-                              }
-                            },
-                            "children": [
-                              {
-                                "kind": "text",
-                                "props": {
-                                  "level": "p",
-                                  "runs": [
-                                    {
-                                      "text": "06  ",
-                                      "style": {
-                                        "color": "#FF9400"
-                                      }
-                                    },
-                                    {
-                                      "text": "Product"
-                                    }
-                                  ]
-                                },
-                                "style": {
-                                  "base": {
-                                    "font": "sys:mono",
-                                    "size": 12,
-                                    "color": "#ADA897"
-                                  }
-                                },
-                                "id": "p0n5t"
-                              },
-                              {
-                                "kind": "text",
-                                "props": {
-                                  "level": "p",
-                                  "runs": [
-                                    {
-                                      "text": "Draws each patch"
-                                    }
-                                  ]
-                                },
-                                "style": {
-                                  "base": {
-                                    "size": 18,
-                                    "weight": 700,
-                                    "lineHeight": 1.25
-                                  }
-                                },
-                                "id": "p0n5u"
-                              },
-                              {
-                                "kind": "text",
-                                "props": {
-                                  "level": "p",
-                                  "runs": [
-                                    {
-                                      "text": "An applied line gives a patch. Queued patches drain in one frame."
-                                    }
-                                  ]
-                                },
-                                "style": {
-                                  "base": {
-                                    "size": 15,
-                                    "lineHeight": 1.5,
-                                    "color": "#ADA897"
-                                  }
-                                },
-                                "id": "p0n5v"
-                              },
-                              {
-                                "kind": "text",
-                                "props": {
-                                  "level": "p",
-                                  "runs": [
-                                    {
-                                      "text": "view.patch(patch)"
-                                    }
-                                  ]
-                                },
-                                "style": {
-                                  "base": {
-                                    "font": "sys:mono",
-                                    "size": 13,
-                                    "color": "#FF9400"
-                                  }
-                                },
-                                "id": "p0n5w"
-                              }
-                            ],
-                            "id": "p0n5s"
-                          }
-                        ],
+                        "children": [],
                         "id": "p0n5r"
                       },
                       {
@@ -5052,8 +4942,140 @@
                           }
                         },
                         "children": [],
-                        "id": "p0n5x"
+                        "id": "p0n5s"
                       },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 25,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "borderLeft": {
+                              "width": 1,
+                              "color": "#3F3E39"
+                            },
+                            "padding": [
+                              8,
+                              12,
+                              8,
+                              12
+                            ]
+                          },
+                          "tablet": {
+                            "padding": [
+                              8,
+                              0,
+                              8,
+                              72
+                            ]
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "column",
+                            "style": {
+                              "base": {
+                                "bg": "#FF9400",
+                                "padding": [
+                                  14,
+                                  16,
+                                  14,
+                                  16
+                                ],
+                                "gap": 6,
+                                "width": "fill"
+                              }
+                            },
+                            "children": [
+                              {
+                                "kind": "text",
+                                "props": {
+                                  "level": "p",
+                                  "runs": [
+                                    {
+                                      "text": "06  ",
+                                      "style": {
+                                        "color": "#262626"
+                                      }
+                                    },
+                                    {
+                                      "text": "Person"
+                                    }
+                                  ]
+                                },
+                                "style": {
+                                  "base": {
+                                    "font": "sys:mono",
+                                    "size": 12,
+                                    "color": "#262626"
+                                  }
+                                },
+                                "id": "p0n5v"
+                              },
+                              {
+                                "kind": "text",
+                                "props": {
+                                  "level": "p",
+                                  "runs": [
+                                    {
+                                      "text": "Sees a valid page after every line"
+                                    }
+                                  ]
+                                },
+                                "style": {
+                                  "base": {
+                                    "size": 18,
+                                    "weight": 700,
+                                    "lineHeight": 1.25,
+                                    "color": "#262626"
+                                  }
+                                },
+                                "id": "p0n5w"
+                              },
+                              {
+                                "kind": "text",
+                                "props": {
+                                  "level": "p",
+                                  "runs": [
+                                    {
+                                      "text": "A refused operation never reaches the screen."
+                                    }
+                                  ]
+                                },
+                                "style": {
+                                  "base": {
+                                    "size": 15,
+                                    "lineHeight": 1.5,
+                                    "color": "#262626"
+                                  }
+                                },
+                                "id": "p0n5x"
+                              }
+                            ],
+                            "id": "p0n5u"
+                          }
+                        ],
+                        "id": "p0n5t"
+                      }
+                    ],
+                    "id": "p0n5p"
+                  },
+                  {
+                    "kind": "row",
+                    "style": {
+                      "base": {
+                        "width": "fill",
+                        "align": "stretch"
+                      },
+                      "tablet": {
+                        "direction": "column"
+                      }
+                    },
+                    "children": [
                       {
                         "kind": "box",
                         "slot": {
@@ -5081,23 +5103,8 @@
                           }
                         },
                         "children": [],
-                        "id": "p0n5y"
-                      }
-                    ],
-                    "id": "p0n5p"
-                  },
-                  {
-                    "kind": "row",
-                    "style": {
-                      "base": {
-                        "width": "fill",
-                        "align": "stretch"
+                        "id": "p0n5z"
                       },
-                      "tablet": {
-                        "direction": "column"
-                      }
-                    },
-                    "children": [
                       {
                         "kind": "box",
                         "slot": {
@@ -5157,254 +5164,6 @@
                         "id": "p0n61"
                       },
                       {
-                        "kind": "box",
-                        "slot": {
-                          "basis": {
-                            "n": 25,
-                            "unit": "%"
-                          }
-                        },
-                        "hide": {
-                          "tablet": true,
-                          "phone": true
-                        },
-                        "style": {
-                          "base": {
-                            "borderLeft": {
-                              "width": 1,
-                              "color": "#3F3E39"
-                            },
-                            "padding": [
-                              8,
-                              12,
-                              8,
-                              12
-                            ]
-                          }
-                        },
-                        "children": [],
-                        "id": "p0n62"
-                      },
-                      {
-                        "kind": "column",
-                        "slot": {
-                          "basis": {
-                            "n": 25,
-                            "unit": "%"
-                          }
-                        },
-                        "style": {
-                          "base": {
-                            "borderLeft": {
-                              "width": 1,
-                              "color": "#3F3E39"
-                            },
-                            "padding": [
-                              8,
-                              12,
-                              8,
-                              12
-                            ]
-                          },
-                          "tablet": {
-                            "padding": [
-                              8,
-                              0,
-                              8,
-                              72
-                            ]
-                          }
-                        },
-                        "children": [
-                          {
-                            "kind": "column",
-                            "style": {
-                              "base": {
-                                "bg": "#FF9400",
-                                "padding": [
-                                  14,
-                                  16,
-                                  14,
-                                  16
-                                ],
-                                "gap": 6,
-                                "width": "fill"
-                              }
-                            },
-                            "children": [
-                              {
-                                "kind": "text",
-                                "props": {
-                                  "level": "p",
-                                  "runs": [
-                                    {
-                                      "text": "07  ",
-                                      "style": {
-                                        "color": "#262626"
-                                      }
-                                    },
-                                    {
-                                      "text": "Person"
-                                    }
-                                  ]
-                                },
-                                "style": {
-                                  "base": {
-                                    "font": "sys:mono",
-                                    "size": 12,
-                                    "color": "#262626"
-                                  }
-                                },
-                                "id": "p0n65"
-                              },
-                              {
-                                "kind": "text",
-                                "props": {
-                                  "level": "p",
-                                  "runs": [
-                                    {
-                                      "text": "Sees a valid page after every line"
-                                    }
-                                  ]
-                                },
-                                "style": {
-                                  "base": {
-                                    "size": 18,
-                                    "weight": 700,
-                                    "lineHeight": 1.25,
-                                    "color": "#262626"
-                                  }
-                                },
-                                "id": "p0n66"
-                              },
-                              {
-                                "kind": "text",
-                                "props": {
-                                  "level": "p",
-                                  "runs": [
-                                    {
-                                      "text": "A refused operation never reaches the screen."
-                                    }
-                                  ]
-                                },
-                                "style": {
-                                  "base": {
-                                    "size": 15,
-                                    "lineHeight": 1.5,
-                                    "color": "#262626"
-                                  }
-                                },
-                                "id": "p0n67"
-                              }
-                            ],
-                            "id": "p0n64"
-                          }
-                        ],
-                        "id": "p0n63"
-                      }
-                    ],
-                    "id": "p0n5z"
-                  },
-                  {
-                    "kind": "row",
-                    "style": {
-                      "base": {
-                        "width": "fill",
-                        "align": "stretch"
-                      },
-                      "tablet": {
-                        "direction": "column"
-                      }
-                    },
-                    "children": [
-                      {
-                        "kind": "box",
-                        "slot": {
-                          "basis": {
-                            "n": 25,
-                            "unit": "%"
-                          }
-                        },
-                        "hide": {
-                          "tablet": true,
-                          "phone": true
-                        },
-                        "style": {
-                          "base": {
-                            "borderLeft": {
-                              "width": 1,
-                              "color": "#3F3E39"
-                            },
-                            "padding": [
-                              8,
-                              12,
-                              8,
-                              12
-                            ]
-                          }
-                        },
-                        "children": [],
-                        "id": "p0n69"
-                      },
-                      {
-                        "kind": "box",
-                        "slot": {
-                          "basis": {
-                            "n": 25,
-                            "unit": "%"
-                          }
-                        },
-                        "hide": {
-                          "tablet": true,
-                          "phone": true
-                        },
-                        "style": {
-                          "base": {
-                            "borderLeft": {
-                              "width": 1,
-                              "color": "#3F3E39"
-                            },
-                            "padding": [
-                              8,
-                              12,
-                              8,
-                              12
-                            ]
-                          }
-                        },
-                        "children": [],
-                        "id": "p0n6a"
-                      },
-                      {
-                        "kind": "box",
-                        "slot": {
-                          "basis": {
-                            "n": 25,
-                            "unit": "%"
-                          }
-                        },
-                        "hide": {
-                          "tablet": true,
-                          "phone": true
-                        },
-                        "style": {
-                          "base": {
-                            "borderLeft": {
-                              "width": 1,
-                              "color": "#3F3E39"
-                            },
-                            "padding": [
-                              8,
-                              12,
-                              8,
-                              12
-                            ]
-                          }
-                        },
-                        "children": [],
-                        "id": "p0n6b"
-                      },
-                      {
                         "kind": "column",
                         "slot": {
                           "basis": {
@@ -5461,7 +5220,7 @@
                                   "level": "p",
                                   "runs": [
                                     {
-                                      "text": "08  ",
+                                      "text": "07  ",
                                       "style": {
                                         "color": "#FF9400"
                                       }
@@ -5478,7 +5237,7 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "p0n6e"
+                                "id": "p0n64"
                               },
                               {
                                 "kind": "text",
@@ -5497,7 +5256,7 @@
                                     "lineHeight": 1.25
                                   }
                                 },
-                                "id": "p0n6f"
+                                "id": "p0n65"
                               },
                               {
                                 "kind": "text",
@@ -5516,7 +5275,7 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "p0n6g"
+                                "id": "p0n66"
                               },
                               {
                                 "kind": "text",
@@ -5535,16 +5294,16 @@
                                     "color": "#FF9400"
                                   }
                                 },
-                                "id": "p0n6h"
+                                "id": "p0n67"
                               }
                             ],
-                            "id": "p0n6d"
+                            "id": "p0n63"
                           }
                         ],
-                        "id": "p0n6c"
+                        "id": "p0n62"
                       }
                     ],
-                    "id": "p0n68"
+                    "id": "p0n5y"
                   },
                   {
                     "kind": "row",
@@ -5558,6 +5317,35 @@
                       }
                     },
                     "children": [
+                      {
+                        "kind": "box",
+                        "slot": {
+                          "basis": {
+                            "n": 25,
+                            "unit": "%"
+                          }
+                        },
+                        "hide": {
+                          "tablet": true,
+                          "phone": true
+                        },
+                        "style": {
+                          "base": {
+                            "borderLeft": {
+                              "width": 1,
+                              "color": "#3F3E39"
+                            },
+                            "padding": [
+                              8,
+                              12,
+                              8,
+                              12
+                            ]
+                          }
+                        },
+                        "children": [],
+                        "id": "p0n69"
+                      },
                       {
                         "kind": "column",
                         "slot": {
@@ -5584,7 +5372,7 @@
                               8,
                               0,
                               8,
-                              12
+                              32
                             ]
                           }
                         },
@@ -5595,8 +5383,8 @@
                               "base": {
                                 "bg": "#1D1D1C",
                                 "border": {
-                                  "width": 2,
-                                  "color": "#FF9400"
+                                  "width": 1,
+                                  "color": "#3F3E39"
                                 },
                                 "padding": [
                                   14,
@@ -5615,13 +5403,13 @@
                                   "level": "p",
                                   "runs": [
                                     {
-                                      "text": "09  ",
+                                      "text": "08  ",
                                       "style": {
                                         "color": "#FF9400"
                                       }
                                     },
                                     {
-                                      "text": "Agent"
+                                      "text": "Product"
                                     }
                                   ]
                                 },
@@ -5632,7 +5420,7 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "p0n6l"
+                                "id": "p0n6c"
                               },
                               {
                                 "kind": "text",
@@ -5640,7 +5428,7 @@
                                   "level": "p",
                                   "runs": [
                                     {
-                                      "text": "Takes the next turn"
+                                      "text": "Decides what comes next"
                                     }
                                   ]
                                 },
@@ -5651,7 +5439,7 @@
                                     "lineHeight": 1.25
                                   }
                                 },
-                                "id": "p0n6m"
+                                "id": "p0n6d"
                               },
                               {
                                 "kind": "text",
@@ -5659,7 +5447,7 @@
                                   "level": "p",
                                   "runs": [
                                     {
-                                      "text": "The product hands the event to its model."
+                                      "text": "The product's own code answers the event: a new patch, or a new turn for its model."
                                     }
                                   ]
                                 },
@@ -5670,13 +5458,13 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "p0n6n"
+                                "id": "p0n6e"
                               }
                             ],
-                            "id": "p0n6k"
+                            "id": "p0n6b"
                           }
                         ],
-                        "id": "p0n6j"
+                        "id": "p0n6a"
                       },
                       {
                         "kind": "box",
@@ -5705,7 +5493,7 @@
                           }
                         },
                         "children": [],
-                        "id": "p0n6o"
+                        "id": "p0n6f"
                       },
                       {
                         "kind": "box",
@@ -5734,39 +5522,10 @@
                           }
                         },
                         "children": [],
-                        "id": "p0n6p"
-                      },
-                      {
-                        "kind": "box",
-                        "slot": {
-                          "basis": {
-                            "n": 25,
-                            "unit": "%"
-                          }
-                        },
-                        "hide": {
-                          "tablet": true,
-                          "phone": true
-                        },
-                        "style": {
-                          "base": {
-                            "borderLeft": {
-                              "width": 1,
-                              "color": "#3F3E39"
-                            },
-                            "padding": [
-                              8,
-                              12,
-                              8,
-                              12
-                            ]
-                          }
-                        },
-                        "children": [],
-                        "id": "p0n6q"
+                        "id": "p0n6g"
                       }
                     ],
-                    "id": "p0n6i"
+                    "id": "p0n68"
                   }
                 ],
                 "id": "p0n3y"
@@ -5839,7 +5598,7 @@
                             }
                           }
                         },
-                        "id": "p0n6t"
+                        "id": "p0n6j"
                       },
                       {
                         "kind": "text",
@@ -5857,7 +5616,7 @@
                             "weight": 700
                           }
                         },
-                        "id": "p0n6u"
+                        "id": "p0n6k"
                       },
                       {
                         "kind": "text",
@@ -5875,10 +5634,10 @@
                             "color": "#ADA897"
                           }
                         },
-                        "id": "p0n6v"
+                        "id": "p0n6l"
                       }
                     ],
-                    "id": "p0n6s"
+                    "id": "p0n6i"
                   },
                   {
                     "kind": "column",
@@ -5926,7 +5685,7 @@
                             }
                           }
                         },
-                        "id": "p0n6x"
+                        "id": "p0n6n"
                       },
                       {
                         "kind": "text",
@@ -5944,7 +5703,7 @@
                             "weight": 700
                           }
                         },
-                        "id": "p0n6y"
+                        "id": "p0n6o"
                       },
                       {
                         "kind": "text",
@@ -5962,10 +5721,10 @@
                             "color": "#ADA897"
                           }
                         },
-                        "id": "p0n6z"
+                        "id": "p0n6p"
                       }
                     ],
-                    "id": "p0n6w"
+                    "id": "p0n6m"
                   },
                   {
                     "kind": "column",
@@ -6013,7 +5772,7 @@
                             }
                           }
                         },
-                        "id": "p0n71"
+                        "id": "p0n6r"
                       },
                       {
                         "kind": "text",
@@ -6031,7 +5790,7 @@
                             "weight": 700
                           }
                         },
-                        "id": "p0n72"
+                        "id": "p0n6s"
                       },
                       {
                         "kind": "text",
@@ -6049,13 +5808,13 @@
                             "color": "#ADA897"
                           }
                         },
-                        "id": "p0n73"
+                        "id": "p0n6t"
                       }
                     ],
-                    "id": "p0n70"
+                    "id": "p0n6q"
                   }
                 ],
-                "id": "p0n6r"
+                "id": "p0n6h"
               },
               {
                 "kind": "column",
@@ -6094,7 +5853,7 @@
                         "color": "#FF9400"
                       }
                     },
-                    "id": "p0n75"
+                    "id": "p0n6v"
                   },
                   {
                     "kind": "text",
@@ -6112,10 +5871,10 @@
                         "lineHeight": 1.5
                       }
                     },
-                    "id": "p0n76"
+                    "id": "p0n6w"
                   }
                 ],
-                "id": "p0n74"
+                "id": "p0n6u"
               },
               {
                 "kind": "row",
@@ -6153,7 +5912,7 @@
                         "size": 16
                       }
                     },
-                    "id": "p0n78"
+                    "id": "p0n6y"
                   },
                   {
                     "kind": "text",
@@ -6176,10 +5935,10 @@
                         "size": 15
                       }
                     },
-                    "id": "p0n79"
+                    "id": "p0n6z"
                   }
                 ],
-                "id": "p0n77"
+                "id": "p0n6x"
               }
             ],
             "id": "p0n3u"
@@ -6230,7 +5989,7 @@
                     "letterSpacing": 0.04
                   }
                 },
-                "id": "p0n7b"
+                "id": "p0n71"
               },
               {
                 "kind": "column",
@@ -6281,7 +6040,7 @@
                             }
                           }
                         },
-                        "id": "p0n7e"
+                        "id": "p0n74"
                       },
                       {
                         "kind": "text",
@@ -6306,10 +6065,10 @@
                             "size": 22
                           }
                         },
-                        "id": "p0n7f"
+                        "id": "p0n75"
                       }
                     ],
-                    "id": "p0n7d"
+                    "id": "p0n73"
                   },
                   {
                     "kind": "row",
@@ -6352,7 +6111,7 @@
                             }
                           }
                         },
-                        "id": "p0n7h"
+                        "id": "p0n77"
                       },
                       {
                         "kind": "text",
@@ -6377,10 +6136,10 @@
                             "size": 22
                           }
                         },
-                        "id": "p0n7i"
+                        "id": "p0n78"
                       }
                     ],
-                    "id": "p0n7g"
+                    "id": "p0n76"
                   },
                   {
                     "kind": "row",
@@ -6423,7 +6182,7 @@
                             }
                           }
                         },
-                        "id": "p0n7k"
+                        "id": "p0n7a"
                       },
                       {
                         "kind": "text",
@@ -6448,16 +6207,16 @@
                             "size": 22
                           }
                         },
-                        "id": "p0n7l"
+                        "id": "p0n7b"
                       }
                     ],
-                    "id": "p0n7j"
+                    "id": "p0n79"
                   }
                 ],
-                "id": "p0n7c"
+                "id": "p0n72"
               }
             ],
-            "id": "p0n7a"
+            "id": "p0n70"
           },
           {
             "kind": "column",
@@ -6533,10 +6292,10 @@
                             }
                           }
                         },
-                        "id": "p0n7p"
+                        "id": "p0n7f"
                       }
                     ],
-                    "id": "p0n7o"
+                    "id": "p0n7e"
                   },
                   {
                     "kind": "column",
@@ -6572,19 +6331,19 @@
                             }
                           }
                         },
-                        "id": "p0n7r"
+                        "id": "p0n7h"
                       }
                     ],
-                    "id": "p0n7q"
+                    "id": "p0n7g"
                   }
                 ],
-                "id": "p0n7n"
+                "id": "p0n7d"
               },
               {
                 "kind": "grid",
                 "props": {
-                  "cols": 4,
-                  "tabletCols": 2,
+                  "cols": 3,
+                  "tabletCols": 3,
                   "phoneCols": 1
                 },
                 "style": {
@@ -6648,7 +6407,7 @@
                             "letterSpacing": -0.02
                           }
                         },
-                        "id": "p0n7u"
+                        "id": "p0n7k"
                       },
                       {
                         "kind": "text",
@@ -6667,10 +6426,10 @@
                             "color": "#ADA897"
                           }
                         },
-                        "id": "p0n7v"
+                        "id": "p0n7l"
                       }
                     ],
-                    "id": "p0n7t"
+                    "id": "p0n7j"
                   },
                   {
                     "kind": "column",
@@ -6718,7 +6477,7 @@
                             "letterSpacing": -0.02
                           }
                         },
-                        "id": "p0n7x"
+                        "id": "p0n7n"
                       },
                       {
                         "kind": "text",
@@ -6737,10 +6496,10 @@
                             "color": "#ADA897"
                           }
                         },
-                        "id": "p0n7y"
+                        "id": "p0n7o"
                       }
                     ],
-                    "id": "p0n7w"
+                    "id": "p0n7m"
                   },
                   {
                     "kind": "column",
@@ -6788,7 +6547,7 @@
                             "letterSpacing": -0.02
                           }
                         },
-                        "id": "p0n80"
+                        "id": "p0n7q"
                       },
                       {
                         "kind": "text",
@@ -6807,10 +6566,10 @@
                             "color": "#ADA897"
                           }
                         },
-                        "id": "p0n81"
+                        "id": "p0n7r"
                       }
                     ],
-                    "id": "p0n7z"
+                    "id": "p0n7p"
                   },
                   {
                     "kind": "column",
@@ -6858,7 +6617,7 @@
                             "letterSpacing": -0.02
                           }
                         },
-                        "id": "p0n83"
+                        "id": "p0n7t"
                       },
                       {
                         "kind": "text",
@@ -6877,10 +6636,10 @@
                             "color": "#ADA897"
                           }
                         },
-                        "id": "p0n84"
+                        "id": "p0n7u"
                       }
                     ],
-                    "id": "p0n82"
+                    "id": "p0n7s"
                   },
                   {
                     "kind": "column",
@@ -6928,7 +6687,7 @@
                             "letterSpacing": -0.02
                           }
                         },
-                        "id": "p0n86"
+                        "id": "p0n7w"
                       },
                       {
                         "kind": "text",
@@ -6947,10 +6706,10 @@
                             "color": "#ADA897"
                           }
                         },
-                        "id": "p0n87"
+                        "id": "p0n7x"
                       }
                     ],
-                    "id": "p0n85"
+                    "id": "p0n7v"
                   },
                   {
                     "kind": "column",
@@ -6998,7 +6757,7 @@
                             "letterSpacing": -0.02
                           }
                         },
-                        "id": "p0n89"
+                        "id": "p0n7z"
                       },
                       {
                         "kind": "text",
@@ -7017,10 +6776,10 @@
                             "color": "#ADA897"
                           }
                         },
-                        "id": "p0n8a"
+                        "id": "p0n80"
                       }
                     ],
-                    "id": "p0n88"
+                    "id": "p0n7y"
                   },
                   {
                     "kind": "column",
@@ -7068,7 +6827,7 @@
                             "letterSpacing": -0.02
                           }
                         },
-                        "id": "p0n8c"
+                        "id": "p0n82"
                       },
                       {
                         "kind": "text",
@@ -7087,10 +6846,10 @@
                             "color": "#ADA897"
                           }
                         },
-                        "id": "p0n8d"
+                        "id": "p0n83"
                       }
                     ],
-                    "id": "p0n8b"
+                    "id": "p0n81"
                   },
                   {
                     "kind": "column",
@@ -7138,7 +6897,7 @@
                             "letterSpacing": -0.02
                           }
                         },
-                        "id": "p0n8f"
+                        "id": "p0n85"
                       },
                       {
                         "kind": "text",
@@ -7157,10 +6916,10 @@
                             "color": "#ADA897"
                           }
                         },
-                        "id": "p0n8g"
+                        "id": "p0n86"
                       }
                     ],
-                    "id": "p0n8e"
+                    "id": "p0n84"
                   },
                   {
                     "kind": "column",
@@ -7208,7 +6967,7 @@
                             "letterSpacing": -0.02
                           }
                         },
-                        "id": "p0n8i"
+                        "id": "p0n88"
                       },
                       {
                         "kind": "text",
@@ -7227,10 +6986,10 @@
                             "color": "#ADA897"
                           }
                         },
-                        "id": "p0n8j"
+                        "id": "p0n89"
                       }
                     ],
-                    "id": "p0n8h"
+                    "id": "p0n87"
                   },
                   {
                     "kind": "column",
@@ -7278,7 +7037,7 @@
                             "letterSpacing": -0.02
                           }
                         },
-                        "id": "p0n8l"
+                        "id": "p0n8b"
                       },
                       {
                         "kind": "text",
@@ -7297,10 +7056,10 @@
                             "color": "#ADA897"
                           }
                         },
-                        "id": "p0n8m"
+                        "id": "p0n8c"
                       }
                     ],
-                    "id": "p0n8k"
+                    "id": "p0n8a"
                   },
                   {
                     "kind": "column",
@@ -7348,7 +7107,7 @@
                             "letterSpacing": -0.02
                           }
                         },
-                        "id": "p0n8o"
+                        "id": "p0n8e"
                       },
                       {
                         "kind": "text",
@@ -7367,10 +7126,10 @@
                             "color": "#ADA897"
                           }
                         },
-                        "id": "p0n8p"
+                        "id": "p0n8f"
                       }
                     ],
-                    "id": "p0n8n"
+                    "id": "p0n8d"
                   },
                   {
                     "kind": "column",
@@ -7418,7 +7177,7 @@
                             "letterSpacing": -0.02
                           }
                         },
-                        "id": "p0n8r"
+                        "id": "p0n8h"
                       },
                       {
                         "kind": "text",
@@ -7437,10 +7196,10 @@
                             "color": "#ADA897"
                           }
                         },
-                        "id": "p0n8s"
+                        "id": "p0n8i"
                       }
                     ],
-                    "id": "p0n8q"
+                    "id": "p0n8g"
                   },
                   {
                     "kind": "column",
@@ -7488,7 +7247,7 @@
                             "letterSpacing": -0.02
                           }
                         },
-                        "id": "p0n8u"
+                        "id": "p0n8k"
                       },
                       {
                         "kind": "text",
@@ -7507,10 +7266,10 @@
                             "color": "#ADA897"
                           }
                         },
-                        "id": "p0n8v"
+                        "id": "p0n8l"
                       }
                     ],
-                    "id": "p0n8t"
+                    "id": "p0n8j"
                   },
                   {
                     "kind": "column",
@@ -7558,7 +7317,7 @@
                             "letterSpacing": -0.02
                           }
                         },
-                        "id": "p0n8x"
+                        "id": "p0n8n"
                       },
                       {
                         "kind": "text",
@@ -7577,10 +7336,10 @@
                             "color": "#ADA897"
                           }
                         },
-                        "id": "p0n8y"
+                        "id": "p0n8o"
                       }
                     ],
-                    "id": "p0n8w"
+                    "id": "p0n8m"
                   },
                   {
                     "kind": "column",
@@ -7628,7 +7387,7 @@
                             "letterSpacing": -0.02
                           }
                         },
-                        "id": "p0n90"
+                        "id": "p0n8q"
                       },
                       {
                         "kind": "text",
@@ -7647,10 +7406,10 @@
                             "color": "#ADA897"
                           }
                         },
-                        "id": "p0n91"
+                        "id": "p0n8r"
                       }
                     ],
-                    "id": "p0n8z"
+                    "id": "p0n8p"
                   },
                   {
                     "kind": "column",
@@ -7698,7 +7457,7 @@
                             "letterSpacing": -0.02
                           }
                         },
-                        "id": "p0n93"
+                        "id": "p0n8t"
                       },
                       {
                         "kind": "text",
@@ -7717,10 +7476,10 @@
                             "color": "#ADA897"
                           }
                         },
-                        "id": "p0n94"
+                        "id": "p0n8u"
                       }
                     ],
-                    "id": "p0n92"
+                    "id": "p0n8s"
                   },
                   {
                     "kind": "column",
@@ -7768,7 +7527,7 @@
                             "letterSpacing": -0.02
                           }
                         },
-                        "id": "p0n96"
+                        "id": "p0n8w"
                       },
                       {
                         "kind": "text",
@@ -7787,10 +7546,10 @@
                             "color": "#ADA897"
                           }
                         },
-                        "id": "p0n97"
+                        "id": "p0n8x"
                       }
                     ],
-                    "id": "p0n95"
+                    "id": "p0n8v"
                   },
                   {
                     "kind": "column",
@@ -7838,7 +7597,7 @@
                             "letterSpacing": -0.02
                           }
                         },
-                        "id": "p0n99"
+                        "id": "p0n8z"
                       },
                       {
                         "kind": "text",
@@ -7857,10 +7616,10 @@
                             "color": "#ADA897"
                           }
                         },
-                        "id": "p0n9a"
+                        "id": "p0n90"
                       }
                     ],
-                    "id": "p0n98"
+                    "id": "p0n8y"
                   },
                   {
                     "kind": "column",
@@ -7908,7 +7667,7 @@
                             "letterSpacing": -0.02
                           }
                         },
-                        "id": "p0n9c"
+                        "id": "p0n92"
                       },
                       {
                         "kind": "text",
@@ -7927,10 +7686,10 @@
                             "color": "#ADA897"
                           }
                         },
-                        "id": "p0n9d"
+                        "id": "p0n93"
                       }
                     ],
-                    "id": "p0n9b"
+                    "id": "p0n91"
                   },
                   {
                     "kind": "column",
@@ -7978,7 +7737,7 @@
                             "letterSpacing": -0.02
                           }
                         },
-                        "id": "p0n9f"
+                        "id": "p0n95"
                       },
                       {
                         "kind": "text",
@@ -7997,16 +7756,86 @@
                             "color": "#ADA897"
                           }
                         },
-                        "id": "p0n9g"
+                        "id": "p0n96"
                       }
                     ],
-                    "id": "p0n9e"
+                    "id": "p0n94"
+                  },
+                  {
+                    "kind": "column",
+                    "style": {
+                      "base": {
+                        "gap": 10,
+                        "padding": [
+                          24,
+                          24,
+                          28,
+                          24
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "borderLeft": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        }
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "The documentation",
+                              "link": {
+                                "url": "https://docs.culm.dev"
+                              },
+                              "style": {
+                                "color": "#FFF9DF",
+                                "weight": 800
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 24,
+                            "lineHeight": 1.1,
+                            "letterSpacing": -0.02
+                          }
+                        },
+                        "id": "p0n98"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Behaviour references for every part, at docs.culm.dev."
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15,
+                            "lineHeight": 1.5,
+                            "color": "#ADA897"
+                          }
+                        },
+                        "id": "p0n99"
+                      }
+                    ],
+                    "id": "p0n97"
                   }
                 ],
-                "id": "p0n7s"
+                "id": "p0n7i"
               }
             ],
-            "id": "p0n7m"
+            "id": "p0n7c"
           },
           {
             "kind": "column",
@@ -8082,10 +7911,10 @@
                             }
                           }
                         },
-                        "id": "p0n9k"
+                        "id": "p0n9d"
                       }
                     ],
-                    "id": "p0n9j"
+                    "id": "p0n9c"
                   },
                   {
                     "kind": "column",
@@ -8121,13 +7950,13 @@
                             }
                           }
                         },
-                        "id": "p0n9m"
+                        "id": "p0n9f"
                       }
                     ],
-                    "id": "p0n9l"
+                    "id": "p0n9e"
                   }
                 ],
-                "id": "p0n9i"
+                "id": "p0n9b"
               },
               {
                 "kind": "grid",
@@ -8197,7 +8026,7 @@
                             }
                           }
                         },
-                        "id": "p0n9p"
+                        "id": "p0n9i"
                       },
                       {
                         "kind": "text",
@@ -8215,7 +8044,7 @@
                             "weight": 700
                           }
                         },
-                        "id": "p0n9q"
+                        "id": "p0n9j"
                       },
                       {
                         "kind": "text",
@@ -8233,10 +8062,10 @@
                             "color": "#ADA897"
                           }
                         },
-                        "id": "p0n9r"
+                        "id": "p0n9k"
                       }
                     ],
-                    "id": "p0n9o"
+                    "id": "p0n9h"
                   },
                   {
                     "kind": "column",
@@ -8284,7 +8113,7 @@
                             }
                           }
                         },
-                        "id": "p0n9t"
+                        "id": "p0n9m"
                       },
                       {
                         "kind": "text",
@@ -8302,7 +8131,7 @@
                             "weight": 700
                           }
                         },
-                        "id": "p0n9u"
+                        "id": "p0n9n"
                       },
                       {
                         "kind": "text",
@@ -8320,10 +8149,10 @@
                             "color": "#ADA897"
                           }
                         },
-                        "id": "p0n9v"
+                        "id": "p0n9o"
                       }
                     ],
-                    "id": "p0n9s"
+                    "id": "p0n9l"
                   },
                   {
                     "kind": "column",
@@ -8371,7 +8200,7 @@
                             }
                           }
                         },
-                        "id": "p0n9x"
+                        "id": "p0n9q"
                       },
                       {
                         "kind": "text",
@@ -8379,7 +8208,7 @@
                           "level": "p",
                           "runs": [
                             {
-                              "text": "JavaScript on a motion site against 113,762 B for Astro + GSAP"
+                              "text": "JavaScript on a motion site against 113,762 B for Astro + GSAP 3.15.1"
                             }
                           ]
                         },
@@ -8389,7 +8218,7 @@
                             "weight": 700
                           }
                         },
-                        "id": "p0n9y"
+                        "id": "p0n9r"
                       },
                       {
                         "kind": "text",
@@ -8397,7 +8226,7 @@
                           "level": "p",
                           "runs": [
                             {
-                              "text": "Motion trial · median · 2026-11-26"
+                              "text": "Motion trial · median · 2026-11-26 · Culm rerun 2026-12-05: 7,796 B"
                             }
                           ]
                         },
@@ -8407,13 +8236,13 @@
                             "color": "#ADA897"
                           }
                         },
-                        "id": "p0n9z"
+                        "id": "p0n9s"
                       }
                     ],
-                    "id": "p0n9w"
+                    "id": "p0n9p"
                   }
                 ],
-                "id": "p0n9n"
+                "id": "p0n9g"
               },
               {
                 "kind": "column",
@@ -8441,7 +8270,7 @@
                       "level": "p",
                       "runs": [
                         {
-                          "text": "Where Astro leads"
+                          "text": "Reading comparison, 2026-12-05 · two models"
                         }
                       ]
                     },
@@ -8452,7 +8281,7 @@
                         "color": "#FF9400"
                       }
                     },
-                    "id": "p0na1"
+                    "id": "p0n9u"
                   },
                   {
                     "kind": "text",
@@ -8460,7 +8289,7 @@
                       "level": "p",
                       "runs": [
                         {
-                          "text": "The trial's design scores favour Astro: Culm 17.875, Astro 19.375, out of 20 (2026-11-26, not rerun). These are lab results on short briefs, not a framework ranking."
+                          "text": "Seven pages, five questions each, 10 runs per page and form. Per request, input fell from 4,755 to 222 tokens on Claude Sonnet 5.5 and from 3,216 to 161 on GPT-6.1-terra. Both forms scored 350 of 350, so this shows no loss from Markdown, not a gain in answers. The HTML in the test is mostly inline CSS and script, so the ratio is not a typical page's. It holds for these two models only."
                         }
                       ]
                     },
@@ -8470,10 +8299,70 @@
                         "lineHeight": 1.5
                       }
                     },
-                    "id": "p0na2"
+                    "id": "p0n9v"
                   }
                 ],
-                "id": "p0na0"
+                "id": "p0n9t"
+              },
+              {
+                "kind": "column",
+                "style": {
+                  "base": {
+                    "gap": 8,
+                    "padding": [
+                      24,
+                      24,
+                      24,
+                      24
+                    ],
+                    "border": {
+                      "width": 1,
+                      "color": "#3F3E39"
+                    },
+                    "bg": "#1D1D1C",
+                    "width": "fill"
+                  }
+                },
+                "children": [
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "Against Astro, 2026-11-26 · and where Astro leads"
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 15,
+                        "weight": 700,
+                        "color": "#FF9400"
+                      }
+                    },
+                    "id": "p0n9x"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "Four briefs per arm, built by gpt-6.1-terra at low reasoning and measured in headless Chromium; Astro was not rerun on 2026-12-05. The trial's design scores favour Astro: Culm 17.875, Astro 19.375, out of 20 (not rerun). These are lab results on short briefs, not a framework ranking."
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 15,
+                        "lineHeight": 1.5
+                      }
+                    },
+                    "id": "p0n9y"
+                  }
+                ],
+                "id": "p0n9w"
               },
               {
                 "kind": "row",
@@ -8511,7 +8400,30 @@
                         "size": 16
                       }
                     },
-                    "id": "p0na4"
+                    "id": "p0na0"
+                  },
+                  {
+                    "kind": "text",
+                    "props": {
+                      "level": "p",
+                      "runs": [
+                        {
+                          "text": "Reading record",
+                          "link": {
+                            "url": "https://github.com/Culmjs/core/blob/main/docs/comparison/stage-10a.md"
+                          },
+                          "style": {
+                            "color": "#FFF9DF"
+                          }
+                        }
+                      ]
+                    },
+                    "style": {
+                      "base": {
+                        "size": 15
+                      }
+                    },
+                    "id": "p0na1"
                   },
                   {
                     "kind": "text",
@@ -8534,13 +8446,13 @@
                         "size": 15
                       }
                     },
-                    "id": "p0na5"
+                    "id": "p0na2"
                   }
                 ],
-                "id": "p0na3"
+                "id": "p0n9z"
               }
             ],
-            "id": "p0n9h"
+            "id": "p0n9a"
           },
           {
             "kind": "row",
@@ -8606,7 +8518,7 @@
                         }
                       }
                     },
-                    "id": "p0na8"
+                    "id": "p0na5"
                   },
                   {
                     "kind": "text",
@@ -8632,7 +8544,7 @@
                         }
                       }
                     },
-                    "id": "p0na9"
+                    "id": "p0na6"
                   },
                   {
                     "kind": "row",
@@ -8670,7 +8582,7 @@
                             "size": 16
                           }
                         },
-                        "id": "p0nab"
+                        "id": "p0na8"
                       },
                       {
                         "kind": "text",
@@ -8693,13 +8605,13 @@
                             "size": 15
                           }
                         },
-                        "id": "p0nac"
+                        "id": "p0na9"
                       }
                     ],
-                    "id": "p0naa"
+                    "id": "p0na7"
                   }
                 ],
-                "id": "p0na7"
+                "id": "p0na4"
               },
               {
                 "kind": "column",
@@ -8807,19 +8719,19 @@
                                 ]
                               }
                             },
-                            "id": "p0nag"
+                            "id": "p0nad"
                           }
                         ],
-                        "id": "p0naf"
+                        "id": "p0nac"
                       }
                     ],
-                    "id": "p0nae"
+                    "id": "p0nab"
                   }
                 ],
-                "id": "p0nad"
+                "id": "p0naa"
               }
             ],
-            "id": "p0na6"
+            "id": "p0na3"
           }
         ],
         "id": "p0n1"

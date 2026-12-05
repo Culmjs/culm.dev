@@ -1,9 +1,10 @@
 // The site header and footer, the home page and the full comparison page.
 import { C, GH, px, pct, PADX, tx, col, row, box, grid, img, link, btn, h1, h2, lead, section, frame, code, T, DOCS, LINE, PAD, ROWPAD, twoUp, half, hrow, headPair, kicker, display, h2big, modelNote } from './lib.mjs'
 import { webmcpFlow, genuiFlow } from './flows.mjs'
-import { featureIndex, renderStats, renderBounds, stats, stat, bounds } from './features.mjs'
+import { featureIndex, renderStats, renderBounds, readingBounds, stats, stat, bounds } from './features.mjs'
 
-const navLink = (label, to) => link(label, to, { size: 15, color: C.mute })
+const navLink = (label, to, x = {}) => link(label, to, { size: 15, color: C.mute }, x)
+const PHONE_OFF = { hide: { phone: true } }
 
 // The header bar and the footer bar are the same two rows with different content, so they compile to the same classes.
 const barRow = (left, links, max) =>
@@ -11,7 +12,7 @@ const barRow = (left, links, max) =>
 
 export const header = (max = 1200) =>
   col(
-    [barRow(img('culm-logo-reverse.svg', 'Culm', { width: px(162), height: px(47) }, { phone: { width: px(90), height: px(26) } }), [navLink('Home', '/'), navLink('WebMCP', '/webmcp'), navLink('Generative UI', '/generative-ui'), navLink('Benchmarks', '/compare'), navLink('Docs', DOCS), navLink('GitHub', GH)], max)],
+    [barRow(img('culm-logo-reverse.svg', 'Culm', { width: px(162), height: px(47) }, { phone: { width: px(90), height: px(26) } }), [navLink('Home', '/', PHONE_OFF), navLink('WebMCP', '/webmcp'), navLink('Generative UI', '/generative-ui'), navLink('Benchmarks', '/compare', PHONE_OFF), navLink('Docs', DOCS), navLink('GitHub', GH, PHONE_OFF)], max)],
     { width: 'fill', bg: C.bg, color: C.text, align: 'center', borderBottom: LINE },
     { id: 'header', name: 'Header' },
   )
@@ -115,10 +116,11 @@ export const home = () =>
       stats([
         stat('404', 'Tokens for seven pages as Markdown twins, against 21,787 as HTML', 'Reading · two models · 2026-12-05'),
         stat('214 ms', 'Phone paint against 426 ms for Astro 7.4.13', 'Static trial · 2026-11-26 · Culm rerun 2026-12-05: 210 ms'),
-        stat('8,768 B', 'JavaScript on a motion site against 113,762 B for Astro + GSAP', 'Motion trial · median · 2026-11-26'),
+        stat('8,768 B', 'JavaScript on a motion site against 113,762 B for Astro + GSAP 3.15.1', 'Motion trial · median · 2026-11-26 · Culm rerun 2026-12-05: 7,796 B'),
       ]),
-      bounds('Where Astro leads', 'The trial\'s design scores favour Astro: Culm 17.875, Astro 19.375, out of 20 (2026-11-26, not rerun). These are lab results on short briefs, not a framework ranking.'),
-      hrow([btn('See the full comparison', '/compare', true), link('Method and records', GH + '/tree/main/docs/comparison', { size: 15 })], { gap: 28, wrap: true, align: 'center' }),
+      readingBounds(),
+      bounds('Against Astro, 2026-11-26 · and where Astro leads', 'Four briefs per arm, built by gpt-6.1-terra at low reasoning and measured in headless Chromium; Astro was not rerun on 2026-12-05. The trial\'s design scores favour Astro: Culm 17.875, Astro 19.375, out of 20 (not rerun). These are lab results on short briefs, not a framework ranking.'),
+      hrow([btn('See the full comparison', '/compare', true), link('Reading record', GH + '/blob/main/docs/comparison/stage-10a.md', { size: 15 }), link('Method and records', GH + '/tree/main/docs/comparison', { size: 15 })], { gap: 28, wrap: true, align: 'center' }),
     ]),
 
     // start

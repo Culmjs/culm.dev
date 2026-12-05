@@ -16,7 +16,7 @@ export const authoringFlow = () =>
       [2, 'Saves the batch whole', 'A new revision, with diff and restore. Never half a batch.'],
       [0, 'Checks the rendered layout', '31 checks at 1280, 834 and 390 wide. A checked PNG, WebP or SVG of any node.', 'measure · render', 'agent'],
       [1, 'Compiles', 'The same document gives the same bytes. The build makes no network request.', 'build'],
-      [3, 'Static HTML and CSS', 'No runtime, no hydration. A Markdown twin of each page and an llms.txt beside them.', null, 'out'],
+      [3, 'Static HTML and CSS', 'No runtime, no hydration. With one setting, a Markdown twin of each page and an llms.txt.', null, 'out'],
     ],
   )
 
@@ -40,15 +40,14 @@ export const genuiFlow = () =>
   flow(
     [['Agent', 'such as Claude Opus, called by the product'], ['Product', 'its server and its page'], ['Culm surface', 'createSurface'], ['Person', 'using the product']],
     [
-      [1, 'Describes the surface', 'The grammar, the kinds and the ceilings of one profile, in at most 6,000 characters.', 'describeSurface()'],
-      [0, 'Writes one operation per line', 'As JSON, or in the shorter outline spelling.', '{"op":"add",…}', 'agent'],
+      [0, 'Writes one operation per line', 'As JSON, or in the shorter outline spelling. The product gives it the surface\'s grammar, kinds and ceilings from describeSurface.', '{"op":"add",…}', 'agent'],
       [1, 'Passes the text on as it comes', 'A chunk may end anywhere, even inside a line.', 'stream().write(chunk)'],
       [2, 'Applies each line alone', 'Against the surface\'s profile: its kinds, blocks, elements and depth. 500 lines a stream.'],
       [2, 'Refuses a bad line, and goes on', 'It gives back the code, path and node id. The line changes nothing.', 'INVALID_OPERATION'],
       [1, 'Draws each patch', 'An applied line gives a patch. Queued patches drain in one frame.', 'view.patch(patch)'],
       [3, 'Sees a valid page after every line', 'A refused operation never reaches the screen.', null, 'out'],
       [3, 'Presses, types, submits', 'The mount reports each event to the product.', 'SurfaceEvent'],
-      [0, 'Takes the next turn', 'The product hands the event to its model.', null, 'agent'],
+      [1, 'Decides what comes next', 'The product\'s own code answers the event: a new patch, or a new turn for its model.'],
     ],
   )
 

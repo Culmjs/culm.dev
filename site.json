@@ -275,6 +275,9 @@
                     }
                   ]
                 },
+                "hide": {
+                  "phone": true
+                },
                 "style": {
                   "base": {
                     "size": 15
@@ -344,6 +347,9 @@
                     }
                   ]
                 },
+                "hide": {
+                  "phone": true
+                },
                 "style": {
                   "base": {
                     "size": 15
@@ -389,6 +395,9 @@
                       }
                     }
                   ]
+                },
+                "hide": {
+                  "phone": true
                 },
                 "style": {
                   "base": {

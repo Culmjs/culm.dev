@@ -2468,7 +2468,7 @@
                                   "level": "p",
                                   "runs": [
                                     {
-                                      "text": "No runtime, no hydration. A Markdown twin of each page and an llms.txt beside them."
+                                      "text": "No runtime, no hydration. With one setting, a Markdown twin of each page and an llms.txt."
                                     }
                                   ]
                                 },
@@ -4309,41 +4309,53 @@
                 "id": "p1n4t"
               },
               {
-                "kind": "column",
+                "kind": "grid",
+                "props": {
+                  "cols": 3,
+                  "tabletCols": 2,
+                  "phoneCols": 1
+                },
                 "style": {
                   "base": {
                     "width": "fill",
+                    "borderRight": {
+                      "width": 1,
+                      "color": "#3F3E39"
+                    },
                     "borderBottom": {
                       "width": 1,
                       "color": "#3F3E39"
-                    }
+                    },
+                    "gap": 0
                   }
                 },
                 "children": [
                   {
-                    "kind": "row",
+                    "kind": "column",
                     "style": {
                       "base": {
-                        "gap": 14,
+                        "gap": 10,
                         "padding": [
-                          16,
-                          0,
-                          16,
-                          0
+                          24,
+                          24,
+                          28,
+                          24
                         ],
                         "borderTop": {
                           "width": 1,
                           "color": "#3F3E39"
                         },
-                        "width": "fill",
-                        "align": "baseline"
+                        "borderLeft": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        }
                       }
                     },
                     "children": [
                       {
                         "kind": "text",
                         "props": {
-                          "level": "p",
+                          "level": "h3",
                           "runs": [
                             {
                               "text": "Layers"
@@ -4352,22 +4364,16 @@
                         },
                         "style": {
                           "base": {
-                            "size": 15,
-                            "weight": 700,
-                            "color": "#FF9400",
-                            "width": {
-                              "n": 150,
-                              "unit": "px"
-                            }
+                            "size": 24,
+                            "weight": 800,
+                            "lineHeight": 1.1,
+                            "letterSpacing": -0.02
                           }
                         },
                         "id": "p1n50"
                       },
                       {
                         "kind": "text",
-                        "slot": {
-                          "grow": 1
-                        },
                         "props": {
                           "level": "p",
                           "runs": [
@@ -4379,7 +4385,8 @@
                         "style": {
                           "base": {
                             "size": 15,
-                            "lineHeight": 1.5
+                            "lineHeight": 1.5,
+                            "color": "#ADA897"
                           }
                         },
                         "id": "p1n51"
@@ -4388,29 +4395,31 @@
                     "id": "p1n4z"
                   },
                   {
-                    "kind": "row",
+                    "kind": "column",
                     "style": {
                       "base": {
-                        "gap": 14,
+                        "gap": 10,
                         "padding": [
-                          16,
-                          0,
-                          16,
-                          0
+                          24,
+                          24,
+                          28,
+                          24
                         ],
                         "borderTop": {
                           "width": 1,
                           "color": "#3F3E39"
                         },
-                        "width": "fill",
-                        "align": "baseline"
+                        "borderLeft": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        }
                       }
                     },
                     "children": [
                       {
                         "kind": "text",
                         "props": {
-                          "level": "p",
+                          "level": "h3",
                           "runs": [
                             {
                               "text": "Data"
@@ -4419,22 +4428,16 @@
                         },
                         "style": {
                           "base": {
-                            "size": 15,
-                            "weight": 700,
-                            "color": "#FF9400",
-                            "width": {
-                              "n": 150,
-                              "unit": "px"
-                            }
+                            "size": 24,
+                            "weight": 800,
+                            "lineHeight": 1.1,
+                            "letterSpacing": -0.02
                           }
                         },
                         "id": "p1n53"
                       },
                       {
                         "kind": "text",
-                        "slot": {
-                          "grow": 1
-                        },
                         "props": {
                           "level": "p",
                           "runs": [
@@ -4446,7 +4449,8 @@
                         "style": {
                           "base": {
                             "size": 15,
-                            "lineHeight": 1.5
+                            "lineHeight": 1.5,
+                            "color": "#ADA897"
                           }
                         },
                         "id": "p1n54"
@@ -4455,29 +4459,31 @@
                     "id": "p1n52"
                   },
                   {
-                    "kind": "row",
+                    "kind": "column",
                     "style": {
                       "base": {
-                        "gap": 14,
+                        "gap": 10,
                         "padding": [
-                          16,
-                          0,
-                          16,
-                          0
+                          24,
+                          24,
+                          28,
+                          24
                         ],
                         "borderTop": {
                           "width": 1,
                           "color": "#3F3E39"
                         },
-                        "width": "fill",
-                        "align": "baseline"
+                        "borderLeft": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        }
                       }
                     },
                     "children": [
                       {
                         "kind": "text",
                         "props": {
-                          "level": "p",
+                          "level": "h3",
                           "runs": [
                             {
                               "text": "Live data"
@@ -4486,22 +4492,16 @@
                         },
                         "style": {
                           "base": {
-                            "size": 15,
-                            "weight": 700,
-                            "color": "#FF9400",
-                            "width": {
-                              "n": 150,
-                              "unit": "px"
-                            }
+                            "size": 24,
+                            "weight": 800,
+                            "lineHeight": 1.1,
+                            "letterSpacing": -0.02
                           }
                         },
                         "id": "p1n56"
                       },
                       {
                         "kind": "text",
-                        "slot": {
-                          "grow": 1
-                        },
                         "props": {
                           "level": "p",
                           "runs": [
@@ -4513,7 +4513,8 @@
                         "style": {
                           "base": {
                             "size": 15,
-                            "lineHeight": 1.5
+                            "lineHeight": 1.5,
+                            "color": "#ADA897"
                           }
                         },
                         "id": "p1n57"
@@ -4522,29 +4523,31 @@
                     "id": "p1n55"
                   },
                   {
-                    "kind": "row",
+                    "kind": "column",
                     "style": {
                       "base": {
-                        "gap": 14,
+                        "gap": 10,
                         "padding": [
-                          16,
-                          0,
-                          16,
-                          0
+                          24,
+                          24,
+                          28,
+                          24
                         ],
                         "borderTop": {
                           "width": 1,
                           "color": "#3F3E39"
                         },
-                        "width": "fill",
-                        "align": "baseline"
+                        "borderLeft": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        }
                       }
                     },
                     "children": [
                       {
                         "kind": "text",
                         "props": {
-                          "level": "p",
+                          "level": "h3",
                           "runs": [
                             {
                               "text": "History"
@@ -4553,22 +4556,16 @@
                         },
                         "style": {
                           "base": {
-                            "size": 15,
-                            "weight": 700,
-                            "color": "#FF9400",
-                            "width": {
-                              "n": 150,
-                              "unit": "px"
-                            }
+                            "size": 24,
+                            "weight": 800,
+                            "lineHeight": 1.1,
+                            "letterSpacing": -0.02
                           }
                         },
                         "id": "p1n59"
                       },
                       {
                         "kind": "text",
-                        "slot": {
-                          "grow": 1
-                        },
                         "props": {
                           "level": "p",
                           "runs": [
@@ -4580,7 +4577,8 @@
                         "style": {
                           "base": {
                             "size": 15,
-                            "lineHeight": 1.5
+                            "lineHeight": 1.5,
+                            "color": "#ADA897"
                           }
                         },
                         "id": "p1n5a"
@@ -4589,29 +4587,31 @@
                     "id": "p1n58"
                   },
                   {
-                    "kind": "row",
+                    "kind": "column",
                     "style": {
                       "base": {
-                        "gap": 14,
+                        "gap": 10,
                         "padding": [
-                          16,
-                          0,
-                          16,
-                          0
+                          24,
+                          24,
+                          28,
+                          24
                         ],
                         "borderTop": {
                           "width": 1,
                           "color": "#3F3E39"
                         },
-                        "width": "fill",
-                        "align": "baseline"
+                        "borderLeft": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        }
                       }
                     },
                     "children": [
                       {
                         "kind": "text",
                         "props": {
-                          "level": "p",
+                          "level": "h3",
                           "runs": [
                             {
                               "text": "Import"
@@ -4620,22 +4620,16 @@
                         },
                         "style": {
                           "base": {
-                            "size": 15,
-                            "weight": 700,
-                            "color": "#FF9400",
-                            "width": {
-                              "n": 150,
-                              "unit": "px"
-                            }
+                            "size": 24,
+                            "weight": 800,
+                            "lineHeight": 1.1,
+                            "letterSpacing": -0.02
                           }
                         },
                         "id": "p1n5c"
                       },
                       {
                         "kind": "text",
-                        "slot": {
-                          "grow": 1
-                        },
                         "props": {
                           "level": "p",
                           "runs": [
@@ -4647,7 +4641,8 @@
                         "style": {
                           "base": {
                             "size": 15,
-                            "lineHeight": 1.5
+                            "lineHeight": 1.5,
+                            "color": "#ADA897"
                           }
                         },
                         "id": "p1n5d"
@@ -4656,29 +4651,31 @@
                     "id": "p1n5b"
                   },
                   {
-                    "kind": "row",
+                    "kind": "column",
                     "style": {
                       "base": {
-                        "gap": 14,
+                        "gap": 10,
                         "padding": [
-                          16,
-                          0,
-                          16,
-                          0
+                          24,
+                          24,
+                          28,
+                          24
                         ],
                         "borderTop": {
                           "width": 1,
                           "color": "#3F3E39"
                         },
-                        "width": "fill",
-                        "align": "baseline"
+                        "borderLeft": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        }
                       }
                     },
                     "children": [
                       {
                         "kind": "text",
                         "props": {
-                          "level": "p",
+                          "level": "h3",
                           "runs": [
                             {
                               "text": "Graphics"
@@ -4687,22 +4684,16 @@
                         },
                         "style": {
                           "base": {
-                            "size": 15,
-                            "weight": 700,
-                            "color": "#FF9400",
-                            "width": {
-                              "n": 150,
-                              "unit": "px"
-                            }
+                            "size": 24,
+                            "weight": 800,
+                            "lineHeight": 1.1,
+                            "letterSpacing": -0.02
                           }
                         },
                         "id": "p1n5f"
                       },
                       {
                         "kind": "text",
-                        "slot": {
-                          "grow": 1
-                        },
                         "props": {
                           "level": "p",
                           "runs": [
@@ -4714,7 +4705,8 @@
                         "style": {
                           "base": {
                             "size": 15,
-                            "lineHeight": 1.5
+                            "lineHeight": 1.5,
+                            "color": "#ADA897"
                           }
                         },
                         "id": "p1n5g"
@@ -7062,8 +7054,8 @@
               {
                 "kind": "grid",
                 "props": {
-                  "cols": 4,
-                  "tabletCols": 2,
+                  "cols": 3,
+                  "tabletCols": 3,
                   "phoneCols": 1
                 },
                 "style": {
@@ -8480,6 +8472,76 @@
                       }
                     ],
                     "id": "p1na2"
+                  },
+                  {
+                    "kind": "column",
+                    "style": {
+                      "base": {
+                        "gap": 10,
+                        "padding": [
+                          24,
+                          24,
+                          28,
+                          24
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "borderLeft": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        }
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "The documentation",
+                              "link": {
+                                "url": "https://docs.culm.dev"
+                              },
+                              "style": {
+                                "color": "#FFF9DF",
+                                "weight": 800
+                              }
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 24,
+                            "lineHeight": 1.1,
+                            "letterSpacing": -0.02
+                          }
+                        },
+                        "id": "p1na6"
+                      },
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Behaviour references for every part, at docs.culm.dev."
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 15,
+                            "lineHeight": 1.5,
+                            "color": "#ADA897"
+                          }
+                        },
+                        "id": "p1na7"
+                      }
+                    ],
+                    "id": "p1na5"
                   }
                 ],
                 "id": "p1n8g"

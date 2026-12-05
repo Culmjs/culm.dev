@@ -26,10 +26,11 @@ export const INDEX = [
   ['/trust', 'Islands and trust', 'Declarative, in-page or framed, and what each can reach.'],
   ['/trust', 'Packages from others', 'Disclosed before approval. The lock file holds the decision.'],
   ['/compare', 'Every number', 'The comparisons, each with its record, its date and its limits.'],
+  [DOCS, 'The documentation', 'Behaviour references for every part, at docs.culm.dev.'],
 ]
 const tile = ([to, name, line]) => col([link(name, to, T.tile), tx('p', line, T.note)], { gap: 10, padding: [24, 24, 28, 24], borderTop: LINE, borderLeft: LINE })
 export const featureIndex = (title = 'Everything in the box.', text = 'Each feature, and the page that shows how it works and where it stops.') =>
-  section([headPair(title, text), grid(INDEX.map(tile), 4, { width: 'fill', borderRight: LINE, borderBottom: LINE, gap: 0 }, { tabletCols: 2, phoneCols: 1 })])
+  section([headPair(title, text), grid(INDEX.map(tile), 3, { width: 'fill', borderRight: LINE, borderBottom: LINE, gap: 0 }, { tabletCols: 3, phoneCols: 1 })])
 
 /** The head of a feature page: a number, a display heading and a lead. */
 const pageHead = (num, name, title, text, more = []) =>
@@ -138,14 +139,19 @@ export const agents = () =>
 
     section([
       subhead('What the document holds.', 'Everything a static site would bolt on is part of the document, and is checked like the rest.'),
-      specs([
-        ['Layers', 'Style layers on every node for tablet, phone, dark mode, hover, pressed and focus, and for declared states that triggers change.'],
-        ['Data', 'List nodes filter, sort, group and nest over rows you pass in. Rows are checked against declared fields before anything compiles.'],
-        ['Live data', 'A page can read a web service in the visitor\'s browser: a list, a form that saves, a sign-in. Opt-in, loaded only on a page that has a live node.'],
-        ['History', 'Every change is a revision. diffSites compares two; restore commits an old one as a new revision, and the history is kept.'],
-        ['Import', 'In full mode, write imports HTML and CSS, literal JSX or JSONC into editable nodes. Unsupported elements and selectors are reported.'],
-        ['Graphics', 'Charts, diagrams, contours and stamps are shape nodes. render exports a node as a checked PNG, WebP or SVG.'],
-      ]),
+      grid(
+        [
+          ['Layers', 'Style layers on every node for tablet, phone, dark mode, hover, pressed and focus, and for declared states that triggers change.'],
+          ['Data', 'List nodes filter, sort, group and nest over rows you pass in. Rows are checked against declared fields before anything compiles.'],
+          ['Live data', 'A page can read a web service in the visitor\'s browser: a list, a form that saves, a sign-in. Opt-in, loaded only on a page that has a live node.'],
+          ['History', 'Every change is a revision. diffSites compares two; restore commits an old one as a new revision, and the history is kept.'],
+          ['Import', 'In full mode, write imports HTML and CSS, literal JSX or JSONC into editable nodes. Unsupported elements and selectors are reported.'],
+          ['Graphics', 'Charts, diagrams, contours and stamps are shape nodes. render exports a node as a checked PNG, WebP or SVG.'],
+        ].map(([t, b]) => col([tx('h3', t, T.tile), tx('p', b, T.note)], { gap: 10, padding: [24, 24, 28, 24], borderTop: LINE, borderLeft: LINE })),
+        3,
+        { width: 'fill', borderRight: LINE, borderBottom: LINE, gap: 0 },
+        { tabletCols: 2, phoneCols: 1 },
+      ),
     ]),
 
     section([
@@ -280,7 +286,7 @@ export const reading = () =>
     flowBand('From the build to a reader.', 'Twins are files like any other: no server code, nothing to run.', readingFlow(), [modelNote()]),
     section([
       subhead('One setting.', 'New projects have it on. Existing projects stay off, and with it off the build is byte-equal to a build before the setting existed. With it on, the build adds files and changes none. This site has it on.'),
-      twoUp(half([paneLabel('culm.json'), code('{ "features": { "llms": true } }')]), half([paneLabel('llms.txt'), code('# Culm\n\n## Pages\n\n- [Home](/index.html.md)\n- [Authoring](/agents/index.html.md)')]), { gap: 40 }),
+      twoUp(half([paneLabel('culm.json'), code('{ "features": { "llms": true } }')]), half([paneLabel('llms.txt'), code('# Culm\n\n## Pages\n\n- [Culm · The modern JS framework …](/index.html.md)\n- [Authoring with an agent · Culm](/agents/index.html.md)')]), { gap: 40 }),
     ]),
     section([
       subhead('What a twin leaves out.', 'A twin is the page\'s text and structure: headings, paragraphs, lists, tables, links, and the text of buttons and labels.'),
