@@ -2515,7 +2515,7 @@
                           "level": "h2",
                           "runs": [
                             {
-                              "text": "Fewer tokens for the same page."
+                              "text": "Fewer code tokens for the same page."
                             }
                           ]
                         },

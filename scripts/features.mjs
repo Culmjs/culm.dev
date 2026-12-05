@@ -224,7 +224,7 @@ export const generativeUi = () =>
     pageHead('03', 'Generative UI', 'A page a model writes, checked line by line.', 'A product\'s model writes surface operations one line at a time. The surface checks each line as it arrives, applies it or refuses it with a reason, and gives back a patch for the product\'s page. Every applied line leaves a valid surface.'),
     flowBand('From a model\'s line to a person\'s press.', 'The product owns the model call and the page. Culm owns the check, the patch and the mount.', genuiFlow(), [modelNote()]),
     section([
-      subhead('Fewer tokens for the same page.', 'A model wrote the same six briefs in three formats. Culm\'s outline spelling took the fewest code tokens. Read the conditions with the figures.'),
+      subhead('Fewer code tokens for the same page.', 'A model wrote the same six briefs in three formats. Culm\'s outline spelling took the fewest code tokens. Read the conditions with the figures.'),
       renderStats(),
       renderBounds(),
       docLinks([['The record', REC + 'comparison/stage-10d-render.md'], ['Full comparison', '/compare']]),
