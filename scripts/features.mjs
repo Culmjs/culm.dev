@@ -15,7 +15,7 @@ export const FACTS = [
   ['webmcp', 'WebMCP', '/webmcp', 'Forms, loads, clicks and island acts declared as tools for a visiting agent. Experimental.', [['6', 'origins: live form, static form, live load, click, layer, island act'], ['culm agents on', 'a person, typing the site\'s name'], ['3,000 B', 'ceiling of the tool script'], ['experimental', 'Chromium with the testing flag only']]],
   ['genui', 'Generative UI', '/generative-ui', 'A product\'s model streams a page, and each line is checked before it reaches the screen.', [['500', 'lines a stream; a refused line changes nothing and the stream goes on'], ['6,000', 'characters of surface description for the model'], ['1', 'tool, culm_surface_event, all an MCP Apps view calls']]],
   ['reading', 'Reading', '/reading', 'A reader with no browser fetches Markdown, not HTML.', [['index.html.md', 'a Markdown twin beside every page'], ['llms.txt', 'one link per page'], ['features.llms', 'one setting, on for new projects']]],
-  ['motion', 'Motion and graphics', '/motion', 'Motion is a field on the node; GPU regions and graphics are opt-in nodes too.', [['6', 'triggers: load, enter-view, hover, press, scroll, pointer-x'], ['304 B', 'of script for a native scroll effect, 2026-11-26'], ['4,096 B', 'of checked GLSL a shader'], ['512 B', 'at most for a WebAssembly field, no imports'], ['PNG, WebP, SVG', 'from any node, with render']]],
+  ['motion', 'Motion and graphics', '/motion', 'Motion is a field on the node; GPU regions and graphics are opt-in nodes too.', [['6', 'triggers: load, enter-view, hover, press, scroll, pointer-x'], ['304 B', 'of script for a native scroll effect'], ['4,096 B', 'of checked GLSL a shader'], ['512 B', 'at most for a WebAssembly field, no imports'], ['PNG, WebP, SVG', 'from any node, with render']]],
   ['trust', 'Trust', '/trust', 'Safe output by construction, and the limits written down beside it.', [['1', 'writer and one escape for every byte of HTML'], ['1', 'policy: scripts allowed by hash only'], ['3', 'kinds of island: declarative, in-page, framed'], ['culm approve', 'a person types the package name; the lock file holds it']]],
 ]
 // A panel plays when its tab is chosen: the facts rise in quick turn (a motion triggered by the tab state).
@@ -186,10 +186,10 @@ export const webmcp = () =>
     section([
       subhead('What can carry a tool.', 'Exactly one origin. Each field becomes a parameter, described by its description, label or placeholder.'),
       specs([
-        ['Live form', 'One parameter per visible field its request sends. Class send.'],
-        ['Static form', 'One per visible field, by the name it posts under. Class send.'],
-        ['Live load', 'A node loaded by one firing node. Class read when it only reads, otherwise send.'],
-        ['Click', 'A trigger that sets, toggles, steps or scrolls, or opens or closes a layer. No parameters. Class page.'],
+        ['Live form', 'One parameter per visible field its request sends.', ['send']],
+        ['Static form', 'One per visible field, by the name it posts under.', ['send']],
+        ['Live load', 'A node loaded by one firing node. Class read when it only reads, otherwise send.', ['read', 'send']],
+        ['Click', 'A trigger that sets, toggles, steps or scrolls, or opens or closes a layer. No parameters.', ['page']],
         ['Island act', 'An act an in-page island declares, with its declared inputs.'],
         ['Refused', 'A tool on or inside a form with a password field. A declaration inside a repeating node, or hidden on every layout.'],
       ]),
@@ -322,7 +322,7 @@ export const motion = () =>
         ['Pins', 'A scroll track can pin a container for up to 4,000 px and seek in either direction.'],
         ['Tiers', 'Native CSS where the browser can do it; a small host script, held to its byte ceiling, where it cannot.'],
         ['Fallbacks', 'A page is built to read with JavaScript off and with reduced motion on. The 2026-11-26 trial gate checked both.'],
-      ]),
+      ], true),
     ], {}, {}),
     section([
       subhead('GPU and WebAssembly, opt in.', 'Shader regions and a bounded WebAssembly field run in a worker, under a generated strict Content Security Policy, and fall back to a static poster.'),
@@ -332,7 +332,7 @@ export const motion = () =>
         ['WebAssembly', 'One fixed page of memory and no imports, at most 512 bytes. A failing region falls back to its poster while the others paint.'],
         ['Policy', '\'wasm-unsafe-eval\' only on a page that runs a WebAssembly region. The GPU host loads lazily and is skipped under reduced motion or Save-Data.'],
         ['Flash limits', 'A last-pass limiter bounds how fast light can change, and slow frames lower the scale.'],
-      ]),
+      ], true),
       docLinks([['GPU', DOCS + '/gpu']]),
     ]),
     section([
@@ -351,7 +351,7 @@ export const motion = () =>
       specs([
         ['Shapes', 'chart (bar, line, area, donut, spark), diagram, contours, stamp, wave, curve, arc, and marks up to 256.'],
         ['Export', 'render writes any node or section as a checked PNG, WebP or SVG, at og, square or poster size.'],
-      ]),
+      ], true),
     ]),
     moreFeatures(),
   ])

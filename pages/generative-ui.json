@@ -4726,112 +4726,494 @@
                     "children": [
                       {
                         "kind": "column",
+                        "motion": {
+                          "trigger": "enter-view",
+                          "steps": [
+                            {
+                              "target": "children",
+                              "from": {
+                                "opacity": 0,
+                                "yPx": 12
+                              },
+                              "to": {
+                                "opacity": 1,
+                                "yPx": 0
+                              },
+                              "durationMs": 250,
+                              "staggerMs": 30,
+                              "ease": "ease-out"
+                            }
+                          ]
+                        },
                         "style": {
                           "base": {
                             "width": "fill",
-                            "gap": 12
+                            "borderBottom": {
+                              "width": 1,
+                              "color": "#3F3E39"
+                            }
                           }
                         },
                         "children": [
                           {
-                            "kind": "text",
-                            "props": {
-                              "level": "p",
-                              "runs": [
-                                {
-                                  "text": "A line  ",
-                                  "style": {
-                                    "weight": 700,
-                                    "color": "#FF9400"
-                                  }
-                                },
-                                {
-                                  "text": "One operation as a JSON object, applied alone as a batch of one. A chunk may end anywhere."
-                                }
-                              ]
-                            },
+                            "kind": "row",
                             "style": {
                               "base": {
-                                "size": 15,
-                                "lineHeight": 1.5
+                                "gap": 16,
+                                "padding": [
+                                  14,
+                                  12,
+                                  14,
+                                  12
+                                ],
+                                "borderTop": {
+                                  "width": 1,
+                                  "color": "#3F3E39"
+                                },
+                                "width": "fill",
+                                "align": "start",
+                                "transition": {
+                                  "what": "colour",
+                                  "ms": 150,
+                                  "ease": "out"
+                                }
+                              },
+                              "phone": {
+                                "direction": "row",
+                                "wrap": true
+                              },
+                              "hover": {
+                                "bg": "#1D1D1C"
                               }
                             },
+                            "children": [
+                              {
+                                "kind": "box",
+                                "style": {
+                                  "base": {
+                                    "width": {
+                                      "n": 14,
+                                      "unit": "px"
+                                    },
+                                    "height": {
+                                      "n": 2,
+                                      "unit": "px"
+                                    },
+                                    "bg": "#FF9400",
+                                    "margin": [
+                                      11,
+                                      0,
+                                      0,
+                                      0
+                                    ]
+                                  }
+                                },
+                                "children": [],
+                                "id": "p3n66"
+                              },
+                              {
+                                "kind": "column",
+                                "slot": {
+                                  "grow": 1,
+                                  "basis": {
+                                    "n": 70,
+                                    "unit": "%"
+                                  }
+                                },
+                                "style": {
+                                  "base": {
+                                    "gap": 4
+                                  }
+                                },
+                                "children": [
+                                  {
+                                    "kind": "text",
+                                    "props": {
+                                      "level": "p",
+                                      "runs": [
+                                        {
+                                          "text": "A line"
+                                        }
+                                      ]
+                                    },
+                                    "style": {
+                                      "base": {
+                                        "size": 17,
+                                        "weight": 700,
+                                        "lineHeight": 1.3
+                                      }
+                                    },
+                                    "id": "p3n68"
+                                  },
+                                  {
+                                    "kind": "text",
+                                    "props": {
+                                      "level": "p",
+                                      "runs": [
+                                        {
+                                          "text": "One operation as a JSON object, applied alone as a batch of one. A chunk may end anywhere."
+                                        }
+                                      ]
+                                    },
+                                    "style": {
+                                      "base": {
+                                        "size": 15,
+                                        "lineHeight": 1.5,
+                                        "color": "#ADA897"
+                                      }
+                                    },
+                                    "id": "p3n69"
+                                  }
+                                ],
+                                "id": "p3n67"
+                              }
+                            ],
                             "id": "p3n65"
                           },
                           {
-                            "kind": "text",
-                            "props": {
-                              "level": "p",
-                              "runs": [
-                                {
-                                  "text": "A refusal  ",
-                                  "style": {
-                                    "weight": 700,
-                                    "color": "#FF9400"
-                                  }
-                                },
-                                {
-                                  "text": "The code, the path and the node id. The line changes nothing; the stream goes on."
-                                }
-                              ]
-                            },
+                            "kind": "row",
                             "style": {
                               "base": {
-                                "size": 15,
-                                "lineHeight": 1.5
+                                "gap": 16,
+                                "padding": [
+                                  14,
+                                  12,
+                                  14,
+                                  12
+                                ],
+                                "borderTop": {
+                                  "width": 1,
+                                  "color": "#3F3E39"
+                                },
+                                "width": "fill",
+                                "align": "start",
+                                "transition": {
+                                  "what": "colour",
+                                  "ms": 150,
+                                  "ease": "out"
+                                }
+                              },
+                              "phone": {
+                                "direction": "row",
+                                "wrap": true
+                              },
+                              "hover": {
+                                "bg": "#1D1D1C"
                               }
                             },
-                            "id": "p3n66"
+                            "children": [
+                              {
+                                "kind": "box",
+                                "style": {
+                                  "base": {
+                                    "width": {
+                                      "n": 14,
+                                      "unit": "px"
+                                    },
+                                    "height": {
+                                      "n": 2,
+                                      "unit": "px"
+                                    },
+                                    "bg": "#FF9400",
+                                    "margin": [
+                                      11,
+                                      0,
+                                      0,
+                                      0
+                                    ]
+                                  }
+                                },
+                                "children": [],
+                                "id": "p3n6b"
+                              },
+                              {
+                                "kind": "column",
+                                "slot": {
+                                  "grow": 1,
+                                  "basis": {
+                                    "n": 70,
+                                    "unit": "%"
+                                  }
+                                },
+                                "style": {
+                                  "base": {
+                                    "gap": 4
+                                  }
+                                },
+                                "children": [
+                                  {
+                                    "kind": "text",
+                                    "props": {
+                                      "level": "p",
+                                      "runs": [
+                                        {
+                                          "text": "A refusal"
+                                        }
+                                      ]
+                                    },
+                                    "style": {
+                                      "base": {
+                                        "size": 17,
+                                        "weight": 700,
+                                        "lineHeight": 1.3
+                                      }
+                                    },
+                                    "id": "p3n6d"
+                                  },
+                                  {
+                                    "kind": "text",
+                                    "props": {
+                                      "level": "p",
+                                      "runs": [
+                                        {
+                                          "text": "The code, the path and the node id. The line changes nothing; the stream goes on."
+                                        }
+                                      ]
+                                    },
+                                    "style": {
+                                      "base": {
+                                        "size": 15,
+                                        "lineHeight": 1.5,
+                                        "color": "#ADA897"
+                                      }
+                                    },
+                                    "id": "p3n6e"
+                                  }
+                                ],
+                                "id": "p3n6c"
+                              }
+                            ],
+                            "id": "p3n6a"
                           },
                           {
-                            "kind": "text",
-                            "props": {
-                              "level": "p",
-                              "runs": [
-                                {
-                                  "text": "Ceilings  ",
-                                  "style": {
-                                    "weight": 700,
-                                    "color": "#FF9400"
-                                  }
-                                },
-                                {
-                                  "text": "500 lines a stream, 1,000,000 characters a line, and the profile's elements and depth."
-                                }
-                              ]
-                            },
+                            "kind": "row",
                             "style": {
                               "base": {
-                                "size": 15,
-                                "lineHeight": 1.5
+                                "gap": 16,
+                                "padding": [
+                                  14,
+                                  12,
+                                  14,
+                                  12
+                                ],
+                                "borderTop": {
+                                  "width": 1,
+                                  "color": "#3F3E39"
+                                },
+                                "width": "fill",
+                                "align": "start",
+                                "transition": {
+                                  "what": "colour",
+                                  "ms": 150,
+                                  "ease": "out"
+                                }
+                              },
+                              "phone": {
+                                "direction": "row",
+                                "wrap": true
+                              },
+                              "hover": {
+                                "bg": "#1D1D1C"
                               }
                             },
-                            "id": "p3n67"
+                            "children": [
+                              {
+                                "kind": "box",
+                                "style": {
+                                  "base": {
+                                    "width": {
+                                      "n": 14,
+                                      "unit": "px"
+                                    },
+                                    "height": {
+                                      "n": 2,
+                                      "unit": "px"
+                                    },
+                                    "bg": "#FF9400",
+                                    "margin": [
+                                      11,
+                                      0,
+                                      0,
+                                      0
+                                    ]
+                                  }
+                                },
+                                "children": [],
+                                "id": "p3n6g"
+                              },
+                              {
+                                "kind": "column",
+                                "slot": {
+                                  "grow": 1,
+                                  "basis": {
+                                    "n": 70,
+                                    "unit": "%"
+                                  }
+                                },
+                                "style": {
+                                  "base": {
+                                    "gap": 4
+                                  }
+                                },
+                                "children": [
+                                  {
+                                    "kind": "text",
+                                    "props": {
+                                      "level": "p",
+                                      "runs": [
+                                        {
+                                          "text": "Ceilings"
+                                        }
+                                      ]
+                                    },
+                                    "style": {
+                                      "base": {
+                                        "size": 17,
+                                        "weight": 700,
+                                        "lineHeight": 1.3
+                                      }
+                                    },
+                                    "id": "p3n6i"
+                                  },
+                                  {
+                                    "kind": "text",
+                                    "props": {
+                                      "level": "p",
+                                      "runs": [
+                                        {
+                                          "text": "500 lines a stream, 1,000,000 characters a line, and the profile's elements and depth."
+                                        }
+                                      ]
+                                    },
+                                    "style": {
+                                      "base": {
+                                        "size": 15,
+                                        "lineHeight": 1.5,
+                                        "color": "#ADA897"
+                                      }
+                                    },
+                                    "id": "p3n6j"
+                                  }
+                                ],
+                                "id": "p3n6h"
+                              }
+                            ],
+                            "id": "p3n6f"
                           },
                           {
-                            "kind": "text",
-                            "props": {
-                              "level": "p",
-                              "runs": [
-                                {
-                                  "text": "Same in, same out  ",
-                                  "style": {
-                                    "weight": 700,
-                                    "color": "#FF9400"
-                                  }
-                                },
-                                {
-                                  "text": "The same lines into surfaces with the same id give the same patches."
-                                }
-                              ]
-                            },
+                            "kind": "row",
                             "style": {
                               "base": {
-                                "size": 15,
-                                "lineHeight": 1.5
+                                "gap": 16,
+                                "padding": [
+                                  14,
+                                  12,
+                                  14,
+                                  12
+                                ],
+                                "borderTop": {
+                                  "width": 1,
+                                  "color": "#3F3E39"
+                                },
+                                "width": "fill",
+                                "align": "start",
+                                "transition": {
+                                  "what": "colour",
+                                  "ms": 150,
+                                  "ease": "out"
+                                }
+                              },
+                              "phone": {
+                                "direction": "row",
+                                "wrap": true
+                              },
+                              "hover": {
+                                "bg": "#1D1D1C"
                               }
                             },
-                            "id": "p3n68"
+                            "children": [
+                              {
+                                "kind": "box",
+                                "style": {
+                                  "base": {
+                                    "width": {
+                                      "n": 14,
+                                      "unit": "px"
+                                    },
+                                    "height": {
+                                      "n": 2,
+                                      "unit": "px"
+                                    },
+                                    "bg": "#FF9400",
+                                    "margin": [
+                                      11,
+                                      0,
+                                      0,
+                                      0
+                                    ]
+                                  }
+                                },
+                                "children": [],
+                                "id": "p3n6l"
+                              },
+                              {
+                                "kind": "column",
+                                "slot": {
+                                  "grow": 1,
+                                  "basis": {
+                                    "n": 70,
+                                    "unit": "%"
+                                  }
+                                },
+                                "style": {
+                                  "base": {
+                                    "gap": 4
+                                  }
+                                },
+                                "children": [
+                                  {
+                                    "kind": "text",
+                                    "props": {
+                                      "level": "p",
+                                      "runs": [
+                                        {
+                                          "text": "Same in, same out"
+                                        }
+                                      ]
+                                    },
+                                    "style": {
+                                      "base": {
+                                        "size": 17,
+                                        "weight": 700,
+                                        "lineHeight": 1.3
+                                      }
+                                    },
+                                    "id": "p3n6n"
+                                  },
+                                  {
+                                    "kind": "text",
+                                    "props": {
+                                      "level": "p",
+                                      "runs": [
+                                        {
+                                          "text": "The same lines into surfaces with the same id give the same patches."
+                                        }
+                                      ]
+                                    },
+                                    "style": {
+                                      "base": {
+                                        "size": 15,
+                                        "lineHeight": 1.5,
+                                        "color": "#ADA897"
+                                      }
+                                    },
+                                    "id": "p3n6o"
+                                  }
+                                ],
+                                "id": "p3n6m"
+                              }
+                            ],
+                            "id": "p3n6k"
                           }
                         ],
                         "id": "p3n64"
@@ -4919,10 +5301,10 @@
                             }
                           }
                         },
-                        "id": "p3n6c"
+                        "id": "p3n6s"
                       }
                     ],
-                    "id": "p3n6b"
+                    "id": "p3n6r"
                   },
                   {
                     "kind": "column",
@@ -4958,125 +5340,507 @@
                             }
                           }
                         },
-                        "id": "p3n6e"
+                        "id": "p3n6u"
                       }
                     ],
-                    "id": "p3n6d"
+                    "id": "p3n6t"
                   }
                 ],
-                "id": "p3n6a"
+                "id": "p3n6q"
               },
               {
                 "kind": "column",
+                "motion": {
+                  "trigger": "enter-view",
+                  "steps": [
+                    {
+                      "target": "children",
+                      "from": {
+                        "opacity": 0,
+                        "yPx": 12
+                      },
+                      "to": {
+                        "opacity": 1,
+                        "yPx": 0
+                      },
+                      "durationMs": 250,
+                      "staggerMs": 30,
+                      "ease": "ease-out"
+                    }
+                  ]
+                },
                 "style": {
                   "base": {
                     "width": "fill",
-                    "gap": 12
+                    "borderBottom": {
+                      "width": 1,
+                      "color": "#3F3E39"
+                    }
                   }
                 },
                 "children": [
                   {
-                    "kind": "text",
-                    "props": {
-                      "level": "p",
-                      "runs": [
-                        {
-                          "text": "Does  ",
-                          "style": {
-                            "weight": 700,
-                            "color": "#FF9400"
-                          }
-                        },
-                        {
-                          "text": "Draws the patch in each tool result. Every press, submit and link leaves as one app-only tool call, culm_surface_event. The product's server checks every value."
-                        }
-                      ]
-                    },
+                    "kind": "row",
                     "style": {
                       "base": {
-                        "size": 15,
-                        "lineHeight": 1.5
+                        "gap": 16,
+                        "padding": [
+                          14,
+                          12,
+                          14,
+                          12
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "width": "fill",
+                        "align": "start",
+                        "transition": {
+                          "what": "colour",
+                          "ms": 150,
+                          "ease": "out"
+                        }
+                      },
+                      "phone": {
+                        "direction": "row",
+                        "wrap": true
+                      },
+                      "hover": {
+                        "bg": "#1D1D1C"
                       }
                     },
-                    "id": "p3n6g"
+                    "children": [
+                      {
+                        "kind": "box",
+                        "style": {
+                          "base": {
+                            "width": {
+                              "n": 14,
+                              "unit": "px"
+                            },
+                            "height": {
+                              "n": 2,
+                              "unit": "px"
+                            },
+                            "bg": "#FF9400",
+                            "margin": [
+                              11,
+                              0,
+                              0,
+                              0
+                            ]
+                          }
+                        },
+                        "children": [],
+                        "id": "p3n6x"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "grow": 1,
+                          "basis": {
+                            "n": 70,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 4
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Does"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 17,
+                                "weight": 700,
+                                "lineHeight": 1.3
+                              }
+                            },
+                            "id": "p3n6z"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Draws the patch in each tool result. Every press, submit and link leaves as one app-only tool call, culm_surface_event. The product's server checks every value."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p3n70"
+                          }
+                        ],
+                        "id": "p3n6y"
+                      }
+                    ],
+                    "id": "p3n6w"
                   },
                   {
-                    "kind": "text",
-                    "props": {
-                      "level": "p",
-                      "runs": [
-                        {
-                          "text": "Does not  ",
-                          "style": {
-                            "weight": 700,
-                            "color": "#FF9400"
-                          }
-                        },
-                        {
-                          "text": "No live streaming from the host's model, no partial input, no theme or display mode, no recovery from a missed patch: the product sends full state with every result."
-                        }
-                      ]
-                    },
+                    "kind": "row",
                     "style": {
                       "base": {
-                        "size": 15,
-                        "lineHeight": 1.5
+                        "gap": 16,
+                        "padding": [
+                          14,
+                          12,
+                          14,
+                          12
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "width": "fill",
+                        "align": "start",
+                        "transition": {
+                          "what": "colour",
+                          "ms": 150,
+                          "ease": "out"
+                        }
+                      },
+                      "phone": {
+                        "direction": "row",
+                        "wrap": true
+                      },
+                      "hover": {
+                        "bg": "#1D1D1C"
                       }
                     },
-                    "id": "p3n6h"
+                    "children": [
+                      {
+                        "kind": "box",
+                        "style": {
+                          "base": {
+                            "width": {
+                              "n": 14,
+                              "unit": "px"
+                            },
+                            "height": {
+                              "n": 2,
+                              "unit": "px"
+                            },
+                            "bg": "#FF9400",
+                            "margin": [
+                              11,
+                              0,
+                              0,
+                              0
+                            ]
+                          }
+                        },
+                        "children": [],
+                        "id": "p3n72"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "grow": 1,
+                          "basis": {
+                            "n": 70,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 4
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Does not"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 17,
+                                "weight": 700,
+                                "lineHeight": 1.3
+                              }
+                            },
+                            "id": "p3n74"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "No live streaming from the host's model, no partial input, no theme or display mode, no recovery from a missed patch: the product sends full state with every result."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p3n75"
+                          }
+                        ],
+                        "id": "p3n73"
+                      }
+                    ],
+                    "id": "p3n71"
                   },
                   {
-                    "kind": "text",
-                    "props": {
-                      "level": "p",
-                      "runs": [
-                        {
-                          "text": "Forms  ",
-                          "style": {
-                            "weight": 700,
-                            "color": "#FF9400"
-                          }
-                        },
-                        {
-                          "text": "A submit reaches the product only if the host grants allow-forms to the view frame and the sandbox proxy frame."
-                        }
-                      ]
-                    },
+                    "kind": "row",
                     "style": {
                       "base": {
-                        "size": 15,
-                        "lineHeight": 1.5
+                        "gap": 16,
+                        "padding": [
+                          14,
+                          12,
+                          14,
+                          12
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "width": "fill",
+                        "align": "start",
+                        "transition": {
+                          "what": "colour",
+                          "ms": 150,
+                          "ease": "out"
+                        }
+                      },
+                      "phone": {
+                        "direction": "row",
+                        "wrap": true
+                      },
+                      "hover": {
+                        "bg": "#1D1D1C"
                       }
                     },
-                    "id": "p3n6i"
+                    "children": [
+                      {
+                        "kind": "box",
+                        "style": {
+                          "base": {
+                            "width": {
+                              "n": 14,
+                              "unit": "px"
+                            },
+                            "height": {
+                              "n": 2,
+                              "unit": "px"
+                            },
+                            "bg": "#FF9400",
+                            "margin": [
+                              11,
+                              0,
+                              0,
+                              0
+                            ]
+                          }
+                        },
+                        "children": [],
+                        "id": "p3n77"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "grow": 1,
+                          "basis": {
+                            "n": 70,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 4
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Forms"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 17,
+                                "weight": 700,
+                                "lineHeight": 1.3
+                              }
+                            },
+                            "id": "p3n79"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "A submit reaches the product only if the host grants allow-forms to the view frame and the sandbox proxy frame."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p3n7a"
+                          }
+                        ],
+                        "id": "p3n78"
+                      }
+                    ],
+                    "id": "p3n76"
                   },
                   {
-                    "kind": "text",
-                    "props": {
-                      "level": "p",
-                      "runs": [
-                        {
-                          "text": "Tested  ",
-                          "style": {
-                            "weight": 700,
-                            "color": "#FF9400"
-                          }
-                        },
-                        {
-                          "text": "Against the AppBridge of the MCP Apps SDK in Chromium. The automated test names no real host."
-                        }
-                      ]
-                    },
+                    "kind": "row",
                     "style": {
                       "base": {
-                        "size": 15,
-                        "lineHeight": 1.5
+                        "gap": 16,
+                        "padding": [
+                          14,
+                          12,
+                          14,
+                          12
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "width": "fill",
+                        "align": "start",
+                        "transition": {
+                          "what": "colour",
+                          "ms": 150,
+                          "ease": "out"
+                        }
+                      },
+                      "phone": {
+                        "direction": "row",
+                        "wrap": true
+                      },
+                      "hover": {
+                        "bg": "#1D1D1C"
                       }
                     },
-                    "id": "p3n6j"
+                    "children": [
+                      {
+                        "kind": "box",
+                        "style": {
+                          "base": {
+                            "width": {
+                              "n": 14,
+                              "unit": "px"
+                            },
+                            "height": {
+                              "n": 2,
+                              "unit": "px"
+                            },
+                            "bg": "#FF9400",
+                            "margin": [
+                              11,
+                              0,
+                              0,
+                              0
+                            ]
+                          }
+                        },
+                        "children": [],
+                        "id": "p3n7c"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "grow": 1,
+                          "basis": {
+                            "n": 70,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 4
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Tested"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 17,
+                                "weight": 700,
+                                "lineHeight": 1.3
+                              }
+                            },
+                            "id": "p3n7e"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Against the AppBridge of the MCP Apps SDK in Chromium. The automated test names no real host."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p3n7f"
+                          }
+                        ],
+                        "id": "p3n7d"
+                      }
+                    ],
+                    "id": "p3n7b"
                   }
                 ],
-                "id": "p3n6f"
+                "id": "p3n6v"
               },
               {
                 "kind": "row",
@@ -5117,7 +5881,7 @@
                         "bg": "#FFF9DF"
                       }
                     },
-                    "id": "p3n6l"
+                    "id": "p3n7h"
                   },
                   {
                     "kind": "text",
@@ -5140,7 +5904,7 @@
                         "size": 15
                       }
                     },
-                    "id": "p3n6m"
+                    "id": "p3n7i"
                   },
                   {
                     "kind": "text",
@@ -5163,13 +5927,13 @@
                         "size": 15
                       }
                     },
-                    "id": "p3n6n"
+                    "id": "p3n7j"
                   }
                 ],
-                "id": "p3n6k"
+                "id": "p3n7g"
               }
             ],
-            "id": "p3n69"
+            "id": "p3n6p"
           },
           {
             "kind": "column",
@@ -5217,7 +5981,7 @@
                     "letterSpacing": 0.04
                   }
                 },
-                "id": "p3n6p"
+                "id": "p3n7l"
               },
               {
                 "kind": "row",
@@ -5265,7 +6029,7 @@
                         }
                       }
                     },
-                    "id": "p3n6r"
+                    "id": "p3n7n"
                   },
                   {
                     "kind": "button",
@@ -5300,7 +6064,7 @@
                         }
                       }
                     },
-                    "id": "p3n6s"
+                    "id": "p3n7o"
                   },
                   {
                     "kind": "button",
@@ -5335,7 +6099,7 @@
                         }
                       }
                     },
-                    "id": "p3n6t"
+                    "id": "p3n7p"
                   },
                   {
                     "kind": "button",
@@ -5370,7 +6134,7 @@
                         }
                       }
                     },
-                    "id": "p3n6u"
+                    "id": "p3n7q"
                   },
                   {
                     "kind": "button",
@@ -5405,7 +6169,7 @@
                         }
                       }
                     },
-                    "id": "p3n6v"
+                    "id": "p3n7r"
                   },
                   {
                     "kind": "button",
@@ -5440,7 +6204,7 @@
                         }
                       }
                     },
-                    "id": "p3n6w"
+                    "id": "p3n7s"
                   },
                   {
                     "kind": "button",
@@ -5475,7 +6239,7 @@
                         }
                       }
                     },
-                    "id": "p3n6x"
+                    "id": "p3n7t"
                   },
                   {
                     "kind": "button",
@@ -5510,13 +6274,13 @@
                         }
                       }
                     },
-                    "id": "p3n6y"
+                    "id": "p3n7u"
                   }
                 ],
-                "id": "p3n6q"
+                "id": "p3n7m"
               }
             ],
-            "id": "p3n6o"
+            "id": "p3n7k"
           }
         ],
         "id": "p3n1"

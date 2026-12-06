@@ -157,6 +157,8 @@ export const T = {
   stat: { size: 72, weight: 800, letterSpacing: -0.045, lineHeight: 0.9, color: C.amber, nowrap: true, fluidSize: { min: 40, max: 72 } },
   statMute: { size: 72, weight: 800, letterSpacing: -0.045, lineHeight: 0.9, color: C.mute, nowrap: true, fluidSize: { min: 40, max: 72 } },
   big: { size: 32, weight: 600, lineHeight: 1.2 },
+  specT: { size: 17, weight: 700, lineHeight: 1.3 },
+  badge: { font: MONO, size: 12, color: C.amber, border: { width: 1, color: C.amber }, padding: [2, 8, 2, 8], nowrap: true },
   doorT: { size: 22, weight: 800, letterSpacing: -0.02, lineHeight: 1.15 },
   doorFig: { size: 32, weight: 800, letterSpacing: -0.03, color: C.amber, nowrap: true },
   factBig: { size: 40, weight: 800, letterSpacing: -0.03, lineHeight: 1, color: C.amber, nowrap: true },
@@ -185,9 +187,24 @@ export const paneLabel = (t) => tx('p', t, { ...T.small, padding: ROWPAD, border
 // Culm stacks a row on a phone unless its phone layer says otherwise; these stay side by side.
 export const hrow = (children, base = {}, x = {}) => row(children, base, { ...x, phone: { direction: 'row', ...(x.phone || {}) } })
 export const kicker = (t) => tx('p', t, T.kicker)
-/** A term in amber run into what it means: a dense list, not a table. */
-export const spec = (name, what) => tx('p', [{ text: name + '  ', style: { weight: 700, color: C.amber } }, { text: what }], T.body)
-export const specs = (rows) => col(rows.map(([a, b]) => spec(a, b)), { width: 'fill', gap: 12 })
+/**
+ * The site's list: one item per row, an amber tick, the term as the item's title, what it means under it in the muted colour,
+ * and optional class words as small outlined badges at the end. Hairlines between items; the row lights on hover.
+ * `specs` rises item by item as it enters view.
+ */
+export const spec = (name, what, tags = []) =>
+  row(
+    [
+      box([], { width: px(14), height: px(2), bg: C.amber, margin: [11, 0, 0, 0] }),
+      col([tx('p', name, T.specT), tx('p', what, T.note)], { gap: 4 }, { slot: { grow: 1, basis: pct(70) } }),
+      tags.length ? hrow(tags.map((t) => tx('p', t, T.badge)), { gap: 6, wrap: true }) : null,
+    ],
+    { gap: 16, padding: [14, 12, 14, 12], borderTop: LINE, width: 'fill', align: 'start', transition: { what: 'colour', ms: 150, ease: 'out' } },
+    { hover: { bg: C.inset }, phone: { direction: 'row', wrap: true } },
+  )
+const SPEC_IN = { trigger: 'enter-view', steps: [{ target: 'children', from: { opacity: 0, yPx: 12 }, to: { opacity: 1, yPx: 0 }, durationMs: 250, staggerMs: 30, ease: 'ease-out' }] }
+// `still` leaves the rise out: /motion keeps to native CSS motion, so it ships no motion host.
+export const specs = (rows, still = false) => col(rows.map(([a, b, t]) => spec(a, b, t)), { width: 'fill', borderBottom: LINE }, still ? {} : { motion: SPEC_IN })
 
 /** A bar on a dark track; widths round to whole percents so equal shares reuse one class. */
 export const track = (share, strong, h, motion, id) => box([box([], { width: pct(Math.max(2, Math.round(share / 4) * 4)), height: px(h), bg: strong ? C.amber : C.base }, { ...(motion ? { motion } : {}), ...(id ? { id } : {}) })], { bg: C.inset, height: px(h), overflow: 'clip' }, { slot: { grow: 1 } })

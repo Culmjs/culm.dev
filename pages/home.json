@@ -203,85 +203,6 @@
                         },
                         "children": [
                           {
-                            "kind": "row",
-                            "style": {
-                              "base": {
-                                "gap": 16,
-                                "wrap": true,
-                                "align": "center"
-                              },
-                              "phone": {
-                                "direction": "row"
-                              }
-                            },
-                            "children": [
-                              {
-                                "kind": "button",
-                                "props": {
-                                  "label": "Get started",
-                                  "link": {
-                                    "url": "https://docs.culm.dev"
-                                  }
-                                },
-                                "style": {
-                                  "base": {
-                                    "bg": "#FF9400",
-                                    "color": "#262626",
-                                    "radius": 0,
-                                    "padding": [
-                                      14,
-                                      22,
-                                      14,
-                                      22
-                                    ],
-                                    "weight": 700,
-                                    "size": 16
-                                  },
-                                  "hover": {
-                                    "bg": "#FFF9DF"
-                                  }
-                                },
-                                "id": "p0na"
-                              },
-                              {
-                                "kind": "button",
-                                "props": {
-                                  "label": "Read the docs",
-                                  "link": {
-                                    "url": "https://docs.culm.dev"
-                                  }
-                                },
-                                "style": {
-                                  "base": {
-                                    "bg": "#262626",
-                                    "color": "#FFF9DF",
-                                    "radius": 0,
-                                    "padding": [
-                                      13,
-                                      22,
-                                      13,
-                                      22
-                                    ],
-                                    "weight": 600,
-                                    "size": 16,
-                                    "border": {
-                                      "width": 1,
-                                      "color": "#77746A"
-                                    }
-                                  },
-                                  "hover": {
-                                    "border": {
-                                      "width": 1,
-                                      "color": "#FF9400"
-                                    }
-                                  }
-                                },
-                                "id": "p0nb"
-                              }
-                            ],
-                            "id": "p0n9"
-                          },
-                          {
                             "kind": "box",
                             "style": {
                               "base": {
@@ -347,7 +268,7 @@
                                         ]
                                       }
                                     },
-                                    "id": "p0ne"
+                                    "id": "p0nb"
                                   },
                                   {
                                     "kind": "text",
@@ -373,7 +294,7 @@
                                         ]
                                       }
                                     },
-                                    "id": "p0nf"
+                                    "id": "p0nc"
                                   },
                                   {
                                     "kind": "text",
@@ -399,7 +320,7 @@
                                         ]
                                       }
                                     },
-                                    "id": "p0ng"
+                                    "id": "p0nd"
                                   },
                                   {
                                     "kind": "text",
@@ -425,13 +346,92 @@
                                         ]
                                       }
                                     },
-                                    "id": "p0nh"
+                                    "id": "p0ne"
                                   }
                                 ],
-                                "id": "p0nd"
+                                "id": "p0na"
                               }
                             ],
-                            "id": "p0nc"
+                            "id": "p0n9"
+                          },
+                          {
+                            "kind": "row",
+                            "style": {
+                              "base": {
+                                "gap": 16,
+                                "wrap": true,
+                                "align": "center"
+                              },
+                              "phone": {
+                                "direction": "row"
+                              }
+                            },
+                            "children": [
+                              {
+                                "kind": "button",
+                                "props": {
+                                  "label": "Get started",
+                                  "link": {
+                                    "url": "https://docs.culm.dev"
+                                  }
+                                },
+                                "style": {
+                                  "base": {
+                                    "bg": "#FF9400",
+                                    "color": "#262626",
+                                    "radius": 0,
+                                    "padding": [
+                                      14,
+                                      22,
+                                      14,
+                                      22
+                                    ],
+                                    "weight": 700,
+                                    "size": 16
+                                  },
+                                  "hover": {
+                                    "bg": "#FFF9DF"
+                                  }
+                                },
+                                "id": "p0ng"
+                              },
+                              {
+                                "kind": "button",
+                                "props": {
+                                  "label": "Read the docs",
+                                  "link": {
+                                    "url": "https://docs.culm.dev"
+                                  }
+                                },
+                                "style": {
+                                  "base": {
+                                    "bg": "#262626",
+                                    "color": "#FFF9DF",
+                                    "radius": 0,
+                                    "padding": [
+                                      13,
+                                      22,
+                                      13,
+                                      22
+                                    ],
+                                    "weight": 600,
+                                    "size": 16,
+                                    "border": {
+                                      "width": 1,
+                                      "color": "#77746A"
+                                    }
+                                  },
+                                  "hover": {
+                                    "border": {
+                                      "width": 1,
+                                      "color": "#FF9400"
+                                    }
+                                  }
+                                },
+                                "id": "p0nh"
+                              }
+                            ],
+                            "id": "p0nf"
                           }
                         ],
                         "id": "p0n8"
@@ -643,7 +643,7 @@
                                   "level": "p",
                                   "runs": [
                                     {
-                                      "text": "median agent session, against 119.8 s for Astro 7.4.13 · Culm 2026-12-05, Astro 2026-11-26"
+                                      "text": "median agent session, against 119.8 s for Astro 7.4.13"
                                     }
                                   ]
                                 },
@@ -1017,7 +1017,7 @@
                                   "level": "p",
                                   "runs": [
                                     {
-                                      "text": "code tokens per page, against 241.6 for A2UI · 2026-12-05 · verdict and ruling below"
+                                      "text": "code tokens per page, against 241.6 for A2UI · verdict and ruling below"
                                     }
                                   ]
                                 },
@@ -1871,7 +1871,7 @@
                                       "level": "p",
                                       "runs": [
                                         {
-                                          "text": "Recorded 2026-11-26: Culm 68.29 s"
+                                          "text": "Median of 4 briefs"
                                         }
                                       ]
                                     },
@@ -2175,7 +2175,7 @@
                                       "level": "p",
                                       "runs": [
                                         {
-                                          "text": "Recorded 2026-11-26: Culm 71.13 s"
+                                          "text": "Median of 4 briefs"
                                         }
                                       ]
                                     },
@@ -2617,7 +2617,7 @@
                                       "level": "p",
                                       "runs": [
                                         {
-                                          "text": "Recorded 2026-11-26: Culm 13,362"
+                                          "text": "What the agent wrote, not what it read"
                                         }
                                       ]
                                     },
@@ -2921,7 +2921,7 @@
                                       "level": "p",
                                       "runs": [
                                         {
-                                          "text": "Recorded 2026-11-26: Culm 12,689"
+                                          "text": "What the agent wrote, not what it read"
                                         }
                                       ]
                                     },
@@ -4109,7 +4109,7 @@
                                       "level": "p",
                                       "runs": [
                                         {
-                                          "text": "Recorded 2026-11-26: Culm 214 ms"
+                                          "text": "390×844, 4× CPU, 150 ms RTT"
                                         }
                                       ]
                                     },
@@ -4413,7 +4413,7 @@
                                       "level": "p",
                                       "runs": [
                                         {
-                                          "text": "Recorded 2026-11-26: Culm 218 ms"
+                                          "text": "390×844, 4× CPU, 150 ms RTT"
                                         }
                                       ]
                                     },
@@ -4855,7 +4855,7 @@
                                       "level": "p",
                                       "runs": [
                                         {
-                                          "text": "Recorded 2026-11-26"
+                                          "text": "A static Astro site needs no script"
                                         }
                                       ]
                                     },
@@ -5159,7 +5159,7 @@
                                       "level": "p",
                                       "runs": [
                                         {
-                                          "text": "Recorded 2026-11-26: Culm 8,768 B"
+                                          "text": "Raw bytes, median"
                                         }
                                       ]
                                     },
@@ -5208,7 +5208,7 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "What both arms passed, and how the designs were judged, 2026-11-26"
+                                  "text": "What both arms passed, and how the designs were judged"
                                 }
                               ]
                             },
@@ -5940,7 +5940,7 @@
                   "level": "p",
                   "runs": [
                     {
-                      "text": "Four static and four motion briefs, built by gpt-6.1-terra at low reasoning. Culm rerun on main 2026-12-05, one session per brief; Astro and Astro + GSAP not rerun (2026-11-26). The design scores were not rerun and favour Astro. Lab results on short briefs, not a framework ranking."
+                      "text": "Four static and four motion briefs, built by gpt-6.1-terra at low reasoning. Culm rerun on main, one session per brief; the Astro and Astro + GSAP figures come from an earlier trial and were not rerun. The design scores were not rerun and favour Astro. Lab results on short briefs, not a framework ranking."
                     }
                   ]
                 },
@@ -6862,7 +6862,7 @@
                   "level": "p",
                   "runs": [
                     {
-                      "text": "Render comparison, 2026-12-05: 270 runs, gpt-6.1-terra. The protocol's verdict is \"advantage not shown\", because the defect half could not be measured; the project owner counts the result as favourable, a ruling made after the results were known."
+                      "text": "Render comparison: 270 runs, gpt-6.1-terra. The protocol's verdict is \"advantage not shown\", because the defect half could not be measured; the project owner counts the result as favourable, a ruling made after the results were known."
                     }
                   ]
                 },
@@ -9675,7 +9675,7 @@
                                       "level": "p",
                                       "runs": [
                                         {
-                                          "text": "of script for a native scroll effect, 2026-11-26"
+                                          "text": "of script for a native scroll effect"
                                         }
                                       ]
                                     },
