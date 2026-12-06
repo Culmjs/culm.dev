@@ -608,15 +608,15 @@
                           "target": "children",
                           "from": {
                             "opacity": 0,
-                            "yPx": 28
+                            "yPx": 20
                           },
                           "to": {
                             "opacity": 1,
                             "yPx": 0
                           },
-                          "durationMs": 600,
-                          "staggerMs": 110,
-                          "ease": "expo-out"
+                          "durationMs": 300,
+                          "staggerMs": 40,
+                          "ease": "ease-out"
                         }
                       ]
                     },
@@ -4312,764 +4312,325 @@
                   "width": 1,
                   "color": "#3F3E39"
                 },
-                "gap": 40
+                "gap": 20
               }
             },
             "children": [
               {
-                "kind": "row",
+                "kind": "text",
+                "props": {
+                  "level": "p",
+                  "runs": [
+                    {
+                      "text": "The rest of Culm"
+                    }
+                  ]
+                },
                 "style": {
                   "base": {
-                    "width": "fill",
-                    "align": "stretch",
-                    "gap": 40
-                  },
-                  "phone": {
-                    "direction": "column"
+                    "font": "sys:mono",
+                    "size": 13,
+                    "color": "#FF9400",
+                    "letterSpacing": 0.04
                   }
                 },
-                "children": [
-                  {
-                    "kind": "column",
-                    "slot": {
-                      "grow": 1,
-                      "basis": {
-                        "n": 50,
-                        "unit": "%"
-                      }
-                    },
-                    "children": [
-                      {
-                        "kind": "text",
-                        "props": {
-                          "level": "h2",
-                          "runs": [
-                            {
-                              "text": "Every feature."
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 50,
-                            "weight": 800,
-                            "lineHeight": 1.02,
-                            "letterSpacing": -0.03,
-                            "balance": true,
-                            "fluidSize": {
-                              "min": 32,
-                              "max": 50
-                            }
-                          }
-                        },
-                        "id": "p2n5k"
-                      }
-                    ],
-                    "id": "p2n5j"
-                  },
-                  {
-                    "kind": "column",
-                    "slot": {
-                      "grow": 1,
-                      "basis": {
-                        "n": 50,
-                        "unit": "%"
-                      }
-                    },
-                    "children": [
-                      {
-                        "kind": "text",
-                        "slot": {
-                          "align": "start"
-                        },
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "The rest of Culm, one page each."
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 18,
-                            "lineHeight": 1.5,
-                            "color": "#ADA897",
-                            "maxWidth": {
-                              "n": 560,
-                              "unit": "px"
-                            }
-                          }
-                        },
-                        "id": "p2n5m"
-                      }
-                    ],
-                    "id": "p2n5l"
-                  }
-                ],
                 "id": "p2n5i"
               },
               {
-                "kind": "column",
+                "kind": "row",
                 "style": {
                   "base": {
-                    "gap": 18,
-                    "width": "fill"
+                    "gap": 12,
+                    "wrap": true,
+                    "align": "center"
+                  },
+                  "phone": {
+                    "direction": "row"
                   }
                 },
                 "children": [
                   {
-                    "kind": "text",
+                    "kind": "button",
                     "props": {
-                      "level": "p",
-                      "runs": [
-                        {
-                          "text": "Authoring",
-                          "link": {
-                            "page": "/agents"
-                          },
-                          "style": {
-                            "color": "#FF9400",
-                            "weight": 700
-                          }
-                        },
-                        {
-                          "text": "   "
-                        },
-                        {
-                          "text": "6 MCP tools",
-                          "style": {
-                            "color": "#FFF9DF",
-                            "weight": 700
-                          }
-                        },
-                        {
-                          "text": " describe, write, find, measure, render, build."
-                        },
-                        {
-                          "text": "   "
-                        },
-                        {
-                          "text": "32 edits",
-                          "style": {
-                            "color": "#FFF9DF",
-                            "weight": 700
-                          }
-                        },
-                        {
-                          "text": " in one write, saved whole or not at all."
-                        },
-                        {
-                          "text": "   "
-                        },
-                        {
-                          "text": "31 checks",
-                          "style": {
-                            "color": "#FFF9DF",
-                            "weight": 700
-                          }
-                        },
-                        {
-                          "text": " of the rendered layout at 1280, 834 and 390 px, light and dark."
-                        },
-                        {
-                          "text": "   "
-                        },
-                        {
-                          "text": "11 to 96 px",
-                          "style": {
-                            "color": "#FFF9DF",
-                            "weight": 700
-                          }
-                        },
-                        {
-                          "text": " a text range the site enforces; a broken rule saves nothing."
-                        },
-                        {
-                          "text": "   "
-                        },
-                        {
-                          "text": "required",
-                          "style": {
-                            "color": "#FFF9DF",
-                            "weight": 700
-                          }
-                        },
-                        {
-                          "text": " content cannot be removed, hidden or emptied."
-                        },
-                        {
-                          "text": "   "
-                        },
-                        {
-                          "text": "restore",
-                          "style": {
-                            "color": "#FFF9DF",
-                            "weight": 700
-                          }
-                        },
-                        {
-                          "text": " any revision as a new one, and diff two."
-                        },
-                        {
-                          "text": "   "
-                        },
-                        {
-                          "text": "--full",
-                          "style": {
-                            "color": "#FFF9DF",
-                            "weight": 700
-                          }
-                        },
-                        {
-                          "text": " imports HTML and CSS, literal JSX or JSONC."
-                        }
-                      ]
+                      "label": "Authoring",
+                      "link": {
+                        "page": "/agents"
+                      }
                     },
                     "style": {
                       "base": {
-                        "size": 19,
-                        "lineHeight": 1.55,
-                        "color": "#ADA897"
+                        "bg": "#262626",
+                        "color": "#FFF9DF",
+                        "radius": 0,
+                        "padding": [
+                          13,
+                          22,
+                          13,
+                          22
+                        ],
+                        "weight": 600,
+                        "size": 16,
+                        "border": {
+                          "width": 1,
+                          "color": "#77746A"
+                        }
+                      },
+                      "hover": {
+                        "border": {
+                          "width": 1,
+                          "color": "#FF9400"
+                        }
+                      }
+                    },
+                    "id": "p2n5k"
+                  },
+                  {
+                    "kind": "button",
+                    "props": {
+                      "label": "WebMCP",
+                      "link": {
+                        "page": "/webmcp"
+                      }
+                    },
+                    "style": {
+                      "base": {
+                        "bg": "#262626",
+                        "color": "#FFF9DF",
+                        "radius": 0,
+                        "padding": [
+                          13,
+                          22,
+                          13,
+                          22
+                        ],
+                        "weight": 600,
+                        "size": 16,
+                        "border": {
+                          "width": 1,
+                          "color": "#77746A"
+                        }
+                      },
+                      "hover": {
+                        "border": {
+                          "width": 1,
+                          "color": "#FF9400"
+                        }
+                      }
+                    },
+                    "id": "p2n5l"
+                  },
+                  {
+                    "kind": "button",
+                    "props": {
+                      "label": "Generative UI",
+                      "link": {
+                        "page": "/generative-ui"
+                      }
+                    },
+                    "style": {
+                      "base": {
+                        "bg": "#262626",
+                        "color": "#FFF9DF",
+                        "radius": 0,
+                        "padding": [
+                          13,
+                          22,
+                          13,
+                          22
+                        ],
+                        "weight": 600,
+                        "size": 16,
+                        "border": {
+                          "width": 1,
+                          "color": "#77746A"
+                        }
+                      },
+                      "hover": {
+                        "border": {
+                          "width": 1,
+                          "color": "#FF9400"
+                        }
+                      }
+                    },
+                    "id": "p2n5m"
+                  },
+                  {
+                    "kind": "button",
+                    "props": {
+                      "label": "Reading",
+                      "link": {
+                        "page": "/reading"
+                      }
+                    },
+                    "style": {
+                      "base": {
+                        "bg": "#262626",
+                        "color": "#FFF9DF",
+                        "radius": 0,
+                        "padding": [
+                          13,
+                          22,
+                          13,
+                          22
+                        ],
+                        "weight": 600,
+                        "size": 16,
+                        "border": {
+                          "width": 1,
+                          "color": "#77746A"
+                        }
+                      },
+                      "hover": {
+                        "border": {
+                          "width": 1,
+                          "color": "#FF9400"
+                        }
+                      }
+                    },
+                    "id": "p2n5n"
+                  },
+                  {
+                    "kind": "button",
+                    "props": {
+                      "label": "Motion and graphics",
+                      "link": {
+                        "page": "/motion"
+                      }
+                    },
+                    "style": {
+                      "base": {
+                        "bg": "#262626",
+                        "color": "#FFF9DF",
+                        "radius": 0,
+                        "padding": [
+                          13,
+                          22,
+                          13,
+                          22
+                        ],
+                        "weight": 600,
+                        "size": 16,
+                        "border": {
+                          "width": 1,
+                          "color": "#77746A"
+                        }
+                      },
+                      "hover": {
+                        "border": {
+                          "width": 1,
+                          "color": "#FF9400"
+                        }
                       }
                     },
                     "id": "p2n5o"
                   },
                   {
-                    "kind": "text",
+                    "kind": "button",
                     "props": {
-                      "level": "p",
-                      "runs": [
-                        {
-                          "text": "The document",
-                          "link": {
-                            "page": "/agents"
-                          },
-                          "style": {
-                            "color": "#FF9400",
-                            "weight": 700
-                          }
-                        },
-                        {
-                          "text": "   "
-                        },
-                        {
-                          "text": "one JSON document",
-                          "style": {
-                            "color": "#FFF9DF",
-                            "weight": 700
-                          }
-                        },
-                        {
-                          "text": " compiled to static HTML and CSS, the same bytes every time."
-                        },
-                        {
-                          "text": "   "
-                        },
-                        {
-                          "text": "layers",
-                          "style": {
-                            "color": "#FFF9DF",
-                            "weight": 700
-                          }
-                        },
-                        {
-                          "text": " for tablet, phone, dark mode, hover, focus and declared states on every node."
-                        },
-                        {
-                          "text": "   "
-                        },
-                        {
-                          "text": "rows",
-                          "style": {
-                            "color": "#FFF9DF",
-                            "weight": 700
-                          }
-                        },
-                        {
-                          "text": " checked against declared fields before anything compiles."
-                        },
-                        {
-                          "text": "   "
-                        },
-                        {
-                          "text": "live data",
-                          "style": {
-                            "color": "#FFF9DF",
-                            "weight": 700
-                          }
-                        },
-                        {
-                          "text": " lists, saving forms and sign-in, in the visitor's browser."
-                        },
-                        {
-                          "text": "   "
-                        },
-                        {
-                          "text": "16,000 B",
-                          "style": {
-                            "color": "#FFF9DF",
-                            "weight": 700
-                          }
-                        },
-                        {
-                          "text": " of CSS a page by default, 2,000 elements, 12 levels."
-                        }
-                      ]
+                      "label": "Trust",
+                      "link": {
+                        "page": "/trust"
+                      }
                     },
                     "style": {
                       "base": {
-                        "size": 19,
-                        "lineHeight": 1.55,
-                        "color": "#ADA897"
+                        "bg": "#262626",
+                        "color": "#FFF9DF",
+                        "radius": 0,
+                        "padding": [
+                          13,
+                          22,
+                          13,
+                          22
+                        ],
+                        "weight": 600,
+                        "size": 16,
+                        "border": {
+                          "width": 1,
+                          "color": "#77746A"
+                        }
+                      },
+                      "hover": {
+                        "border": {
+                          "width": 1,
+                          "color": "#FF9400"
+                        }
                       }
                     },
                     "id": "p2n5p"
                   },
                   {
-                    "kind": "text",
+                    "kind": "button",
                     "props": {
-                      "level": "p",
-                      "runs": [
-                        {
-                          "text": "Hosting the MCP server",
-                          "link": {
-                            "page": "/agents"
-                          },
-                          "style": {
-                            "color": "#FF9400",
-                            "weight": 700
-                          }
-                        },
-                        {
-                          "text": "   "
-                        },
-                        {
-                          "text": "401",
-                          "style": {
-                            "color": "#FFF9DF",
-                            "weight": 700
-                          }
-                        },
-                        {
-                          "text": " before any tool runs, with your own sign-in."
-                        },
-                        {
-                          "text": "   "
-                        },
-                        {
-                          "text": "7 rules",
-                          "style": {
-                            "color": "#FFF9DF",
-                            "weight": 700
-                          }
-                        },
-                        {
-                          "text": " refused for every remote caller."
-                        },
-                        {
-                          "text": "   "
-                        },
-                        {
-                          "text": "agents",
-                          "style": {
-                            "color": "#FFF9DF",
-                            "weight": 700
-                          }
-                        },
-                        {
-                          "text": " no remote caller can turn tools on."
-                        }
-                      ]
+                      "label": "Every number",
+                      "link": {
+                        "page": "/compare"
+                      }
                     },
                     "style": {
                       "base": {
-                        "size": 19,
-                        "lineHeight": 1.55,
-                        "color": "#ADA897"
+                        "bg": "#262626",
+                        "color": "#FFF9DF",
+                        "radius": 0,
+                        "padding": [
+                          13,
+                          22,
+                          13,
+                          22
+                        ],
+                        "weight": 600,
+                        "size": 16,
+                        "border": {
+                          "width": 1,
+                          "color": "#77746A"
+                        }
+                      },
+                      "hover": {
+                        "border": {
+                          "width": 1,
+                          "color": "#FF9400"
+                        }
                       }
                     },
                     "id": "p2n5q"
                   },
                   {
-                    "kind": "text",
+                    "kind": "button",
                     "props": {
-                      "level": "p",
-                      "runs": [
-                        {
-                          "text": "WebMCP",
-                          "link": {
-                            "page": "/webmcp"
-                          },
-                          "style": {
-                            "color": "#FF9400",
-                            "weight": 700
-                          }
-                        },
-                        {
-                          "text": "   "
-                        },
-                        {
-                          "text": "6 origins",
-                          "style": {
-                            "color": "#FFF9DF",
-                            "weight": 700
-                          }
-                        },
-                        {
-                          "text": " live form, static form, live load, click, layer, island act."
-                        },
-                        {
-                          "text": "   "
-                        },
-                        {
-                          "text": "culm agents on",
-                          "style": {
-                            "color": "#FFF9DF",
-                            "weight": 700
-                          }
-                        },
-                        {
-                          "text": " a person, typing the site's name."
-                        },
-                        {
-                          "text": "   "
-                        },
-                        {
-                          "text": "3,000 B",
-                          "style": {
-                            "color": "#FFF9DF",
-                            "weight": 700
-                          }
-                        },
-                        {
-                          "text": " ceiling of the tool script."
-                        },
-                        {
-                          "text": "   "
-                        },
-                        {
-                          "text": "experimental",
-                          "style": {
-                            "color": "#FFF9DF",
-                            "weight": 700
-                          }
-                        },
-                        {
-                          "text": " Chromium with the testing flag only."
-                        }
-                      ]
+                      "label": "Every feature, in facts",
+                      "link": {
+                        "page": "/"
+                      }
                     },
                     "style": {
                       "base": {
-                        "size": 19,
-                        "lineHeight": 1.55,
-                        "color": "#ADA897"
+                        "bg": "#262626",
+                        "color": "#FFF9DF",
+                        "radius": 0,
+                        "padding": [
+                          13,
+                          22,
+                          13,
+                          22
+                        ],
+                        "weight": 600,
+                        "size": 16,
+                        "border": {
+                          "width": 1,
+                          "color": "#77746A"
+                        }
+                      },
+                      "hover": {
+                        "border": {
+                          "width": 1,
+                          "color": "#FF9400"
+                        }
                       }
                     },
                     "id": "p2n5r"
-                  },
-                  {
-                    "kind": "text",
-                    "props": {
-                      "level": "p",
-                      "runs": [
-                        {
-                          "text": "Generative UI",
-                          "link": {
-                            "page": "/generative-ui"
-                          },
-                          "style": {
-                            "color": "#FF9400",
-                            "weight": 700
-                          }
-                        },
-                        {
-                          "text": "   "
-                        },
-                        {
-                          "text": "500 lines",
-                          "style": {
-                            "color": "#FFF9DF",
-                            "weight": 700
-                          }
-                        },
-                        {
-                          "text": " a stream; a refused line changes nothing and the stream goes on."
-                        },
-                        {
-                          "text": "   "
-                        },
-                        {
-                          "text": "6,000 characters",
-                          "style": {
-                            "color": "#FFF9DF",
-                            "weight": 700
-                          }
-                        },
-                        {
-                          "text": " of surface description for the model."
-                        },
-                        {
-                          "text": "   "
-                        },
-                        {
-                          "text": "1 tool",
-                          "style": {
-                            "color": "#FFF9DF",
-                            "weight": 700
-                          }
-                        },
-                        {
-                          "text": " culm_surface_event, all an MCP Apps view calls."
-                        }
-                      ]
-                    },
-                    "style": {
-                      "base": {
-                        "size": 19,
-                        "lineHeight": 1.55,
-                        "color": "#ADA897"
-                      }
-                    },
-                    "id": "p2n5s"
-                  },
-                  {
-                    "kind": "text",
-                    "props": {
-                      "level": "p",
-                      "runs": [
-                        {
-                          "text": "Reading",
-                          "link": {
-                            "page": "/reading"
-                          },
-                          "style": {
-                            "color": "#FF9400",
-                            "weight": 700
-                          }
-                        },
-                        {
-                          "text": "   "
-                        },
-                        {
-                          "text": "index.html.md",
-                          "style": {
-                            "color": "#FFF9DF",
-                            "weight": 700
-                          }
-                        },
-                        {
-                          "text": " a Markdown twin beside every page."
-                        },
-                        {
-                          "text": "   "
-                        },
-                        {
-                          "text": "llms.txt",
-                          "style": {
-                            "color": "#FFF9DF",
-                            "weight": 700
-                          }
-                        },
-                        {
-                          "text": " one link per page."
-                        },
-                        {
-                          "text": "   "
-                        },
-                        {
-                          "text": "features.llms",
-                          "style": {
-                            "color": "#FFF9DF",
-                            "weight": 700
-                          }
-                        },
-                        {
-                          "text": " one setting, on for new projects."
-                        }
-                      ]
-                    },
-                    "style": {
-                      "base": {
-                        "size": 19,
-                        "lineHeight": 1.55,
-                        "color": "#ADA897"
-                      }
-                    },
-                    "id": "p2n5t"
-                  },
-                  {
-                    "kind": "text",
-                    "props": {
-                      "level": "p",
-                      "runs": [
-                        {
-                          "text": "Motion, GPU, graphics",
-                          "link": {
-                            "page": "/motion"
-                          },
-                          "style": {
-                            "color": "#FF9400",
-                            "weight": 700
-                          }
-                        },
-                        {
-                          "text": "   "
-                        },
-                        {
-                          "text": "6 triggers",
-                          "style": {
-                            "color": "#FFF9DF",
-                            "weight": 700
-                          }
-                        },
-                        {
-                          "text": " load, enter-view, hover, press, scroll, pointer-x."
-                        },
-                        {
-                          "text": "   "
-                        },
-                        {
-                          "text": "304 B",
-                          "style": {
-                            "color": "#FFF9DF",
-                            "weight": 700
-                          }
-                        },
-                        {
-                          "text": " of script for a native scroll effect, 2026-11-26."
-                        },
-                        {
-                          "text": "   "
-                        },
-                        {
-                          "text": "4,096 B",
-                          "style": {
-                            "color": "#FFF9DF",
-                            "weight": 700
-                          }
-                        },
-                        {
-                          "text": " of checked GLSL a shader."
-                        },
-                        {
-                          "text": "   "
-                        },
-                        {
-                          "text": "512 B",
-                          "style": {
-                            "color": "#FFF9DF",
-                            "weight": 700
-                          }
-                        },
-                        {
-                          "text": " at most for a WebAssembly field, no imports."
-                        },
-                        {
-                          "text": "   "
-                        },
-                        {
-                          "text": "PNG, WebP, SVG",
-                          "style": {
-                            "color": "#FFF9DF",
-                            "weight": 700
-                          }
-                        },
-                        {
-                          "text": " from any node, with render."
-                        }
-                      ]
-                    },
-                    "style": {
-                      "base": {
-                        "size": 19,
-                        "lineHeight": 1.55,
-                        "color": "#ADA897"
-                      }
-                    },
-                    "id": "p2n5u"
-                  },
-                  {
-                    "kind": "text",
-                    "props": {
-                      "level": "p",
-                      "runs": [
-                        {
-                          "text": "Trust",
-                          "link": {
-                            "page": "/trust"
-                          },
-                          "style": {
-                            "color": "#FF9400",
-                            "weight": 700
-                          }
-                        },
-                        {
-                          "text": "   "
-                        },
-                        {
-                          "text": "1 writer",
-                          "style": {
-                            "color": "#FFF9DF",
-                            "weight": 700
-                          }
-                        },
-                        {
-                          "text": " and one escape for every byte of HTML."
-                        },
-                        {
-                          "text": "   "
-                        },
-                        {
-                          "text": "1 policy",
-                          "style": {
-                            "color": "#FFF9DF",
-                            "weight": 700
-                          }
-                        },
-                        {
-                          "text": " scripts allowed by hash only."
-                        },
-                        {
-                          "text": "   "
-                        },
-                        {
-                          "text": "3 kinds of island",
-                          "style": {
-                            "color": "#FFF9DF",
-                            "weight": 700
-                          }
-                        },
-                        {
-                          "text": " declarative, in-page, framed."
-                        },
-                        {
-                          "text": "   "
-                        },
-                        {
-                          "text": "culm approve",
-                          "style": {
-                            "color": "#FFF9DF",
-                            "weight": 700
-                          }
-                        },
-                        {
-                          "text": " a person types the package name; the lock file holds it."
-                        }
-                      ]
-                    },
-                    "style": {
-                      "base": {
-                        "size": 19,
-                        "lineHeight": 1.55,
-                        "color": "#ADA897"
-                      }
-                    },
-                    "id": "p2n5v"
                   }
                 ],
-                "id": "p2n5n"
+                "id": "p2n5j"
               }
             ],
             "id": "p2n5h"

@@ -1,24 +1,40 @@
 // One page per large feature: /agents, /webmcp, /generative-ui, /reading, /motion, /trust.
 // Every statement is from a behaviour reference in core/docs; every number names its record and its date.
-import { SCRIPT_BYTES, toLink, bars, multiples, C, MONO, GH, px, pct, PADX, tx, col, row, box, grid, link, btn, h2, lead, section, frame, code, T, DOCS, REC, LINE, PAD, ROWPAD, twoUp, half, padded, headPair, paneLabel, hrow, kicker, spec, specs, display, h2big, modelNote, NOLEFT } from './lib.mjs'
+import { SCRIPT_BYTES, tabList, panel, toLink, bars, multiples, C, MONO, GH, px, pct, PADX, tx, col, row, box, grid, link, btn, h2, lead, section, frame, code, T, DOCS, REC, LINE, PAD, ROWPAD, twoUp, half, padded, headPair, paneLabel, hrow, kicker, spec, specs, display, h2big, modelNote, NOLEFT } from './lib.mjs'
 import { authoringFlow, webmcpFlow, genuiFlow, readingFlow, hostingFlow } from './flows.mjs'
 
 // ---------------------------------------------------------------- shared parts
-/** Every feature as concrete facts (a count, a limit, a file, a command), grouped by the page that tells it. Shown on the home page and at the foot of every feature page. */
+/**
+ * Every feature as concrete facts (a count, a limit, a file or a command), one tab per area. Each fact is a big value and a short label.
+ * Shown on the home page and at the foot of every feature page. Every fact is from a behaviour reference in core/docs.
+ */
 export const FACTS = [
-  ['/agents', 'Authoring', [['6 MCP tools', 'describe, write, find, measure, render, build'], ['32 edits', 'in one write, saved whole or not at all'], ['31 checks', 'of the rendered layout at 1280, 834 and 390 px, light and dark'], ['11 to 96 px', 'a text range the site enforces; a broken rule saves nothing'], ['required', 'content cannot be removed, hidden or emptied'], ['restore', 'any revision as a new one, and diff two'], ['--full', 'imports HTML and CSS, literal JSX or JSONC']]],
-  ['/agents', 'The document', [['one JSON document', 'compiled to static HTML and CSS, the same bytes every time'], ['layers', 'for tablet, phone, dark mode, hover, focus and declared states on every node'], ['rows', 'checked against declared fields before anything compiles'], ['live data', 'lists, saving forms and sign-in, in the visitor\'s browser'], ['16,000 B', 'of CSS a page by default, 2,000 elements, 12 levels']]],
-  ['/agents', 'Hosting the MCP server', [['401', 'before any tool runs, with your own sign-in'], ['7 rules', 'refused for every remote caller'], ['agents', 'no remote caller can turn tools on']]],
-  ['/webmcp', 'WebMCP', [['6 origins', 'live form, static form, live load, click, layer, island act'], ['culm agents on', 'a person, typing the site\'s name'], ['3,000 B', 'ceiling of the tool script'], ['experimental', 'Chromium with the testing flag only']]],
-  ['/generative-ui', 'Generative UI', [['500 lines', 'a stream; a refused line changes nothing and the stream goes on'], ['6,000 characters', 'of surface description for the model'], ['1 tool', 'culm_surface_event, all an MCP Apps view calls']]],
-  ['/reading', 'Reading', [['index.html.md', 'a Markdown twin beside every page'], ['llms.txt', 'one link per page'], ['features.llms', 'one setting, on for new projects']]],
-  ['/motion', 'Motion, GPU, graphics', [['6 triggers', 'load, enter-view, hover, press, scroll, pointer-x'], ['304 B', 'of script for a native scroll effect, 2026-11-26'], ['4,096 B', 'of checked GLSL a shader'], ['512 B', 'at most for a WebAssembly field, no imports'], ['PNG, WebP, SVG', 'from any node, with render']]],
-  ['/trust', 'Trust', [['1 writer', 'and one escape for every byte of HTML'], ['1 policy', 'scripts allowed by hash only'], ['3 kinds of island', 'declarative, in-page, framed'], ['culm approve', 'a person types the package name; the lock file holds it']]],
+  ['authoring', 'Authoring', '/agents', 'An agent edits the site over MCP, and every write is checked before it is saved.', [['6', 'MCP tools: describe, write, find, measure, render, build'], ['32', 'edits in one write, saved whole or not at all'], ['31', 'checks of the rendered layout at 1280, 834 and 390 px, light and dark'], ['11 to 96 px', 'a text range the site enforces; a broken rule saves nothing'], ['required', 'content cannot be removed, hidden or emptied'], ['restore', 'any revision as a new one, and diff two'], ['--full', 'imports HTML and CSS, literal JSX or JSONC']]],
+  ['document', 'The document', '/agents', 'One JSON document, compiled to static HTML and CSS, the same bytes every time.', [['layers', 'for tablet, phone, dark mode, hover, focus and declared states on every node'], ['rows', 'checked against declared fields before anything compiles'], ['live data', 'lists, saving forms and sign-in, in the visitor\'s browser'], ['16,000 B', 'of CSS a page by default, 2,000 elements, 12 levels']]],
+  ['hosting', 'Hosting the MCP server', '/agents', 'Serve Culm\'s MCP server over your own transport and sign-in, with its guards.', [['401', 'before any tool runs, with your own sign-in'], ['7', 'rules refused for every remote caller'], ['agents', 'no remote caller can turn tools on']]],
+  ['webmcp', 'WebMCP', '/webmcp', 'Forms, loads, clicks and island acts declared as tools for a visiting agent. Experimental.', [['6', 'origins: live form, static form, live load, click, layer, island act'], ['culm agents on', 'a person, typing the site\'s name'], ['3,000 B', 'ceiling of the tool script'], ['experimental', 'Chromium with the testing flag only']]],
+  ['genui', 'Generative UI', '/generative-ui', 'A product\'s model streams a page, and each line is checked before it reaches the screen.', [['500', 'lines a stream; a refused line changes nothing and the stream goes on'], ['6,000', 'characters of surface description for the model'], ['1', 'tool, culm_surface_event, all an MCP Apps view calls']]],
+  ['reading', 'Reading', '/reading', 'A reader with no browser fetches Markdown, not HTML.', [['index.html.md', 'a Markdown twin beside every page'], ['llms.txt', 'one link per page'], ['features.llms', 'one setting, on for new projects']]],
+  ['motion', 'Motion and graphics', '/motion', 'Motion is a field on the node; GPU regions and graphics are opt-in nodes too.', [['6', 'triggers: load, enter-view, hover, press, scroll, pointer-x'], ['304 B', 'of script for a native scroll effect, 2026-11-26'], ['4,096 B', 'of checked GLSL a shader'], ['512 B', 'at most for a WebAssembly field, no imports'], ['PNG, WebP, SVG', 'from any node, with render']]],
+  ['trust', 'Trust', '/trust', 'Safe output by construction, and the limits written down beside it.', [['1', 'writer and one escape for every byte of HTML'], ['1', 'policy: scripts allowed by hash only'], ['3', 'kinds of island: declarative, in-page, framed'], ['culm approve', 'a person types the package name; the lock file holds it']]],
 ]
-const factLine = ([to, name, facts]) =>
-  tx('p', [{ text: name, link: toLink(to), style: { color: C.amber, weight: 700 } }, ...facts.flatMap(([k, v]) => [{ text: '   ' }, { text: k, style: { color: C.text, weight: 700 } }, { text: ' ' + v + '.' }])], T.fact)
-export const featureIndex = (title = 'Every feature, in facts.', text = 'A count, a limit, a file or a command for each. The name at the start of a line opens its page.') =>
-  section([headPair(title, text), col(FACTS.map(factLine), { gap: 18, width: 'fill' })])
+// A panel plays when its tab is chosen: the facts rise in quick turn (a motion triggered by the tab state).
+const factsIn = (key) => ({ trigger: { state: 'area', is: key }, steps: [{ target: 'children', from: { opacity: 0, yPx: 12 }, to: { opacity: 1, yPx: 0 }, durationMs: 250, staggerMs: 30, ease: 'ease-out' }] })
+const factPanel = ([key, , to, line, facts]) =>
+  panel('area', key, [
+    tx('p', line, T.big, { phone: { size: 22 } }),
+    row(facts.map(([value, label]) => col([tx('p', value, T.factBig), tx('p', label, T.factLabel)], { gap: 6 })), { gap: 40, wrap: true, width: 'fill', align: 'start' }, { phone: { gap: 24 }, motion: factsIn(key) }),
+    btn('Open the page', to),
+  ], { gap: 28 })
+export const featureIndex = (title = 'Every feature, in facts.', text = 'A count, a limit, a file or a command for each area. Choose an area.') =>
+  section([
+    headPair(title, text),
+    col([tabList('area', FACTS.map(([k, name]) => [k, name])), col(FACTS.map(factPanel), { padding: [32, PADX, 36, PADX], width: 'fill' })], { border: LINE, width: 'fill' }, { state: [{ name: 'area', values: FACTS.map(([k]) => k), initial: 'authoring' }] }),
+  ])
+
+/** The foot of a feature page: every other page, one button each. The full facts are on the home page. */
+const PAGES = [['Authoring', '/agents'], ['WebMCP', '/webmcp'], ['Generative UI', '/generative-ui'], ['Reading', '/reading'], ['Motion and graphics', '/motion'], ['Trust', '/trust'], ['Every number', '/compare'], ['Every feature, in facts', '/']]
+const moreFeatures = () => section([kicker('The rest of Culm'), hrow(PAGES.map(([l, to]) => btn(l, to)), { gap: 12, wrap: true, align: 'center' })], { gap: 20 })
 
 /** The head of a feature page: a number, a display heading and a lead. */
 const pageHead = (num, name, title, text, more = []) =>
@@ -145,7 +161,7 @@ export const agents = () =>
       bounds('Not in Culm', 'Identity, accounts, audit of who called, and the transport. A remote caller can still reach add_package (it cannot approve one), fetching fonts, icons and images, build, measure and render.'),
       docLinks([['Hosting recipe', DOCS + '/hosting-mcp'], ['The exit test', REC + 'stage-10b-exit.md']]),
     ]),
-    featureIndex('Every feature.', 'The rest of Culm, one page each.'),
+    moreFeatures(),
   ])
 
 // ---------------------------------------------------------------- /webmcp
@@ -200,7 +216,7 @@ export const webmcp = () =>
       bounds('Not prevented', 'Once tools are on, an agent can declare a send tool that submits without the visitor; culm check shows whether each one waits. An agent with a shell or with file access can turn tools on without the command. A send tool on a source that sends cookies acts with the visitor\'s session. There is no limit on tools per page or on description length.'),
       docLinks([['Declared tools', DOCS + '/actions'], ['The plug-in', DOCS + '/webmcp-package'], ['What is not prevented', DOCS + '/actions-what-is-not-prevented']]),
     ]),
-    featureIndex('Every feature.', 'The rest of Culm, one page each.'),
+    moreFeatures(),
   ])
 
 // ---------------------------------------------------------------- /generative-ui
@@ -248,7 +264,7 @@ export const generativeUi = () =>
       ]),
       docLinks([['Generative UI', DOCS + '/generative-ui'], ['MCP Apps view', DOCS + '/generative-ui-mcp-apps-view'], ['Surfaces', DOCS + '/surfaces']]),
     ]),
-    featureIndex('Every feature.', 'The rest of Culm, one page each.'),
+    moreFeatures(),
   ])
 
 // ---------------------------------------------------------------- /reading
@@ -283,12 +299,12 @@ export const reading = () =>
       ]),
       docLinks([['Reading', DOCS + '/reading']]),
     ]),
-    featureIndex('Every feature.', 'The rest of Culm, one page each.'),
+    moreFeatures(),
   ])
 
 // ---------------------------------------------------------------- /motion
 // Scroll-linked and self-targeted, so Culm compiles it to a native CSS view() timeline: no motion script for it.
-const drift = { trigger: 'scroll', steps: [{ target: 'self', from: { xPercent: -3, opacity: 0.6 }, to: { xPercent: 3, opacity: 1 }, durationMs: 1000 }] }
+const drift = { trigger: 'scroll', steps: [{ target: 'self', from: { xPercent: -3, opacity: 0.6 }, to: { xPercent: 3, opacity: 1 }, durationMs: 600 }] }
 export const motion = () =>
   frame([
     pageHead('05', 'Motion, GPU, graphics', 'Motion is a field on the node.', 'Entrances, scroll tracks, pins, split text and pointer effects are checked steps on the node. CSS-only effects ship no timeline script, and every page still reads with JavaScript off and with reduced motion on.'),
@@ -337,7 +353,7 @@ export const motion = () =>
         ['Export', 'render writes any node or section as a checked PNG, WebP or SVG, at og, square or poster size.'],
       ]),
     ]),
-    featureIndex('Every feature.', 'The rest of Culm, one page each.'),
+    moreFeatures(),
   ])
 
 // ---------------------------------------------------------------- /trust
@@ -382,5 +398,5 @@ export const trust = () =>
       bounds('What approval is not', 'Approval is a disclosure, not a safety review. A shell with a pseudo-terminal could still approve a package, as it could edit the lock file by hand.'),
       docLinks([['Packages', DOCS + '/packages']]),
     ]),
-    featureIndex('Every feature.', 'The rest of Culm, one page each.'),
+    moreFeatures(),
   ])

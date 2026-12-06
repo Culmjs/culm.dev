@@ -157,6 +157,10 @@ export const T = {
   stat: { size: 72, weight: 800, letterSpacing: -0.045, lineHeight: 0.9, color: C.amber, nowrap: true, fluidSize: { min: 40, max: 72 } },
   statMute: { size: 72, weight: 800, letterSpacing: -0.045, lineHeight: 0.9, color: C.mute, nowrap: true, fluidSize: { min: 40, max: 72 } },
   big: { size: 32, weight: 600, lineHeight: 1.2 },
+  doorT: { size: 22, weight: 800, letterSpacing: -0.02, lineHeight: 1.15 },
+  doorFig: { size: 32, weight: 800, letterSpacing: -0.03, color: C.amber, nowrap: true },
+  factBig: { size: 40, weight: 800, letterSpacing: -0.03, lineHeight: 1, color: C.amber, nowrap: true },
+  factLabel: { size: 15, lineHeight: 1.45, color: C.mute, maxWidth: px(230) },
   head: { size: 64, weight: 800, letterSpacing: -0.045, lineHeight: 0.95, color: C.amber, nowrap: true, fluidSize: { min: 44, max: 64 } },
   railNum: { font: MONO, size: 13, weight: 700, color: C.amber },
   railNumOn: { font: MONO, size: 13, weight: 700, color: C.bg },
@@ -189,7 +193,7 @@ export const specs = (rows) => col(rows.map(([a, b]) => spec(a, b)), { width: 'f
 export const track = (share, strong, h, motion, id) => box([box([], { width: pct(Math.max(2, Math.round(share / 4) * 4)), height: px(h), bg: strong ? C.amber : C.base }, { ...(motion ? { motion } : {}), ...(id ? { id } : {}) })], { bg: C.inset, height: px(h), overflow: 'clip' }, { slot: { grow: 1 } })
 // A bar slides in from the left of its clipped track when it enters view, each row a little after the one above.
 // The track clips it, so nothing moves outside its box and nothing shifts. With JavaScript off or reduced motion the bar simply stands.
-export const grow = (i) => ({ trigger: 'enter-view', steps: [{ target: 'self', from: { xPercent: -100 }, to: { xPercent: 0 }, durationMs: 900, delayMs: i * 140, ease: 'expo-out' }] })
+export const grow = (i) => ({ trigger: 'enter-view', steps: [{ target: 'self', from: { xPercent: -100 }, to: { xPercent: 0 }, durationMs: 400, delayMs: i * 40, ease: 'ease-out' }] })
 /**
  * A small multiple: one measure, two or three bars on one scale. `rows` is [[name, value, number, strong?]].
  * The first row is Culm. `note` is the line under it (date, conditions).
@@ -221,7 +225,7 @@ export const TONE = {
 }
 export const chip = (label, tone) => tx('p', label, TONE[tone], { keepColor: true })
 // The steps rise in order when the flow enters view: one motion on the spine, staggered over its children (Culm's motion host).
-const STEP_MOTION = { trigger: 'enter-view', steps: [{ target: 'children', from: { opacity: 0, yPx: 28 }, to: { opacity: 1, yPx: 0 }, durationMs: 600, staggerMs: 110, ease: 'expo-out' }] }
+const STEP_MOTION = { trigger: 'enter-view', steps: [{ target: 'children', from: { opacity: 0, yPx: 20 }, to: { opacity: 1, yPx: 0 }, durationMs: 300, staggerMs: 40, ease: 'ease-out' }] }
 
 /**
  * A data flow as one numbered spine, read top to bottom, with what travels at each step.
@@ -264,3 +268,13 @@ export const modelNote = () =>
 
 // Inline script bytes of the built pages that state them, read from dist/ after a build. scripts/check-script-bytes.mjs fails when they drift.
 export const SCRIPT_BYTES = { '/': 9198, '/motion': 304 }
+
+// ---------------------------------------------------------------- tabs: a declared state, buttons that set it, panels shown by it
+const tabButton = (state, value, label) => ({
+  kind: 'button',
+  props: { label, tabs: 'tab' },
+  on: [{ on: 'click', do: { set: state, to: value } }],
+  style: { base: { bg: C.inset, color: C.mute, radius: 0, padding: 16 }, when: [{ state, is: value, decl: { bg: C.bg, color: C.text } }] },
+})
+export const tabList = (state, tabs) => hrow(tabs.map(([v, l]) => tabButton(state, v, l)), { width: 'fill', bg: C.inset, wrap: true, borderBottom: LINE }, { props: { tabs: 'list' } })
+export const panel = (state, value, children, base = {}) => col(children, { hidden: true, width: 'fill', ...base }, { props: { tabs: 'panel' }, when: [{ state, is: value, decl: { hidden: false } }] })

@@ -27,7 +27,7 @@ npm run build    # generates the pages, then writes the site to dist/
 | Path | What it holds |
 | --- | --- |
 | `scripts/marketing.mjs` | The header, the footer, the home page (`/`) and the comparison page (`/compare`). |
-| `scripts/features.mjs` | One page per large feature: `/agents`, `/webmcp`, `/generative-ui`, `/reading`, `/motion`, `/trust`, and `FACTS`, the list of every feature as concrete facts that every page ends with. |
+| `scripts/features.mjs` | One page per large feature: `/agents`, `/webmcp`, `/generative-ui`, `/reading`, `/motion`, `/trust`, and `FACTS`, every feature as concrete facts by area (a big value and a short label each), shown as tabs on the home page. |
 | `scripts/flows.mjs` | The five data flows (authoring, WebMCP, generative UI, reading, hosting the MCP server), as data for `flow()`: each step names its actor and the payload that travels (a declaration, a call, a JSON line, a result). |
 | `scripts/check-script-bytes.mjs` | After a build, checks the inline-script bytes the pages state (`SCRIPT_BYTES` in `lib.mjs`) against `dist/`. Run it after any motion change and update `SCRIPT_BYTES` if it fails. |
 | `scripts/build-site.mjs` | `site.json`: look, fonts, page order and the page list. |
@@ -37,11 +37,11 @@ npm run build    # generates the pages, then writes the site to dist/
 | `assets/`, `fonts/` | Images and the one web font. |
 | `.github/actions/culm` | The action that installs Culm, builds the site and uploads it for GitHub Pages. |
 
-Culm's CSS ceiling is 16,000 bytes a page, and this site keeps the default: `culm.json` sets no `limits.css`. The home page sits about 30 bytes under it (15,798 bytes plus about 170 for the Archivo `@font-face`), so a new distinct style there means removing another, or setting `"limits": { "css": … }` in `culm.json` (on the core repository's main branch, committed locally and not pushed yet when this was written; CI builds Culm from that branch). Nodes with the same style share a class, so every page draws from the same few style objects in `lib.mjs` (`T`, `spec`, `bars`, `bounds`, `flow`); bar widths round to steps of 4% for the same reason. Run `node scripts/css-budget.mjs` after a change. Prefer reusing a style over raising the ceiling: a larger ceiling means more blocking CSS and a slower first paint.
+Culm's CSS ceiling is 16,000 bytes a page by default. This site sets `"limits": { "css": 21100 }` in `culm.json` for the home page alone (about 21,030 bytes with the `@font-face` rule): it carries two tab panels, and each tab button has its own class because its selected style is its own `when` rule. Every other page stays under 16,000. The setting is on the core repository's main branch, committed locally and not pushed yet when this was written; CI builds Culm from that branch. Nodes with the same style share a class, so every page draws from the same few style objects in `lib.mjs` (`T`, `spec`, `bars`, `bounds`, `flow`); bar widths round to steps of 4% for the same reason. Run `node scripts/css-budget.mjs` after a change. Prefer reusing a style over raising the ceiling: a larger ceiling means more blocking CSS and a slower first paint.
 
 The diagrams are built from nodes, not from a `shape` diagram, so their step names and payloads are real text: they read top to bottom at every width and appear in each page's Markdown twin. In the diagrams the actor is "an agent such as Claude Opus"; every page that has one says once that Culm calls no model and that the flows are exercised by tests with scripted callers, not measured with Claude Opus.
 
-The front page holds no flow: it is the hero, three pillars (each a heading, headline figures and calls to action) and the feature facts. The numbered flows live on `/agents`, `/webmcp`, `/generative-ui` and `/reading`.
+The front page holds no flow: it is the hero with three pillar doors, the three pillars (each a heading, headline figures and calls to action), and the feature facts as tabs, one per area, each panel a row of big values with short labels and a button to the area's page. Feature pages end with a row of buttons to every other page. The numbered flows live on `/agents`, `/webmcp`, `/generative-ui` and `/reading`.
 
 Motion is Culm's own `motion` field, nothing else. On the home page: the headline's words rise from a mask on load, each pillar heading does the same on entering view, the headline figures rise in turn, and the comparison panel plays when its tab is chosen (a motion whose trigger is the tab state, `{ state: 'bench', is: <tab> }`: the two sides rise and the four bars slide in from their clipped tracks). Buttons have a hover layer. On the pillar pages each flow's steps rise in order, and the generative UI bars slide in; the `/motion` diagram drifts on a native CSS scroll timeline. Every page reads with JavaScript off and with reduced motion on: the compiler writes no hidden start state into the CSS (the host sets it, and only under `prefers-reduced-motion: no-preference`; native timelines sit inside `@supports (animation-timeline: view())` and the same query). Keep `ease: 'ease-out'` or few nodes for CSS-compiled motions: each one writes its own keyframes, and `expo-out` writes a long `linear()` curve.
 
@@ -56,3 +56,7 @@ A push to `main` runs `.github/workflows/deploy.yml`: it checks out this reposit
 ## Contributing
 
 See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Motion timings
+
+Keep motion quick: entrances 250 to 400 ms with 20 to 50 ms staggers, a tab change of about 300 ms in all, no delay before the first thing moves, `ease: 'ease-out'`, and nothing over 600 ms (the `/motion` scroll drift is the only 600). Tab panels play through a motion whose trigger is the tab's state (`{ state, is }`).

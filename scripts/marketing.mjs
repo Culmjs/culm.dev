@@ -1,5 +1,5 @@
 // The site header and footer, the home page and the full comparison page.
-import { C, GH, px, pct, PADX, tx, col, row, box, grid, img, link, btn, h1, h2, lead, section, frame, code, T, DOCS, LINE, PAD, ROWPAD, twoUp, half, hrow, headPair, kicker, display, h2big, modelNote, bars, barRows, multiples, SCRIPT_BYTES } from './lib.mjs'
+import { C, GH, px, pct, PADX, tx, col, row, box, grid, img, link, btn, h1, h2, lead, section, frame, code, T, DOCS, LINE, PAD, ROWPAD, twoUp, half, hrow, headPair, kicker, display, h2big, modelNote, bars, barRows, multiples, SCRIPT_BYTES, tabList, panel } from './lib.mjs'
 import { featureIndex } from './features.mjs'
 
 const navLink = (label, to, x = {}) => link(label, to, { size: 15, color: C.mute }, x)
@@ -24,14 +24,6 @@ export const footer = (max = 1200) =>
   )
 
 // ---------------------------------------------------------------- tabs and bars
-const tabButton = (state, value, label) => ({
-  kind: 'button',
-  props: { label, tabs: 'tab' },
-  on: [{ on: 'click', do: { set: state, to: value } }],
-  style: { base: { bg: C.inset, color: C.mute, radius: 0, padding: 16 }, when: [{ state, is: value, decl: { bg: C.bg, color: C.text } }] },
-})
-const tabList = (state, tabs) => hrow(tabs.map(([v, l]) => tabButton(state, v, l)), { width: 'fill', bg: C.inset, wrap: true, borderBottom: LINE }, { props: { tabs: 'list' } })
-const panel = (state, value, children, base = {}) => col(children, { hidden: true, width: 'fill', ...base }, { props: { tabs: 'panel' }, when: [{ state, is: value, decl: { hidden: false } }] })
 
 
 // ---------------------------------------------------------------- home page
@@ -52,8 +44,8 @@ const fillId = (key, n) => 'bf' + key + n
 const onTab = (key) => ({
   trigger: { state: 'bench', is: key },
   steps: [
-    { target: 'children', from: { opacity: 0, yPx: 18 }, to: { opacity: 1, yPx: 0 }, durationMs: 500, staggerMs: 90, ease: 'expo-out' },
-    ...[0, 1, 2, 3].map((n) => ({ target: { id: fillId(key, n) }, from: { xPercent: -100 }, to: { xPercent: 0 }, durationMs: 800, delayMs: 120 + n * 110, ease: 'expo-out' })),
+    { target: 'children', from: { opacity: 0, yPx: 12 }, to: { opacity: 1, yPx: 0 }, durationMs: 220, staggerMs: 40, ease: 'ease-out' },
+    ...[0, 1, 2, 3].map((n) => ({ target: { id: fillId(key, n) }, from: { xPercent: -100 }, to: { xPercent: 0 }, durationMs: 240, delayMs: n * 20, ease: 'ease-out' })),
   ],
 })
 const side = (key, k, [a, an, b, bn, bname, mult, word, note, title]) =>
@@ -74,10 +66,10 @@ const benchPanel = (s) =>
   ], { gap: 24 })
 
 // The headline's words rise out of a mask when the page loads; each pillar heading does the same when it enters view.
-const HEADLINE = { trigger: 'load', steps: [{ target: 'words', from: { yPx: 80 }, to: { yPx: 0 }, durationMs: 900, staggerMs: 70, ease: 'expo-out', mask: true }] }
-const PILLAR = { trigger: 'enter-view', steps: [{ target: 'words', from: { yPx: 60 }, to: { yPx: 0 }, durationMs: 800, staggerMs: 50, ease: 'expo-out', mask: true }] }
+const HEADLINE = { trigger: 'load', steps: [{ target: 'words', from: { yPx: 80 }, to: { yPx: 0 }, durationMs: 350, staggerMs: 20, ease: 'ease-out', mask: true }] }
+const PILLAR = { trigger: 'enter-view', steps: [{ target: 'words', from: { yPx: 60 }, to: { yPx: 0 }, durationMs: 350, staggerMs: 30, ease: 'ease-out', mask: true }] }
 // Headline figures rise and settle in turn when they enter view. Culm has no counting effect, so nothing pretends to count.
-const FIGURES = { trigger: 'enter-view', steps: [{ target: 'children', from: { opacity: 0, yPx: 24, scale: 0.92 }, to: { opacity: 1, yPx: 0, scale: 1 }, durationMs: 700, staggerMs: 110, ease: 'expo-out' }] }
+const FIGURES = { trigger: 'enter-view', steps: [{ target: 'children', from: { opacity: 0, yPx: 16, scale: 0.94 }, to: { opacity: 1, yPx: 0, scale: 1 }, durationMs: 350, staggerMs: 50, ease: 'ease-out' }] }
 
 /** A pillar's headline figures: a large value and a short exact label each, no boxes. */
 const figures = (items, cols = 2) =>
@@ -90,6 +82,25 @@ const figures = (items, cols = 2) =>
 const pillar = (num, title, children) => section([kicker(num), h2big(title, { motion: PILLAR }), ...children], { gap: 36 })
 const ctas = (items) => hrow(items.map(([l, to], i) => (i === 0 ? btn(l, to, true) : btn(l, to))), { gap: 16, wrap: true, align: 'center' })
 
+// The three pillars as doors: a number, a short title that links to the pillar's page, one line, one dated figure.
+// An amber rule on top; on hover the door slides right and the rule turns cream. They come in, in quick turn, on load.
+const DOORS = [
+  ['01', 'Faster agents, fewer output tokens', '/compare', 'The same briefs as Astro, passing the same functional checks.', '52.1 s', 'median agent session, against 119.8 s for Astro 7.4.13 · Culm 2026-12-05, Astro 2026-11-26'],
+  ['02', 'WebMCP tools', '/webmcp', 'Forms and buttons declared as tools for a visiting agent. Experimental.', '0 B', 'changed on any built page while tools are off'],
+  ['03', 'Generative UI', '/generative-ui', 'A product\'s model streams a page, checked line by line.', '72.4', 'code tokens per page, against 241.6 for A2UI · 2026-12-05 · verdict and ruling below'],
+]
+const DOORS_IN = { trigger: 'load', steps: [{ target: 'children', from: { opacity: 0, xPx: 24 }, to: { opacity: 1, xPx: 0 }, durationMs: 300, staggerMs: 50, ease: 'ease-out' }] }
+const door = ([num, title, to, line, value, label]) =>
+  col(
+    [
+      hrow([tx('p', num, T.kicker), link(title + '  →', to, T.doorT, { plain: true })], { gap: 14, align: 'baseline', wrap: true }),
+      tx('p', line, T.note),
+      hrow([tx('p', value, T.doorFig), tx('p', label, T.small, { slot: { grow: 1, basis: px(160) } })], { gap: 14, align: 'center', width: 'fill' }),
+    ],
+    { gap: 10, padding: [18, 20, 20, 20], bg: C.inset, borderTop: { width: 2, color: C.amber }, transition: { what: 'all', ms: 160, ease: 'out' } },
+    { hover: { move: { x: { n: 6, unit: 'px' }, y: { n: 0, unit: 'px' } }, borderTop: { width: 2, color: C.text } } },
+  )
+
 export const home = () =>
   frame([
     // hero
@@ -98,18 +109,14 @@ export const home = () =>
         kicker('Open source · MIT · Node.js 22.18+ · not on npm yet'),
         display([{ text: 'The modern JS framework for the AI era' }, { text: '.', style: { color: C.amber } }], { motion: HEADLINE }),
         twoUp(
-          half([lead('Your agent edits one JSON document. Culm checks every change and compiles static HTML and CSS. No runtime, no hydration.', 560), ctas([['Get started', DOCS], ['Read the docs', DOCS]])], { gap: 24 }),
-          half([
-            tx('p', [{ text: '01  ', style: { color: C.amber } }, { text: 'Agents build faster, with fewer output tokens', link: { page: '/compare' }, style: { color: C.text } }], T.big, { phone: { size: 22 } }),
-            tx('p', [{ text: '02  ', style: { color: C.amber } }, { text: 'WebMCP: your forms and buttons as tools', link: { page: '/webmcp' }, style: { color: C.text } }], T.big, { phone: { size: 22 } }),
-            tx('p', [{ text: '03  ', style: { color: C.amber } }, { text: 'Generative UI, checked line by line', link: { page: '/generative-ui' }, style: { color: C.text } }], T.big, { phone: { size: 22 } }),
-          ], { gap: 14 }),
+          half([lead('Your agent edits one JSON document. Culm checks every change and compiles static HTML and CSS. No runtime, no hydration.', 560), ctas([['Get started', DOCS], ['Read the docs', DOCS]])], { gap: 24, justify: 'between' }),
+          col(DOORS.map(door), { gap: 12, justify: 'between' }, { slot: { grow: 1, basis: pct(50) }, motion: DOORS_IN }),
           { gap: 40 },
         ),
       ],
       { gap: 40, padding: [104, PADX, 88, PADX] },
     ),
-    tx('p', 'Moving on this page: the headline, the pillar headings, the figures and the comparison panel, each a motion field on its node; choosing a tab plays its panel. The page\'s inline script, motion host included, is ' + SCRIPT_BYTES['/'].toLocaleString('en-US') + ' bytes in this build. With JavaScript off or reduced motion on, nothing moves and everything is in place.', { ...T.small, padding: [16, PADX, 16, PADX], borderBottom: LINE, width: 'fill' }),
+    tx('p', 'Moving on this page: the headline, the three doors, the pillar headings, the figures and both tab panels, each a motion field on its node; choosing a tab plays its panel, and no single animation runs longer than 350 ms. The page\'s inline script, motion host included, is ' + SCRIPT_BYTES['/'].toLocaleString('en-US') + ' bytes in this build. With JavaScript off or reduced motion on, nothing moves and everything is in place.', { ...T.small, padding: [16, PADX, 16, PADX], borderBottom: LINE, width: 'fill' }),
 
     pillar('01 · For the agent that builds your site', 'Faster builds. Fewer output tokens. The same functional checks.', [
       col(
