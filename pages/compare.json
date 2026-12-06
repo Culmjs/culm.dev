@@ -16263,6 +16263,9 @@
                         ],
                         "weight": 700,
                         "size": 16
+                      },
+                      "hover": {
+                        "bg": "#FFF9DF"
                       }
                     },
                     "id": "p7nny"

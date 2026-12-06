@@ -4229,6 +4229,9 @@
                         ],
                         "weight": 700,
                         "size": 16
+                      },
+                      "hover": {
+                        "bg": "#FFF9DF"
                       }
                     },
                     "id": "p2n5e"

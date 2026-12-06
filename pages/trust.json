@@ -656,6 +656,9 @@
                         ],
                         "weight": 700,
                         "size": 16
+                      },
+                      "hover": {
+                        "bg": "#FFF9DF"
                       }
                     },
                     "id": "p6nu"
@@ -968,6 +971,9 @@
                         ],
                         "weight": 700,
                         "size": 16
+                      },
+                      "hover": {
+                        "bg": "#FFF9DF"
                       }
                     },
                     "id": "p6n19"
@@ -1280,6 +1286,9 @@
                         ],
                         "weight": 700,
                         "size": 16
+                      },
+                      "hover": {
+                        "bg": "#FFF9DF"
                       }
                     },
                     "id": "p6n1o"

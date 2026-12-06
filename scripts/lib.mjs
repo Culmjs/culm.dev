@@ -59,7 +59,8 @@ export const btn = (label, to, primary = false, x = {}) =>
     primary
       ? { bg: C.amber, color: C.bg, radius: 0, padding: [14, 22, 14, 22], weight: 700, size: 16 }
       : { bg: C.bg, color: C.text, radius: 0, padding: [13, 22, 13, 22], weight: 600, size: 16, border: { width: 1, color: C.edge } },
-    { ...x, props: { label, link: toLink(to), ...(x.props || {}) } },
+    // The hover layer answers the pointer: the amber button turns cream, the outlined one takes an amber edge.
+    { ...x, hover: primary ? { bg: C.text } : { border: { width: 1, color: C.amber } }, props: { label, link: toLink(to), ...(x.props || {}) } },
   )
 export const h1 = (t, max = 64, min = 40, x = {}) =>
   tx('h1', t, { size: max, weight: 800, lineHeight: 0.98, letterSpacing: -0.035, balance: true, fluidSize: { min, max } }, x)
@@ -156,6 +157,7 @@ export const T = {
   stat: { size: 72, weight: 800, letterSpacing: -0.045, lineHeight: 0.9, color: C.amber, nowrap: true, fluidSize: { min: 40, max: 72 } },
   statMute: { size: 72, weight: 800, letterSpacing: -0.045, lineHeight: 0.9, color: C.mute, nowrap: true, fluidSize: { min: 40, max: 72 } },
   big: { size: 32, weight: 600, lineHeight: 1.2 },
+  head: { size: 64, weight: 800, letterSpacing: -0.045, lineHeight: 0.95, color: C.amber, nowrap: true, fluidSize: { min: 44, max: 64 } },
   railNum: { font: MONO, size: 13, weight: 700, color: C.amber },
   railNumOn: { font: MONO, size: 13, weight: 700, color: C.bg },
   packet: { font: MONO, size: 13, lineHeight: 1.6, color: C.amber, nowrap: true, margin: [0, 0, 0, 0] },
@@ -184,7 +186,7 @@ export const spec = (name, what) => tx('p', [{ text: name + '  ', style: { weigh
 export const specs = (rows) => col(rows.map(([a, b]) => spec(a, b)), { width: 'fill', gap: 12 })
 
 /** A bar on a dark track; widths round to whole percents so equal shares reuse one class. */
-export const track = (share, strong, h, motion) => box([box([], { width: pct(Math.max(2, Math.round(share / 4) * 4)), height: px(h), bg: strong ? C.amber : C.base }, motion ? { motion } : {})], { bg: C.inset, height: px(h), overflow: 'clip' }, { slot: { grow: 1 } })
+export const track = (share, strong, h, motion, id) => box([box([], { width: pct(Math.max(2, Math.round(share / 4) * 4)), height: px(h), bg: strong ? C.amber : C.base }, { ...(motion ? { motion } : {}), ...(id ? { id } : {}) })], { bg: C.inset, height: px(h), overflow: 'clip' }, { slot: { grow: 1 } })
 // A bar slides in from the left of its clipped track when it enters view, each row a little after the one above.
 // The track clips it, so nothing moves outside its box and nothing shifts. With JavaScript off or reduced motion the bar simply stands.
 export const grow = (i) => ({ trigger: 'enter-view', steps: [{ target: 'self', from: { xPercent: -100 }, to: { xPercent: 0 }, durationMs: 900, delayMs: i * 140, ease: 'expo-out' }] })
@@ -192,9 +194,10 @@ export const grow = (i) => ({ trigger: 'enter-view', steps: [{ target: 'self', f
  * A small multiple: one measure, two or three bars on one scale. `rows` is [[name, value, number, strong?]].
  * The first row is Culm. `note` is the line under it (date, conditions).
  */
-export const barRows = (rows, animate = false) => {
+export const barRows = (rows, animate = false, idOf) => {
+  const motionOf = typeof animate === 'function' ? animate : animate ? grow : null
   const max = Math.max(...rows.map((r) => r[2])) || 1
-  return rows.map(([name, value, n, strong], i) => hrow([tx('p', name, strong ? T.barName : T.barNameMute), track((n / max) * 100, strong, 14, animate ? grow(i) : undefined), tx('p', value, strong ? T.val : T.valMute)], { gap: 12, width: 'fill', align: 'center' }))
+  return rows.map(([name, value, n, strong], i) => hrow([tx('p', name, strong ? T.barName : T.barNameMute), track((n / max) * 100, strong, 14, motionOf ? motionOf(i) : undefined, idOf ? idOf(i) : undefined), tx('p', value, strong ? T.val : T.valMute)], { gap: 12, width: 'fill', align: 'center' }))
 }
 export const bars = (title, note, rows, animate = false) =>
   col([title ? tx('p', title, T.strong) : null, ...barRows(rows, animate), note ? tx('p', note, T.small) : null], { gap: 8, width: 'fill' })

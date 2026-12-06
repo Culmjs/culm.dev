@@ -1,7 +1,6 @@
 // The site header and footer, the home page and the full comparison page.
 import { C, GH, px, pct, PADX, tx, col, row, box, grid, img, link, btn, h1, h2, lead, section, frame, code, T, DOCS, LINE, PAD, ROWPAD, twoUp, half, hrow, headPair, kicker, display, h2big, modelNote, bars, barRows, multiples, SCRIPT_BYTES } from './lib.mjs'
-import { webmcpFlow, genuiFlow } from './flows.mjs'
-import { featureIndex, renderStats, renderBounds, bounds } from './features.mjs'
+import { featureIndex } from './features.mjs'
 
 const navLink = (label, to, x = {}) => link(label, to, { size: 15, color: C.mute }, x)
 const PHONE_OFF = { hide: { phone: true } }
@@ -47,11 +46,21 @@ const BENCH = [
   { key: 'js', label: 'JavaScript', title: 'JavaScript the built site ships, raw bytes, median', static: ['581 B', 581, '0 B', 0, A, 'Astro', 'ships none: Astro leads', 'Recorded 2026-11-26'], motion: ['7,796 B', 7796, '113,762 B', 113762, G, '14.6×', 'less JavaScript', 'Recorded 2026-11-26: Culm 8,768 B'] },
   { key: 'quality', label: 'Quality', title: 'What both arms passed, and how the designs were judged, 2026-11-26', static: ['8 of 8', 8, '8 of 8', 8, 'Astro', 'Equal', 'functional checks', 'Every site, desktop and phone, none repaired by hand', 'Functional checks'], motion: ['17.875', 17.875, '19.375', 19.375, 'Astro', 'Astro', 'leads on design', 'Blind-judged, out of 20 · 0 wins, 2 ties, 6 losses · not rerun', 'Design score'] },
 ]
-const side = (heading, [a, an, b, bn, bname, mult, word, note, title]) =>
+// A tab's panel plays when its tab is chosen: one motion whose trigger is the panel's state value. The two sides rise in turn
+// and the four bars slide in from the left of their clipped tracks. With JavaScript off or reduced motion, the panel simply shows.
+const fillId = (key, n) => 'bf' + key + n
+const onTab = (key) => ({
+  trigger: { state: 'bench', is: key },
+  steps: [
+    { target: 'children', from: { opacity: 0, yPx: 18 }, to: { opacity: 1, yPx: 0 }, durationMs: 500, staggerMs: 90, ease: 'expo-out' },
+    ...[0, 1, 2, 3].map((n) => ({ target: { id: fillId(key, n) }, from: { xPercent: -100 }, to: { xPercent: 0 }, durationMs: 800, delayMs: 120 + n * 110, ease: 'expo-out' })),
+  ],
+})
+const side = (key, k, [a, an, b, bn, bname, mult, word, note, title]) =>
   col(
     [
-      tx('p', title || heading, T.kicker),
-      ...barRows([['Culm', a, an, true], [bname, b, bn]]),
+      tx('p', title || (k ? 'Motion sites' : 'Static sites'), T.kicker),
+      ...barRows([['Culm', a, an, true], [bname, b, bn]], false, (i) => fillId(key, i + 2 * k)),
       hrow([tx('p', mult, T.stat), tx('p', word, T.strong)], { gap: 14, align: 'end', wrap: true }),
       tx('p', note, T.small),
     ],
@@ -61,11 +70,25 @@ const side = (heading, [a, an, b, bn, bname, mult, word, note, title]) =>
 const benchPanel = (s) =>
   panel('bench', s.key, [
     tx('p', s.title, T.strong),
-    row([side('Static sites', s.static), side('Motion sites', s.motion)], { gap: 48, width: 'fill', align: 'start' }, { phone: { direction: 'column', gap: 32 } }),
+    row([side(s.key, 0, s.static), side(s.key, 1, s.motion)], { gap: 48, width: 'fill', align: 'start' }, { phone: { direction: 'column', gap: 32 }, motion: onTab(s.key) }),
   ], { gap: 24 })
 
-// The headline's words rise out of a mask when the page loads: the boldest motion on the site, and the only one on load.
+// The headline's words rise out of a mask when the page loads; each pillar heading does the same when it enters view.
 const HEADLINE = { trigger: 'load', steps: [{ target: 'words', from: { yPx: 80 }, to: { yPx: 0 }, durationMs: 900, staggerMs: 70, ease: 'expo-out', mask: true }] }
+const PILLAR = { trigger: 'enter-view', steps: [{ target: 'words', from: { yPx: 60 }, to: { yPx: 0 }, durationMs: 800, staggerMs: 50, ease: 'expo-out', mask: true }] }
+// Headline figures rise and settle in turn when they enter view. Culm has no counting effect, so nothing pretends to count.
+const FIGURES = { trigger: 'enter-view', steps: [{ target: 'children', from: { opacity: 0, yPx: 24, scale: 0.92 }, to: { opacity: 1, yPx: 0, scale: 1 }, durationMs: 700, staggerMs: 110, ease: 'expo-out' }] }
+
+/** A pillar's headline figures: a large value and a short exact label each, no boxes. */
+const figures = (items, cols = 2) =>
+  grid(
+    items.map(([value, label]) => col([tx('p', value, T.head), tx('p', label, T.note)], { gap: 10 })),
+    cols,
+    { width: 'fill', gap: 32 },
+    { tabletCols: 2, phoneCols: 1, motion: FIGURES },
+  )
+const pillar = (num, title, children) => section([kicker(num), h2big(title, { motion: PILLAR }), ...children], { gap: 36 })
+const ctas = (items) => hrow(items.map(([l, to], i) => (i === 0 ? btn(l, to, true) : btn(l, to))), { gap: 16, wrap: true, align: 'center' })
 
 export const home = () =>
   frame([
@@ -75,7 +98,7 @@ export const home = () =>
         kicker('Open source · MIT · Node.js 22.18+ · not on npm yet'),
         display([{ text: 'The modern JS framework for the AI era' }, { text: '.', style: { color: C.amber } }], { motion: HEADLINE }),
         twoUp(
-          half([lead('Your agent edits one JSON document. Culm checks every change and compiles static HTML and CSS. No runtime, no hydration.', 560), hrow([btn('Get started', DOCS, true), link('Read the docs', DOCS, { size: 15 })], { gap: 28, wrap: true, align: 'center' })], { gap: 24 }),
+          half([lead('Your agent edits one JSON document. Culm checks every change and compiles static HTML and CSS. No runtime, no hydration.', 560), ctas([['Get started', DOCS], ['Read the docs', DOCS]])], { gap: 24 }),
           half([
             tx('p', [{ text: '01  ', style: { color: C.amber } }, { text: 'Agents build faster, with fewer output tokens', link: { page: '/compare' }, style: { color: C.text } }], T.big, { phone: { size: 22 } }),
             tx('p', [{ text: '02  ', style: { color: C.amber } }, { text: 'WebMCP: your forms and buttons as tools', link: { page: '/webmcp' }, style: { color: C.text } }], T.big, { phone: { size: 22 } }),
@@ -86,51 +109,45 @@ export const home = () =>
       ],
       { gap: 40, padding: [104, PADX, 88, PADX] },
     ),
-    tx('p', 'Moving on this page: the headline\'s words, the steps of each flow and the bars, each a motion field on its node. The page\'s inline script, motion host included, is ' + SCRIPT_BYTES['/'].toLocaleString('en-US') + ' bytes in this build. With JavaScript off or reduced motion on, nothing moves and everything is in place.', { ...T.small, padding: [16, PADX, 16, PADX], borderBottom: LINE, width: 'fill' }
-    ),
+    tx('p', 'Moving on this page: the headline, the pillar headings, the figures and the comparison panel, each a motion field on its node; choosing a tab plays its panel. The page\'s inline script, motion host included, is ' + SCRIPT_BYTES['/'].toLocaleString('en-US') + ' bytes in this build. With JavaScript off or reduced motion on, nothing moves and everything is in place.', { ...T.small, padding: [16, PADX, 16, PADX], borderBottom: LINE, width: 'fill' }),
 
-    // pillar 1: agents build faster
-    section([
-      kicker('01 · For the agent that builds your site'),
-      h2big('Faster builds. Fewer output tokens. The same functional checks.'),
-      lead('One agent built the same briefs with Culm and with Astro. With Culm it writes JSON over MCP, Culm checks every write, and the site compiles to static HTML and CSS.', 760),
+    pillar('01 · For the agent that builds your site', 'Faster builds. Fewer output tokens. The same functional checks.', [
       col(
         [tabList('bench', BENCH.map((s) => [s.key, s.label])), col(BENCH.map(benchPanel), { padding: [32, PADX, 36, PADX], width: 'fill' })],
         { border: LINE, width: 'fill' },
         { id: 'benchtabs', state: [{ name: 'bench', values: BENCH.map((s) => s.key), initial: 'session' }] },
       ),
-      bounds('How these were measured', 'Four static and four motion briefs, built by gpt-6.1-terra at low reasoning and measured in headless Chromium. Culm was rerun on main on 2026-12-05 with one session per brief, so a single draw can move a lot. Astro and Astro + GSAP were not rerun: their figures are from 2026-11-26. The design scores were not rerun and favour Astro. Lab results on short briefs, not a framework ranking.'),
-      hrow([btn('Every row of the comparison', '/compare', true), link('The rerun record', GH + '/blob/main/docs/comparison/stage-10d-astro-rerun.md', { size: 15 }), link('The trial record', GH + '/blob/main/docs/comparison/README.md', { size: 15 })], { gap: 28, wrap: true, align: 'center' }),
+      tx('p', 'Four static and four motion briefs, built by gpt-6.1-terra at low reasoning. Culm rerun on main 2026-12-05, one session per brief; Astro and Astro + GSAP not rerun (2026-11-26). The design scores were not rerun and favour Astro. Lab results on short briefs, not a framework ranking.', { ...T.note, maxWidth: px(820) }, { slot: { align: 'start' } }),
+      ctas([['The full comparison', '/compare'], ['Read the docs', DOCS]]),
     ]),
 
-    // pillar 2: WebMCP
-    section([
-      kicker('02 · WebMCP · experimental'),
-      h2big('Your forms and buttons, as tools.'),
-      lead('A site declares which forms, live loads, clicks and island acts are tools. A person turns them on, and in a browser that has document.modelContext the page registers the ones a visitor can see.', 760),
-      webmcpFlow(),
-      bounds('Where this is proved, and where not', 'Proved only in Chromium launched with the WebMCP testing flag (HeadlessChrome 156). No trial token has been tried. Safari and Firefox were not run. It needs the @culmjs/webmcp plug-in and a person\'s culm agents on. A browser without document.modelContext gets an ordinary page, and nothing measures whether the tools help a visiting agent.'),
-      modelNote(),
-      hrow([btn('WebMCP, step by step', '/webmcp', true), link('Declared tools in the docs', DOCS + '/actions', { size: 15 })], { gap: 28, wrap: true, align: 'center' }),
+    pillar('02 · WebMCP · experimental', 'Your forms and buttons, as tools.', [
+      figures([
+        ['0 B', 'changed on any built page while tools are off: pages and scripts are byte-identical with and without declarations'],
+        ['3', 'tool classes: read, send and page. A form, a live load, a click or an island act can be one'],
+        ['1 person', 'turns tools on, typing the site\'s name at culm agents on. A remote caller never can'],
+        ['Chromium', 'only, launched with the WebMCP testing flag (HeadlessChrome 156). Safari and Firefox not run'],
+      ]),
+      tx('p', 'Experimental, and it needs the @culmjs/webmcp plug-in. A browser without document.modelContext gets an ordinary page. Nothing measures whether the tools help a visiting agent.', { ...T.note, maxWidth: px(820) }, { slot: { align: 'start' } }),
+      ctas([['WebMCP, step by step', '/webmcp'], ['Declared tools in the docs', DOCS + '/actions']]),
     ]),
 
-    // pillar 3: generative UI
-    section([
-      kicker('03 · Generative UI'),
-      h2big('A page a model writes, checked line by line.'),
-      lead('Your product calls its model and passes the text on. Culm applies each line on its own, refuses a bad one with its reason, and the stream goes on. The mount draws the patch and reports what the person does.', 760),
-      genuiFlow(),
-      tx('p', 'The same six briefs, written by one model in three formats: 270 runs, 2026-12-05.', T.strong),
-      renderStats(),
-      renderBounds(),
-      hrow([btn('Generative UI, step by step', '/generative-ui', true), link('The record', GH + '/blob/main/docs/comparison/stage-10d-render.md', { size: 15 })], { gap: 28, wrap: true, align: 'center' }),
+    pillar('03 · Generative UI', 'A page a model writes, checked line by line.', [
+      figures([
+        ['72.4', 'code tokens per page, against 241.6 for A2UI and 614.2 for json-render'],
+        ['0 of 90', 'pages with a defect, against 14 of 90 for A2UI, all on one brief. json-render: also 0'],
+        ['4,315 B', 'renderer, Brotli, against 233,049 B for A2UI and 242,238 B for json-render'],
+        ['1 line', 'one operation per line. Every applied line leaves a valid surface; a refused one changes nothing'],
+      ]),
+      tx('p', 'Render comparison, 2026-12-05: 270 runs, gpt-6.1-terra. The protocol\'s verdict is "advantage not shown", because the defect half could not be measured; the project owner counts the result as favourable, a ruling made after the results were known.', { ...T.note, maxWidth: px(820) }, { slot: { align: 'start' } }),
+      ctas([['Generative UI, step by step', '/generative-ui'], ['The record', GH + '/blob/main/docs/comparison/stage-10d-render.md']]),
     ]),
 
     featureIndex(),
 
     // start
     twoUp(
-      col([h2('Start a site.'), lead('init writes a blank one-page site. dev previews it and reloads on save. Until the packages are on npm, you build them from a checkout.'), hrow([btn('Quick start', DOCS, true), link('Source on GitHub', GH, { size: 15 })], { gap: 28, wrap: true, align: 'center' })], { padding: PAD, gap: 28, justify: 'center', align: 'start' }, { slot: { grow: 1, basis: pct(50) } }),
+      col([h2('Start a site.'), lead('init writes a blank one-page site. dev previews it and reloads on save. Until the packages are on npm, you build them from a checkout.'), ctas([['Quick start', DOCS], ['Source on GitHub', GH]])], { padding: PAD, gap: 28, justify: 'center', align: 'start' }, { slot: { grow: 1, basis: pct(50) } }),
       half([col([code('$ git clone https://github.com/Culmjs/core\n$ cd core && npm ci && npm run pack:all\n$ node packages/tools/bin/culm.js init my-site --from .pack\n$ cd my-site && npm install && npx culm dev')], { padding: PAD, justify: 'center', align: 'start', gap: 28 }, { slot: { grow: 1 } })], { borderLeft: LINE, bg: C.inset }, { phone: { borderLeft: { width: 0, color: C.line } } }),
     ),
   ])
