@@ -101,6 +101,12 @@ const door = ([num, title, to, line, value, label]) =>
     { hover: { move: { x: { n: 6, unit: 'px' }, y: { n: 0, unit: 'px' } }, borderTop: { width: 2, color: C.text } } },
   )
 
+// The four install lines, each its own line so they come in in quick turn on load. The box scrolls sideways on a narrow screen; the page does not.
+const INSTALL = ['$ git clone https://github.com/Culmjs/core', '$ cd core && npm ci && npm run pack:all', '$ node packages/tools/bin/culm.js init my-site --from .pack', '$ cd my-site && npm install && npx culm dev']
+const LINES_IN = { trigger: 'load', steps: [{ target: 'children', from: { opacity: 0, xPx: -12 }, to: { opacity: 1, xPx: 0 }, durationMs: 250, staggerMs: 40, ease: 'ease-out' }] }
+const install = () =>
+  box([col(INSTALL.map((l) => tx('code', l, T.codeText)), {}, { motion: LINES_IN })], { bg: C.inset, border: LINE, padding: [18, 20, 18, 20], overflow: 'scroll-x', width: 'fill' })
+
 export const home = () =>
   frame([
     // hero
@@ -109,7 +115,7 @@ export const home = () =>
         kicker('Open source · MIT · Node.js 22.18+ · not on npm yet'),
         display([{ text: 'The modern JS framework for the AI era' }, { text: '.', style: { color: C.amber } }], { motion: HEADLINE }),
         twoUp(
-          half([lead('Your agent edits one JSON document. Culm checks every change and compiles static HTML and CSS. No runtime, no hydration.', 560), ctas([['Get started', DOCS], ['Read the docs', DOCS]])], { gap: 24, justify: 'between' }),
+          half([lead('Your agent edits one JSON document. Culm checks every change and compiles static HTML and CSS. No runtime, no hydration.', 560), col([ctas([['Get started', DOCS], ['Read the docs', DOCS]]), install()], { gap: 24, width: 'fill' })], { gap: 24, justify: 'between' }),
           col(DOORS.map(door), { gap: 12, justify: 'between' }, { slot: { grow: 1, basis: pct(50) }, motion: DOORS_IN }),
           { gap: 40 },
         ),
