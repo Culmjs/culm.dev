@@ -216,7 +216,10 @@
             "kind": "image",
             "props": {
               "assetId": "culm-logo-reverse.svg",
-              "alt": "Culm"
+              "alt": "Culm, home",
+              "link": {
+                "page": "/"
+              }
             },
             "style": {
               "base": {
