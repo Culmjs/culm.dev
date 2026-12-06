@@ -241,7 +241,7 @@
                           "level": "p",
                           "runs": [
                             {
-                              "text": "The motion engine against GSAP 3.15.1 and ScrollTrigger on controlled scenes, median of five cold Chromium runs, recorded 2026-11-26."
+                              "text": "The motion engine against GSAP 3.15.1 and ScrollTrigger on controlled scenes, median of five cold Chromium runs."
                             }
                           ]
                         },
@@ -1319,7 +1319,7 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "A page is built to read with JavaScript off and with reduced motion on. The 2026-11-26 trial gate checked both."
+                                  "text": "A page is built to read with JavaScript off and with reduced motion on. The trial gate checked both."
                                 }
                               ]
                             },

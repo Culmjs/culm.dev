@@ -152,7 +152,7 @@ export const agents = () =>
     ]),
 
     section([
-      subhead('Built by an agent in the 2026-11-26 trial.', 'Four briefs, each from a blank home page with a four-minute limit, built by gpt-6.1-terra with Culm over MCP. Every site passed the functional checks and none was repaired by hand.'),
+      subhead('Built by an agent in the trial.', 'Four briefs, each from a blank home page with a four-minute limit, built by gpt-6.1-terra with Culm over MCP. Every site passed the functional checks and none was repaired by hand.'),
       twoUp(shot('low-tide.webp', 'Low Tide, a field notebook site with marine-blue tide contours, built with Culm', 'Low Tide', 'Shoreline field station'), shot('relay-fm.webp', 'Relay FM, a gig-poster radio schedule with a waveform and lime timetable, built with Culm', 'Relay FM', 'Late-night radio station'), { gap: 40 }),
       twoUp(shot('hem-club.webp', 'Hem Club, a printed repair ticket with a serrated stamp and serif menu, built with Culm', 'Hem Club', 'Clothing repair cooperative'), shot('kiln-index.webp', 'Kiln Index, a ceramics catalogue with three mineral swatches on warm paper, built with Culm', 'Kiln Index', 'Architectural ceramics studio'), { gap: 40 }),
     ]),
@@ -231,7 +231,7 @@ export const renderStats = () =>
   ])
 export const renderBounds = () =>
   bounds(
-    'Render comparison, 2026-12-05 · 270 runs · gpt-6.1-terra',
+    'Render comparison · 270 runs · gpt-6.1-terra',
     'Six briefs, 15 runs each per format. Pages with a defect: Culm 0 of 90, A2UI 14 of 90, all 14 on one brief because its basic catalogue has no responsive grid, and json-render 0 of 90, equal to Culm. By the protocol\'s own rule the verdict is "advantage not shown": no arm had a defect in the pilot, so the defect half could not be measured. The project owner counts the result as favourable, a ruling made after the results were known. One model; the outline format was revised after an earlier comparison.',
   )
 
@@ -276,7 +276,7 @@ export const readingStats = () =>
     bars('Input per request, GPT-6.1-terra', 'One page and five questions', [['Markdown', '161', 161, true], ['HTML', '3,216', 3216]]),
   ])
 export const readingBounds = () =>
-  bounds('Reading comparison, 2026-12-05 · two models', 'Seven pages, five questions each, 10 runs per page and form. Per request, input fell from 4,755 to 222 tokens on Claude Sonnet 5.5 and from 3,216 to 161 on GPT-6.1-terra. Both forms scored 350 of 350, so this shows no loss from Markdown, not a gain in answers. The HTML in the test is mostly inline CSS and script, so the ratio is not a typical page\'s. It holds for these two models only.')
+  bounds('Reading comparison · two models', 'Seven pages, five questions each, 10 runs per page and form. Per request, input fell from 4,755 to 222 tokens on Claude Sonnet 5.5 and from 3,216 to 161 on GPT-6.1-terra. Both forms scored 350 of 350, so this shows no loss from Markdown, not a gain in answers. The HTML in the test is mostly inline CSS and script, so the ratio is not a typical page\'s. It holds for these two models only.')
 
 export const reading = () =>
   frame([
@@ -309,7 +309,7 @@ export const motion = () =>
   frame([
     pageHead('05', 'Motion, GPU, graphics', 'Motion is a field on the node.', 'Entrances, scroll tracks, pins, split text and pointer effects are checked steps on the node. CSS-only effects ship no timeline script, and every page still reads with JavaScript off and with reduced motion on.'),
     section([
-      subhead('A native scroll effect, in bytes.', 'The motion engine against GSAP 3.15.1 and ScrollTrigger on controlled scenes, median of five cold Chromium runs, recorded 2026-11-26.'),
+      subhead('A native scroll effect, in bytes.', 'The motion engine against GSAP 3.15.1 and ScrollTrigger on controlled scenes, median of five cold Chromium runs.'),
       bars('Script for a native scroll effect', 'Raw bytes · a view() opacity scroll', [['Culm', '304 B', 304, true], ['GSAP 3.15.1', '118,275 B', 118275]]),
       bounds('Where GSAP leads', 'On the masked-letter scene, the phone sweep script took 20.62 ms in Culm against 6.34 ms in GSAP. Every row, including that one, is on the comparison page.'),
       docLinks([['Motion engine rows', '/compare'], ['Motion records', GH + '/tree/main/docs/motion']]),
@@ -321,7 +321,7 @@ export const motion = () =>
         ['Targets', 'The node, its children, or its text split into lines, words or letters, with an optional mask. A stroked path can draw.'],
         ['Pins', 'A scroll track can pin a container for up to 4,000 px and seek in either direction.'],
         ['Tiers', 'Native CSS where the browser can do it; a small host script, held to its byte ceiling, where it cannot.'],
-        ['Fallbacks', 'A page is built to read with JavaScript off and with reduced motion on. The 2026-11-26 trial gate checked both.'],
+        ['Fallbacks', 'A page is built to read with JavaScript off and with reduced motion on. The trial gate checked both.'],
       ], true),
     ], {}, {}),
     section([
