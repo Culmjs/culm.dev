@@ -11793,7 +11793,7 @@
                   "level": "h2",
                   "runs": [
                     {
-                      "text": "How to read this comparison."
+                      "text": "What each one is built to do."
                     }
                   ]
                 },
@@ -11811,6 +11811,5176 @@
                   }
                 },
                 "id": "p7nfi"
+              },
+              {
+                "kind": "text",
+                "slot": {
+                  "align": "start"
+                },
+                "props": {
+                  "level": "p",
+                  "runs": [
+                    {
+                      "text": "From our reading of each project's public documentation in December 2026. Native: a central capability of the project. Partial: reached through an integration or more work of your own. –: not a primary capability. This compares architecture, not performance."
+                    }
+                  ]
+                },
+                "style": {
+                  "base": {
+                    "size": 18,
+                    "lineHeight": 1.5,
+                    "color": "#ADA897",
+                    "maxWidth": {
+                      "n": 720,
+                      "unit": "px"
+                    }
+                  }
+                },
+                "id": "p7nfj"
+              },
+              {
+                "kind": "column",
+                "style": {
+                  "base": {
+                    "width": "fill",
+                    "border": {
+                      "width": 1,
+                      "color": "#3F3E39"
+                    }
+                  }
+                },
+                "children": [
+                  {
+                    "kind": "row",
+                    "hide": {
+                      "phone": true
+                    },
+                    "style": {
+                      "base": {
+                        "gap": 16,
+                        "padding": [
+                          12,
+                          14,
+                          12,
+                          14
+                        ],
+                        "width": "fill",
+                        "align": "start",
+                        "bg": "#1D1D1C"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 28,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Capability"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 13,
+                                "weight": 600,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nfn"
+                          }
+                        ],
+                        "id": "p7nfm"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Culm"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 13,
+                                "weight": 600,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nfp"
+                          }
+                        ],
+                        "id": "p7nfo"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Astro"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 13,
+                                "weight": 600,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nfr"
+                          }
+                        ],
+                        "id": "p7nfq"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "GrapesJS"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 13,
+                                "weight": 600,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nft"
+                          }
+                        ],
+                        "id": "p7nfs"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Puck"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 13,
+                                "weight": 600,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nfv"
+                          }
+                        ],
+                        "id": "p7nfu"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "A2UI"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 13,
+                                "weight": 600,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nfx"
+                          }
+                        ],
+                        "id": "p7nfw"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "json-render"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 13,
+                                "weight": 600,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nfz"
+                          }
+                        ],
+                        "id": "p7nfy"
+                      }
+                    ],
+                    "id": "p7nfl"
+                  },
+                  {
+                    "kind": "row",
+                    "style": {
+                      "base": {
+                        "gap": 16,
+                        "padding": [
+                          12,
+                          14,
+                          12,
+                          14
+                        ],
+                        "width": "fill",
+                        "align": "start",
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        }
+                      },
+                      "phone": {
+                        "direction": "column",
+                        "gap": 10
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 28,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Capability"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7ng2"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Static website compilation"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5
+                              }
+                            },
+                            "id": "p7ng3"
+                          }
+                        ],
+                        "id": "p7ng1"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Culm"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7ng5"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Native"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5
+                              }
+                            },
+                            "id": "p7ng6"
+                          }
+                        ],
+                        "id": "p7ng4"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Astro"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7ng8"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Native"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5
+                              }
+                            },
+                            "id": "p7ng9"
+                          }
+                        ],
+                        "id": "p7ng7"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "GrapesJS"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7ngb"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Native"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5
+                              }
+                            },
+                            "id": "p7ngc"
+                          }
+                        ],
+                        "id": "p7nga"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Puck"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nge"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Partial"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7ngf"
+                          }
+                        ],
+                        "id": "p7ngd"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "A2UI"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7ngh"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "–"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7ngi"
+                          }
+                        ],
+                        "id": "p7ngg"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "json-render"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7ngk"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Partial"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7ngl"
+                          }
+                        ],
+                        "id": "p7ngj"
+                      }
+                    ],
+                    "id": "p7ng0"
+                  },
+                  {
+                    "kind": "row",
+                    "style": {
+                      "base": {
+                        "gap": 16,
+                        "padding": [
+                          12,
+                          14,
+                          12,
+                          14
+                        ],
+                        "width": "fill",
+                        "align": "start",
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        }
+                      },
+                      "phone": {
+                        "direction": "column",
+                        "gap": 10
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 28,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Capability"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7ngo"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Structured document authoring"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5
+                              }
+                            },
+                            "id": "p7ngp"
+                          }
+                        ],
+                        "id": "p7ngn"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Culm"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7ngr"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Native"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5
+                              }
+                            },
+                            "id": "p7ngs"
+                          }
+                        ],
+                        "id": "p7ngq"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Astro"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7ngu"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Partial"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7ngv"
+                          }
+                        ],
+                        "id": "p7ngt"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "GrapesJS"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7ngx"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Native"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5
+                              }
+                            },
+                            "id": "p7ngy"
+                          }
+                        ],
+                        "id": "p7ngw"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Puck"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nh0"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Native"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5
+                              }
+                            },
+                            "id": "p7nh1"
+                          }
+                        ],
+                        "id": "p7ngz"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "A2UI"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nh3"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Native"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5
+                              }
+                            },
+                            "id": "p7nh4"
+                          }
+                        ],
+                        "id": "p7nh2"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "json-render"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nh6"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Native"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5
+                              }
+                            },
+                            "id": "p7nh7"
+                          }
+                        ],
+                        "id": "p7nh5"
+                      }
+                    ],
+                    "id": "p7ngm"
+                  },
+                  {
+                    "kind": "row",
+                    "style": {
+                      "base": {
+                        "gap": 16,
+                        "padding": [
+                          12,
+                          14,
+                          12,
+                          14
+                        ],
+                        "width": "fill",
+                        "align": "start",
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        }
+                      },
+                      "phone": {
+                        "direction": "column",
+                        "gap": 10
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 28,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Capability"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nha"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Checked agent editing operations"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5
+                              }
+                            },
+                            "id": "p7nhb"
+                          }
+                        ],
+                        "id": "p7nh9"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Culm"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nhd"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Native"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5
+                              }
+                            },
+                            "id": "p7nhe"
+                          }
+                        ],
+                        "id": "p7nhc"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Astro"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nhg"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Partial"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nhh"
+                          }
+                        ],
+                        "id": "p7nhf"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "GrapesJS"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nhj"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Partial"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nhk"
+                          }
+                        ],
+                        "id": "p7nhi"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Puck"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nhm"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Partial"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nhn"
+                          }
+                        ],
+                        "id": "p7nhl"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "A2UI"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nhp"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Partial"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nhq"
+                          }
+                        ],
+                        "id": "p7nho"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "json-render"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nhs"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Partial"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nht"
+                          }
+                        ],
+                        "id": "p7nhr"
+                      }
+                    ],
+                    "id": "p7nh8"
+                  },
+                  {
+                    "kind": "row",
+                    "style": {
+                      "base": {
+                        "gap": 16,
+                        "padding": [
+                          12,
+                          14,
+                          12,
+                          14
+                        ],
+                        "width": "fill",
+                        "align": "start",
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        }
+                      },
+                      "phone": {
+                        "direction": "column",
+                        "gap": 10
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 28,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Capability"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nhw"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Browser layout assessment"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5
+                              }
+                            },
+                            "id": "p7nhx"
+                          }
+                        ],
+                        "id": "p7nhv"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Culm"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nhz"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Native"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5
+                              }
+                            },
+                            "id": "p7ni0"
+                          }
+                        ],
+                        "id": "p7nhy"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Astro"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7ni2"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Partial"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7ni3"
+                          }
+                        ],
+                        "id": "p7ni1"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "GrapesJS"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7ni5"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Partial"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7ni6"
+                          }
+                        ],
+                        "id": "p7ni4"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Puck"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7ni8"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Partial"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7ni9"
+                          }
+                        ],
+                        "id": "p7ni7"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "A2UI"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nib"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "–"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nic"
+                          }
+                        ],
+                        "id": "p7nia"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "json-render"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nie"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "–"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nif"
+                          }
+                        ],
+                        "id": "p7nid"
+                      }
+                    ],
+                    "id": "p7nhu"
+                  },
+                  {
+                    "kind": "row",
+                    "style": {
+                      "base": {
+                        "gap": 16,
+                        "padding": [
+                          12,
+                          14,
+                          12,
+                          14
+                        ],
+                        "width": "fill",
+                        "align": "start",
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        }
+                      },
+                      "phone": {
+                        "direction": "column",
+                        "gap": 10
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 28,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Capability"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nii"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Native motion engine"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5
+                              }
+                            },
+                            "id": "p7nij"
+                          }
+                        ],
+                        "id": "p7nih"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Culm"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nil"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Native"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5
+                              }
+                            },
+                            "id": "p7nim"
+                          }
+                        ],
+                        "id": "p7nik"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Astro"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nio"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Partial"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nip"
+                          }
+                        ],
+                        "id": "p7nin"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "GrapesJS"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nir"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Partial"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nis"
+                          }
+                        ],
+                        "id": "p7niq"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Puck"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7niu"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Partial"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7niv"
+                          }
+                        ],
+                        "id": "p7nit"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "A2UI"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nix"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "–"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7niy"
+                          }
+                        ],
+                        "id": "p7niw"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "json-render"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nj0"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Partial"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nj1"
+                          }
+                        ],
+                        "id": "p7niz"
+                      }
+                    ],
+                    "id": "p7nig"
+                  },
+                  {
+                    "kind": "row",
+                    "style": {
+                      "base": {
+                        "gap": 16,
+                        "padding": [
+                          12,
+                          14,
+                          12,
+                          14
+                        ],
+                        "width": "fill",
+                        "align": "start",
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        }
+                      },
+                      "phone": {
+                        "direction": "column",
+                        "gap": 10
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 28,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Capability"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nj4"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Selective hydration"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5
+                              }
+                            },
+                            "id": "p7nj5"
+                          }
+                        ],
+                        "id": "p7nj3"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Culm"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nj7"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Native"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5
+                              }
+                            },
+                            "id": "p7nj8"
+                          }
+                        ],
+                        "id": "p7nj6"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Astro"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nja"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Native"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5
+                              }
+                            },
+                            "id": "p7njb"
+                          }
+                        ],
+                        "id": "p7nj9"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "GrapesJS"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7njd"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Partial"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nje"
+                          }
+                        ],
+                        "id": "p7njc"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Puck"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7njg"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Partial"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7njh"
+                          }
+                        ],
+                        "id": "p7njf"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "A2UI"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7njj"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "–"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7njk"
+                          }
+                        ],
+                        "id": "p7nji"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "json-render"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7njm"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "–"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7njn"
+                          }
+                        ],
+                        "id": "p7njl"
+                      }
+                    ],
+                    "id": "p7nj2"
+                  },
+                  {
+                    "kind": "row",
+                    "style": {
+                      "base": {
+                        "gap": 16,
+                        "padding": [
+                          12,
+                          14,
+                          12,
+                          14
+                        ],
+                        "width": "fill",
+                        "align": "start",
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        }
+                      },
+                      "phone": {
+                        "direction": "column",
+                        "gap": 10
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 28,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Capability"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7njq"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Visual drag-and-drop editor"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5
+                              }
+                            },
+                            "id": "p7njr"
+                          }
+                        ],
+                        "id": "p7njp"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Culm"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7njt"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "–"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nju"
+                          }
+                        ],
+                        "id": "p7njs"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Astro"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7njw"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Partial"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7njx"
+                          }
+                        ],
+                        "id": "p7njv"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "GrapesJS"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7njz"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Native"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5
+                              }
+                            },
+                            "id": "p7nk0"
+                          }
+                        ],
+                        "id": "p7njy"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Puck"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nk2"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Native"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5
+                              }
+                            },
+                            "id": "p7nk3"
+                          }
+                        ],
+                        "id": "p7nk1"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "A2UI"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nk5"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Partial"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nk6"
+                          }
+                        ],
+                        "id": "p7nk4"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "json-render"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nk8"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Partial"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nk9"
+                          }
+                        ],
+                        "id": "p7nk7"
+                      }
+                    ],
+                    "id": "p7njo"
+                  },
+                  {
+                    "kind": "row",
+                    "style": {
+                      "base": {
+                        "gap": 16,
+                        "padding": [
+                          12,
+                          14,
+                          12,
+                          14
+                        ],
+                        "width": "fill",
+                        "align": "start",
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        }
+                      },
+                      "phone": {
+                        "direction": "column",
+                        "gap": 10
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 28,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Capability"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nkc"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Generative UI"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5
+                              }
+                            },
+                            "id": "p7nkd"
+                          }
+                        ],
+                        "id": "p7nkb"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Culm"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nkf"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Native"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5
+                              }
+                            },
+                            "id": "p7nkg"
+                          }
+                        ],
+                        "id": "p7nke"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Astro"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nki"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Partial"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nkj"
+                          }
+                        ],
+                        "id": "p7nkh"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "GrapesJS"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nkl"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Partial"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nkm"
+                          }
+                        ],
+                        "id": "p7nkk"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Puck"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nko"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Partial"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nkp"
+                          }
+                        ],
+                        "id": "p7nkn"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "A2UI"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nkr"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Native"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5
+                              }
+                            },
+                            "id": "p7nks"
+                          }
+                        ],
+                        "id": "p7nkq"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "json-render"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nku"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Native"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5
+                              }
+                            },
+                            "id": "p7nkv"
+                          }
+                        ],
+                        "id": "p7nkt"
+                      }
+                    ],
+                    "id": "p7nka"
+                  },
+                  {
+                    "kind": "row",
+                    "style": {
+                      "base": {
+                        "gap": 16,
+                        "padding": [
+                          12,
+                          14,
+                          12,
+                          14
+                        ],
+                        "width": "fill",
+                        "align": "start",
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        }
+                      },
+                      "phone": {
+                        "direction": "column",
+                        "gap": 10
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 28,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Capability"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nky"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Cross-platform native UI"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5
+                              }
+                            },
+                            "id": "p7nkz"
+                          }
+                        ],
+                        "id": "p7nkx"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Culm"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nl1"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "–"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nl2"
+                          }
+                        ],
+                        "id": "p7nl0"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Astro"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nl4"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "–"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nl5"
+                          }
+                        ],
+                        "id": "p7nl3"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "GrapesJS"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nl7"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "–"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nl8"
+                          }
+                        ],
+                        "id": "p7nl6"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Puck"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nla"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "–"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nlb"
+                          }
+                        ],
+                        "id": "p7nl9"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "A2UI"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nld"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Native"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5
+                              }
+                            },
+                            "id": "p7nle"
+                          }
+                        ],
+                        "id": "p7nlc"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "json-render"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nlg"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Native"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5
+                              }
+                            },
+                            "id": "p7nlh"
+                          }
+                        ],
+                        "id": "p7nlf"
+                      }
+                    ],
+                    "id": "p7nkw"
+                  },
+                  {
+                    "kind": "row",
+                    "style": {
+                      "base": {
+                        "gap": 16,
+                        "padding": [
+                          12,
+                          14,
+                          12,
+                          14
+                        ],
+                        "width": "fill",
+                        "align": "start",
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        }
+                      },
+                      "phone": {
+                        "direction": "column",
+                        "gap": 10
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 28,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Capability"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nlk"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Design ecosystem"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5
+                              }
+                            },
+                            "id": "p7nll"
+                          }
+                        ],
+                        "id": "p7nlj"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Culm"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nln"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Partial"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nlo"
+                          }
+                        ],
+                        "id": "p7nlm"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Astro"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nlq"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Native"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5
+                              }
+                            },
+                            "id": "p7nlr"
+                          }
+                        ],
+                        "id": "p7nlp"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "GrapesJS"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nlt"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Native"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5
+                              }
+                            },
+                            "id": "p7nlu"
+                          }
+                        ],
+                        "id": "p7nls"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Puck"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nlw"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Native"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5
+                              }
+                            },
+                            "id": "p7nlx"
+                          }
+                        ],
+                        "id": "p7nlv"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "A2UI"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nlz"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Native"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5
+                              }
+                            },
+                            "id": "p7nm0"
+                          }
+                        ],
+                        "id": "p7nly"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "json-render"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nm2"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Native"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5
+                              }
+                            },
+                            "id": "p7nm3"
+                          }
+                        ],
+                        "id": "p7nm1"
+                      }
+                    ],
+                    "id": "p7nli"
+                  },
+                  {
+                    "kind": "row",
+                    "style": {
+                      "base": {
+                        "gap": 16,
+                        "padding": [
+                          12,
+                          14,
+                          12,
+                          14
+                        ],
+                        "width": "fill",
+                        "align": "start",
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        }
+                      },
+                      "phone": {
+                        "direction": "column",
+                        "gap": 10
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 28,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Capability"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nm6"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Third-party extension mechanism"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5
+                              }
+                            },
+                            "id": "p7nm7"
+                          }
+                        ],
+                        "id": "p7nm5"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Culm"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nm9"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Native"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5
+                              }
+                            },
+                            "id": "p7nma"
+                          }
+                        ],
+                        "id": "p7nm8"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Astro"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nmc"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Native"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5
+                              }
+                            },
+                            "id": "p7nmd"
+                          }
+                        ],
+                        "id": "p7nmb"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "GrapesJS"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nmf"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Native"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5
+                              }
+                            },
+                            "id": "p7nmg"
+                          }
+                        ],
+                        "id": "p7nme"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Puck"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nmi"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Native"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5
+                              }
+                            },
+                            "id": "p7nmj"
+                          }
+                        ],
+                        "id": "p7nmh"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "A2UI"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nml"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Native"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5
+                              }
+                            },
+                            "id": "p7nmm"
+                          }
+                        ],
+                        "id": "p7nmk"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "basis": {
+                            "n": 12,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 6
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "json-render"
+                                }
+                              ]
+                            },
+                            "hide": {
+                              "desktop": true,
+                              "tablet": true
+                            },
+                            "style": {
+                              "base": {
+                                "size": 12,
+                                "weight": 700,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p7nmo"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Native"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5
+                              }
+                            },
+                            "id": "p7nmp"
+                          }
+                        ],
+                        "id": "p7nmn"
+                      }
+                    ],
+                    "id": "p7nm4"
+                  }
+                ],
+                "id": "p7nfk"
+              }
+            ],
+            "id": "p7nfh"
+          },
+          {
+            "kind": "column",
+            "props": {
+              "as": "section"
+            },
+            "style": {
+              "base": {
+                "width": "fill",
+                "padding": [
+                  72,
+                  {
+                    "n": 4,
+                    "unit": "%"
+                  },
+                  72,
+                  {
+                    "n": 4,
+                    "unit": "%"
+                  }
+                ],
+                "borderBottom": {
+                  "width": 1,
+                  "color": "#3F3E39"
+                },
+                "gap": 40
+              }
+            },
+            "children": [
+              {
+                "kind": "text",
+                "props": {
+                  "level": "h2",
+                  "runs": [
+                    {
+                      "text": "How to read this comparison."
+                    }
+                  ]
+                },
+                "style": {
+                  "base": {
+                    "size": 50,
+                    "weight": 800,
+                    "lineHeight": 1.02,
+                    "letterSpacing": -0.03,
+                    "balance": true,
+                    "fluidSize": {
+                      "min": 32,
+                      "max": 50
+                    }
+                  }
+                },
+                "id": "p7nmr"
               },
               {
                 "kind": "column",
@@ -11897,7 +17067,7 @@
                           }
                         },
                         "children": [],
-                        "id": "p7nfl"
+                        "id": "p7nmu"
                       },
                       {
                         "kind": "column",
@@ -11931,7 +17101,7 @@
                                 "lineHeight": 1.3
                               }
                             },
-                            "id": "p7nfn"
+                            "id": "p7nmw"
                           },
                           {
                             "kind": "text",
@@ -11950,13 +17120,13 @@
                                 "color": "#ADA897"
                               }
                             },
-                            "id": "p7nfo"
+                            "id": "p7nmx"
                           }
                         ],
-                        "id": "p7nfm"
+                        "id": "p7nmv"
                       }
                     ],
-                    "id": "p7nfk"
+                    "id": "p7nmt"
                   },
                   {
                     "kind": "row",
@@ -12012,7 +17182,7 @@
                           }
                         },
                         "children": [],
-                        "id": "p7nfq"
+                        "id": "p7nmz"
                       },
                       {
                         "kind": "column",
@@ -12046,7 +17216,7 @@
                                 "lineHeight": 1.3
                               }
                             },
-                            "id": "p7nfs"
+                            "id": "p7nn1"
                           },
                           {
                             "kind": "text",
@@ -12065,13 +17235,13 @@
                                 "color": "#ADA897"
                               }
                             },
-                            "id": "p7nft"
+                            "id": "p7nn2"
                           }
                         ],
-                        "id": "p7nfr"
+                        "id": "p7nn0"
                       }
                     ],
-                    "id": "p7nfp"
+                    "id": "p7nmy"
                   },
                   {
                     "kind": "row",
@@ -12127,7 +17297,7 @@
                           }
                         },
                         "children": [],
-                        "id": "p7nfv"
+                        "id": "p7nn4"
                       },
                       {
                         "kind": "column",
@@ -12161,7 +17331,7 @@
                                 "lineHeight": 1.3
                               }
                             },
-                            "id": "p7nfx"
+                            "id": "p7nn6"
                           },
                           {
                             "kind": "text",
@@ -12180,16 +17350,16 @@
                                 "color": "#ADA897"
                               }
                             },
-                            "id": "p7nfy"
+                            "id": "p7nn7"
                           }
                         ],
-                        "id": "p7nfw"
+                        "id": "p7nn5"
                       }
                     ],
-                    "id": "p7nfu"
+                    "id": "p7nn3"
                   }
                 ],
-                "id": "p7nfj"
+                "id": "p7nms"
               },
               {
                 "kind": "row",
@@ -12230,7 +17400,7 @@
                         "bg": "#FFF9DF"
                       }
                     },
-                    "id": "p7ng0"
+                    "id": "p7nn9"
                   },
                   {
                     "kind": "text",
@@ -12253,7 +17423,7 @@
                         "size": 15
                       }
                     },
-                    "id": "p7ng1"
+                    "id": "p7nna"
                   },
                   {
                     "kind": "text",
@@ -12276,13 +17446,13 @@
                         "size": 15
                       }
                     },
-                    "id": "p7ng2"
+                    "id": "p7nnb"
                   }
                 ],
-                "id": "p7nfz"
+                "id": "p7nn8"
               }
             ],
-            "id": "p7nfh"
+            "id": "p7nmq"
           }
         ],
         "id": "p7n1"

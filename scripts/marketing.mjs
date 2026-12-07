@@ -1,5 +1,5 @@
 // The site header and footer, the home page and the full comparison page.
-import { C, GH, px, pct, PADX, tx, col, row, box, grid, img, link, btn, h1, h2, lead, section, frame, code, T, DOCS, LINE, PAD, ROWPAD, twoUp, half, hrow, headPair, kicker, display, h2big, modelNote, bars, barRows, multiples, SCRIPT_BYTES, tabList, panel, specs } from './lib.mjs'
+import { C, GH, px, pct, PADX, tx, col, row, box, grid, img, link, btn, h1, h2, lead, section, frame, code, T, DOCS, LINE, PAD, ROWPAD, twoUp, half, hrow, headPair, kicker, display, h2big, modelNote, bars, barRows, multiples, SCRIPT_BYTES, tabList, panel, specs, rtable } from './lib.mjs'
 import { featureIndex } from './features.mjs'
 
 const navLink = (label, to, x = {}) => link(label, to, { size: 15, color: C.mute }, x)
@@ -259,6 +259,29 @@ const cmpRow = (set, r, n) => {
 }
 const legend = (color, label) => hrow([box([], { width: px(14), height: px(14), bg: color }), tx('p', label, T.body)], { gap: 14, align: 'center' })
 
+// What each project offers, as written in the core README's capability table: N native, P partial or by extension, - not a primary capability.
+const CAP_HEAD = ['Capability', 'Culm', 'Astro', 'GrapesJS', 'Puck', 'A2UI', 'json-render']
+const CAPS = [
+  ['Static website compilation', 'NNNP-P'],
+  ['Structured document authoring', 'NPNNNN'],
+  ['Checked agent editing operations', 'NPPPPP'],
+  ['Browser layout assessment', 'NPPP--'],
+  ['Native motion engine', 'NPPP-P'],
+  ['Selective hydration', 'NNPP--'],
+  ['Visual drag-and-drop editor', '-PNNPP'],
+  ['Generative UI', 'NPPPNN'],
+  ['Cross-platform native UI', '----NN'],
+  ['Design ecosystem', 'PNNNNN'],
+  ['Third-party extension mechanism', 'NNNNNN'],
+]
+const capCell = (c) => [c === 'N' ? tx('p', 'Native', T.body) : tx('p', c === 'P' ? 'Partial' : '–', T.note)]
+const capabilities = () =>
+  section([
+    h2('What each one is built to do.'),
+    lead('From our reading of each project\'s public documentation in December 2026. Native: a central capability of the project. Partial: reached through an integration or more work of your own. –: not a primary capability. This compares architecture, not performance.', 720),
+    rtable(CAP_HEAD, CAPS.map(([name, v]) => [[tx('p', name, T.body)], ...[...v].map(capCell)]), { widths: [28, 12, 12, 12, 12, 12, 12] }),
+  ])
+
 export const compare = () =>
   frame([
     section([h1('Culm against the alternatives, every number'), lead('One panel for each part of Culm: building sites, motion sites, the motion engine, reading and generated UI. Each has what was measured and where it stops.', 720)]),
@@ -276,6 +299,7 @@ export const compare = () =>
       { width: 'fill', borderBottom: LINE },
       { id: 'cmptabs', state: [{ name: 'cmp', values: SETS.map((s) => s.key), initial: 'build' }], props: { as: 'section' } },
     ),
+    capabilities(),
     section([
       h2('How to read this comparison.'),
       specs([
