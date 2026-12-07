@@ -34,7 +34,7 @@ const BENCH = [
   { key: 'session', label: 'Session', title: 'Median agent session per site, 4 briefs', static: ['52.1 s', 52.1, '119.8 s', 119.8, A, '2.3×', 'shorter', 'Median of 4 briefs'], motion: ['90.9 s', 90.9, '114.8 s', 114.8, G, '1.3×', 'shorter', 'Median of 4 briefs'] },
   { key: 'tokens', label: 'Output tokens', title: 'Output tokens the agent wrote, total for 4 sites', static: ['9,982', 9982, '21,224', 21224, A, '2.1×', 'fewer output tokens', 'What the agent wrote, not what it read'], motion: ['18,425', 18425, '22,585', 22585, G, '1.2×', 'fewer output tokens', 'What the agent wrote, not what it read'] },
   { key: 'cost', label: 'Cost', title: 'Model cost for 4 sites, cache-aware rates', static: ['$0.1111', 0.1111, '$0.2098', 0.2098, A, '1.9×', 'lower on these briefs', '$1.00 fresh input, $0.05 cached, $5.00 output per 1M tokens'], motion: ['$0.1532', 0.1532, '$0.1588', 0.1588, G, '3.5%', 'inside the run-to-run noise', 'Not a difference to read anything into'] },
-  { key: 'paint', label: 'Phone paint', title: 'Largest contentful paint, 390×844, 4× CPU, 150 ms RTT', static: ['210 ms', 210, '426 ms', 426, A, '2×', 'faster first paint', '390×844, 4× CPU, 150 ms RTT'], motion: ['214 ms', 214, '442 ms', 442, G, '2.1×', 'faster first paint', '390×844, 4× CPU, 150 ms RTT'] },
+  { key: 'paint', label: 'Phone paint', title: 'Largest contentful paint, 390×844, 4× CPU, 150 ms RTT', static: ['210 ms', 210, '426 ms', 426, A, '2×', 'faster LCP', '390×844, 4× CPU, 150 ms RTT'], motion: ['214 ms', 214, '442 ms', 442, G, '2.1×', 'faster LCP', '390×844, 4× CPU, 150 ms RTT'] },
   { key: 'js', label: 'JavaScript', title: 'JavaScript the built site ships, raw bytes, median', static: ['581 B', 581, '0 B', 0, A, 'Astro', 'ships none: Astro leads', 'A static Astro site needs no script'], motion: ['7,796 B', 7796, '113,762 B', 113762, G, '14.6×', 'less JavaScript', 'Raw bytes, median'] },
   { key: 'quality', label: 'Quality', title: 'What both arms passed, and how the designs were judged', static: ['8 of 8', 8, '8 of 8', 8, 'Astro', 'Equal', 'functional checks', 'Every site, desktop and phone, none repaired by hand', 'Functional checks'], motion: ['17.875', 17.875, '19.375', 19.375, 'Astro', 'Astro', 'leads on design', 'Blind-judged, out of 20 · 0 wins, 2 ties, 6 losses · not rerun', 'Design score'] },
 ]
@@ -101,8 +101,8 @@ const door = ([num, title, to, line, value, label]) =>
     { hover: { move: { x: { n: 6, unit: 'px' }, y: { n: 0, unit: 'px' } }, borderTop: { width: 2, color: C.text } } },
   )
 
-// The four install lines, each its own line so they come in in quick turn on load. The box scrolls sideways on a narrow screen; the page does not.
-const INSTALL = ['$ git clone https://github.com/Culmjs/core', '$ cd core && npm ci && npm run pack:all', '$ node packages/tools/bin/culm.js init my-site --from .pack', '$ cd my-site && npm install && npx culm dev']
+// The install lines, each its own line so they come in in quick turn on load. The box scrolls sideways on a narrow screen; the page does not.
+const INSTALL = ['$ npx culmjs init my-site', '$ cd my-site && npm install', '$ npm run dev']
 const LINES_IN = { trigger: 'load', steps: [{ target: 'children', from: { opacity: 0, xPx: -12 }, to: { opacity: 1, xPx: 0 }, durationMs: 250, staggerMs: 40, ease: 'ease-out' }] }
 const install = () =>
   box([col(INSTALL.map((l) => tx('code', l, T.codeText)), {}, { motion: LINES_IN })], { bg: C.inset, border: LINE, padding: [18, 20, 18, 20], overflow: 'scroll-x', width: 'fill' })
@@ -112,7 +112,7 @@ export const home = () =>
     // hero
     section(
       [
-        kicker('Open source · MIT · Node.js 22.18+ · not on npm yet'),
+        kicker('Open source · MIT · Node.js 22.18+ · beta on npm'),
         display([{ text: 'The modern JS framework for the AI era' }, { text: '.', style: { color: C.amber } }], { motion: HEADLINE }),
         twoUp(
           half([lead('Your agent edits one JSON document. Culm checks every change and compiles static HTML and CSS. No runtime, no hydration.', 560), col([install(), ctas([['Get started', DOCS], ['Read the docs', DOCS]])], { gap: 24, width: 'fill' })], { gap: 24, justify: 'between' }),
@@ -160,8 +160,8 @@ export const home = () =>
 
     // start
     twoUp(
-      col([h2('Start a site.'), lead('init writes a blank one-page site. dev previews it and reloads on save. Until the packages are on npm, you build them from a checkout.'), ctas([['Quick start', DOCS], ['Source on GitHub', GH]])], { padding: PAD, gap: 28, justify: 'center', align: 'start' }, { slot: { grow: 1, basis: pct(50) } }),
-      half([col([code('$ git clone https://github.com/Culmjs/core\n$ cd core && npm ci && npm run pack:all\n$ node packages/tools/bin/culm.js init my-site --from .pack\n$ cd my-site && npm install && npx culm dev')], { padding: PAD, justify: 'center', align: 'start', gap: 28 }, { slot: { grow: 1 } })], { borderLeft: LINE, bg: C.inset }, { phone: { borderLeft: { width: 0, color: C.line } } }),
+      col([h2('Start a site.'), lead('init writes a blank one-page site. dev previews it and reloads on save.'), ctas([['Quick start', DOCS], ['Source on GitHub', GH]])], { padding: PAD, gap: 28, justify: 'center', align: 'start' }, { slot: { grow: 1, basis: pct(50) } }),
+      half([col([code('$ npx culmjs init my-site\n$ cd my-site && npm install\n$ npm run dev')], { padding: PAD, justify: 'center', align: 'start', gap: 28 }, { slot: { grow: 1 } })], { borderLeft: LINE, bg: C.inset }, { phone: { borderLeft: { width: 0, color: C.line } } }),
     ),
   ])
 

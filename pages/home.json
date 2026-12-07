@@ -75,7 +75,7 @@
                   "level": "p",
                   "runs": [
                     {
-                      "text": "Open source · MIT · Node.js 22.18+ · not on npm yet"
+                      "text": "Open source · MIT · Node.js 22.18+ · beta on npm"
                     }
                   ]
                 },
@@ -250,7 +250,7 @@
                                       "level": "code",
                                       "runs": [
                                         {
-                                          "text": "$ git clone https://github.com/Culmjs/core"
+                                          "text": "$ npx culmjs init my-site"
                                         }
                                       ]
                                     },
@@ -276,7 +276,7 @@
                                       "level": "code",
                                       "runs": [
                                         {
-                                          "text": "$ cd core && npm ci && npm run pack:all"
+                                          "text": "$ cd my-site && npm install"
                                         }
                                       ]
                                     },
@@ -302,7 +302,7 @@
                                       "level": "code",
                                       "runs": [
                                         {
-                                          "text": "$ node packages/tools/bin/culm.js init my-site --from .pack"
+                                          "text": "$ npm run dev"
                                         }
                                       ]
                                     },
@@ -321,32 +321,6 @@
                                       }
                                     },
                                     "id": "p0nd"
-                                  },
-                                  {
-                                    "kind": "text",
-                                    "props": {
-                                      "level": "code",
-                                      "runs": [
-                                        {
-                                          "text": "$ cd my-site && npm install && npx culm dev"
-                                        }
-                                      ]
-                                    },
-                                    "style": {
-                                      "base": {
-                                        "font": "sys:mono",
-                                        "size": 13.5,
-                                        "lineHeight": 1.7,
-                                        "nowrap": true,
-                                        "margin": [
-                                          0,
-                                          0,
-                                          0,
-                                          0
-                                        ]
-                                      }
-                                    },
-                                    "id": "p0ne"
                                   }
                                 ],
                                 "id": "p0na"
@@ -393,7 +367,7 @@
                                     "bg": "#FFF9DF"
                                   }
                                 },
-                                "id": "p0ng"
+                                "id": "p0nf"
                               },
                               {
                                 "kind": "button",
@@ -428,10 +402,10 @@
                                     }
                                   }
                                 },
-                                "id": "p0nh"
+                                "id": "p0ng"
                               }
                             ],
-                            "id": "p0nf"
+                            "id": "p0ne"
                           }
                         ],
                         "id": "p0n8"
@@ -545,7 +519,7 @@
                                     "letterSpacing": 0.04
                                   }
                                 },
-                                "id": "p0nl"
+                                "id": "p0nk"
                               },
                               {
                                 "kind": "text",
@@ -572,10 +546,10 @@
                                     "lineHeight": 1.15
                                   }
                                 },
-                                "id": "p0nm"
+                                "id": "p0nl"
                               }
                             ],
-                            "id": "p0nk"
+                            "id": "p0nj"
                           },
                           {
                             "kind": "text",
@@ -594,7 +568,7 @@
                                 "color": "#ADA897"
                               }
                             },
-                            "id": "p0nn"
+                            "id": "p0nm"
                           },
                           {
                             "kind": "row",
@@ -628,7 +602,7 @@
                                     "nowrap": true
                                   }
                                 },
-                                "id": "p0np"
+                                "id": "p0no"
                               },
                               {
                                 "kind": "text",
@@ -653,13 +627,13 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "p0nq"
+                                "id": "p0np"
                               }
                             ],
-                            "id": "p0no"
+                            "id": "p0nn"
                           }
                         ],
-                        "id": "p0nj"
+                        "id": "p0ni"
                       },
                       {
                         "kind": "column",
@@ -732,7 +706,7 @@
                                     "letterSpacing": 0.04
                                   }
                                 },
-                                "id": "p0nt"
+                                "id": "p0ns"
                               },
                               {
                                 "kind": "text",
@@ -759,10 +733,10 @@
                                     "lineHeight": 1.15
                                   }
                                 },
-                                "id": "p0nu"
+                                "id": "p0nt"
                               }
                             ],
-                            "id": "p0ns"
+                            "id": "p0nr"
                           },
                           {
                             "kind": "text",
@@ -781,7 +755,7 @@
                                 "color": "#ADA897"
                               }
                             },
-                            "id": "p0nv"
+                            "id": "p0nu"
                           },
                           {
                             "kind": "row",
@@ -815,7 +789,7 @@
                                     "nowrap": true
                                   }
                                 },
-                                "id": "p0nx"
+                                "id": "p0nw"
                               },
                               {
                                 "kind": "text",
@@ -840,13 +814,13 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "p0ny"
+                                "id": "p0nx"
                               }
                             ],
-                            "id": "p0nw"
+                            "id": "p0nv"
                           }
                         ],
-                        "id": "p0nr"
+                        "id": "p0nq"
                       },
                       {
                         "kind": "column",
@@ -919,7 +893,7 @@
                                     "letterSpacing": 0.04
                                   }
                                 },
-                                "id": "p0n11"
+                                "id": "p0n10"
                               },
                               {
                                 "kind": "text",
@@ -946,10 +920,10 @@
                                     "lineHeight": 1.15
                                   }
                                 },
-                                "id": "p0n12"
+                                "id": "p0n11"
                               }
                             ],
-                            "id": "p0n10"
+                            "id": "p0nz"
                           },
                           {
                             "kind": "text",
@@ -968,7 +942,7 @@
                                 "color": "#ADA897"
                               }
                             },
-                            "id": "p0n13"
+                            "id": "p0n12"
                           },
                           {
                             "kind": "row",
@@ -1002,7 +976,7 @@
                                     "nowrap": true
                                   }
                                 },
-                                "id": "p0n15"
+                                "id": "p0n14"
                               },
                               {
                                 "kind": "text",
@@ -1027,16 +1001,16 @@
                                     "color": "#ADA897"
                                   }
                                 },
-                                "id": "p0n16"
+                                "id": "p0n15"
                               }
                             ],
-                            "id": "p0n14"
+                            "id": "p0n13"
                           }
                         ],
-                        "id": "p0nz"
+                        "id": "p0ny"
                       }
                     ],
-                    "id": "p0ni"
+                    "id": "p0nh"
                   }
                 ],
                 "id": "p0n5"
@@ -1077,7 +1051,7 @@
                 "width": "fill"
               }
             },
-            "id": "p0n17"
+            "id": "p0n16"
           },
           {
             "kind": "column",
@@ -1125,7 +1099,7 @@
                     "letterSpacing": 0.04
                   }
                 },
-                "id": "p0n19"
+                "id": "p0n18"
               },
               {
                 "kind": "text",
@@ -1168,7 +1142,7 @@
                     }
                   }
                 },
-                "id": "p0n1a"
+                "id": "p0n19"
               },
               {
                 "kind": "column",
@@ -1250,7 +1224,7 @@
                             }
                           ]
                         },
-                        "id": "p0n1c"
+                        "id": "p0n1b"
                       },
                       {
                         "kind": "button",
@@ -1285,7 +1259,7 @@
                             }
                           ]
                         },
-                        "id": "p0n1d"
+                        "id": "p0n1c"
                       },
                       {
                         "kind": "button",
@@ -1320,7 +1294,7 @@
                             }
                           ]
                         },
-                        "id": "p0n1e"
+                        "id": "p0n1d"
                       },
                       {
                         "kind": "button",
@@ -1355,7 +1329,7 @@
                             }
                           ]
                         },
-                        "id": "p0n1f"
+                        "id": "p0n1e"
                       },
                       {
                         "kind": "button",
@@ -1390,7 +1364,7 @@
                             }
                           ]
                         },
-                        "id": "p0n1g"
+                        "id": "p0n1f"
                       },
                       {
                         "kind": "button",
@@ -1425,10 +1399,10 @@
                             }
                           ]
                         },
-                        "id": "p0n1h"
+                        "id": "p0n1g"
                       }
                     ],
-                    "id": "p0n1b"
+                    "id": "p0n1a"
                   },
                   {
                     "kind": "column",
@@ -1488,7 +1462,7 @@
                                 "weight": 700
                               }
                             },
-                            "id": "p0n1k"
+                            "id": "p0n1j"
                           },
                           {
                             "kind": "row",
@@ -1615,7 +1589,7 @@
                                         "letterSpacing": 0.04
                                       }
                                     },
-                                    "id": "p0n1n"
+                                    "id": "p0n1m"
                                   },
                                   {
                                     "kind": "row",
@@ -1650,7 +1624,7 @@
                                             }
                                           }
                                         },
-                                        "id": "p0n1p"
+                                        "id": "p0n1o"
                                       },
                                       {
                                         "kind": "box",
@@ -1687,7 +1661,7 @@
                                             "children": []
                                           }
                                         ],
-                                        "id": "p0n1q"
+                                        "id": "p0n1p"
                                       },
                                       {
                                         "kind": "text",
@@ -1706,10 +1680,10 @@
                                             "nowrap": true
                                           }
                                         },
-                                        "id": "p0n1r"
+                                        "id": "p0n1q"
                                       }
                                     ],
-                                    "id": "p0n1o"
+                                    "id": "p0n1n"
                                   },
                                   {
                                     "kind": "row",
@@ -1744,7 +1718,7 @@
                                             }
                                           }
                                         },
-                                        "id": "p0n1t"
+                                        "id": "p0n1s"
                                       },
                                       {
                                         "kind": "box",
@@ -1781,7 +1755,7 @@
                                             "children": []
                                           }
                                         ],
-                                        "id": "p0n1u"
+                                        "id": "p0n1t"
                                       },
                                       {
                                         "kind": "text",
@@ -1800,10 +1774,10 @@
                                             "nowrap": true
                                           }
                                         },
-                                        "id": "p0n1v"
+                                        "id": "p0n1u"
                                       }
                                     ],
-                                    "id": "p0n1s"
+                                    "id": "p0n1r"
                                   },
                                   {
                                     "kind": "row",
@@ -1842,7 +1816,7 @@
                                             }
                                           }
                                         },
-                                        "id": "p0n1x"
+                                        "id": "p0n1w"
                                       },
                                       {
                                         "kind": "text",
@@ -1860,10 +1834,10 @@
                                             "weight": 700
                                           }
                                         },
-                                        "id": "p0n1y"
+                                        "id": "p0n1x"
                                       }
                                     ],
-                                    "id": "p0n1w"
+                                    "id": "p0n1v"
                                   },
                                   {
                                     "kind": "text",
@@ -1881,10 +1855,10 @@
                                         "color": "#ADA897"
                                       }
                                     },
-                                    "id": "p0n1z"
+                                    "id": "p0n1y"
                                   }
                                 ],
-                                "id": "p0n1m"
+                                "id": "p0n1l"
                               },
                               {
                                 "kind": "column",
@@ -1919,7 +1893,7 @@
                                         "letterSpacing": 0.04
                                       }
                                     },
-                                    "id": "p0n21"
+                                    "id": "p0n20"
                                   },
                                   {
                                     "kind": "row",
@@ -1954,7 +1928,7 @@
                                             }
                                           }
                                         },
-                                        "id": "p0n23"
+                                        "id": "p0n22"
                                       },
                                       {
                                         "kind": "box",
@@ -1991,7 +1965,7 @@
                                             "children": []
                                           }
                                         ],
-                                        "id": "p0n24"
+                                        "id": "p0n23"
                                       },
                                       {
                                         "kind": "text",
@@ -2010,10 +1984,10 @@
                                             "nowrap": true
                                           }
                                         },
-                                        "id": "p0n25"
+                                        "id": "p0n24"
                                       }
                                     ],
-                                    "id": "p0n22"
+                                    "id": "p0n21"
                                   },
                                   {
                                     "kind": "row",
@@ -2048,7 +2022,7 @@
                                             }
                                           }
                                         },
-                                        "id": "p0n27"
+                                        "id": "p0n26"
                                       },
                                       {
                                         "kind": "box",
@@ -2085,7 +2059,7 @@
                                             "children": []
                                           }
                                         ],
-                                        "id": "p0n28"
+                                        "id": "p0n27"
                                       },
                                       {
                                         "kind": "text",
@@ -2104,10 +2078,10 @@
                                             "nowrap": true
                                           }
                                         },
-                                        "id": "p0n29"
+                                        "id": "p0n28"
                                       }
                                     ],
-                                    "id": "p0n26"
+                                    "id": "p0n25"
                                   },
                                   {
                                     "kind": "row",
@@ -2146,7 +2120,7 @@
                                             }
                                           }
                                         },
-                                        "id": "p0n2b"
+                                        "id": "p0n2a"
                                       },
                                       {
                                         "kind": "text",
@@ -2164,10 +2138,10 @@
                                             "weight": 700
                                           }
                                         },
-                                        "id": "p0n2c"
+                                        "id": "p0n2b"
                                       }
                                     ],
-                                    "id": "p0n2a"
+                                    "id": "p0n29"
                                   },
                                   {
                                     "kind": "text",
@@ -2185,16 +2159,16 @@
                                         "color": "#ADA897"
                                       }
                                     },
-                                    "id": "p0n2d"
+                                    "id": "p0n2c"
                                   }
                                 ],
-                                "id": "p0n20"
+                                "id": "p0n1z"
                               }
                             ],
-                            "id": "p0n1l"
+                            "id": "p0n1k"
                           }
                         ],
-                        "id": "p0n1j"
+                        "id": "p0n1i"
                       },
                       {
                         "kind": "column",
@@ -2234,7 +2208,7 @@
                                 "weight": 700
                               }
                             },
-                            "id": "p0n2f"
+                            "id": "p0n2e"
                           },
                           {
                             "kind": "row",
@@ -2361,7 +2335,7 @@
                                         "letterSpacing": 0.04
                                       }
                                     },
-                                    "id": "p0n2i"
+                                    "id": "p0n2h"
                                   },
                                   {
                                     "kind": "row",
@@ -2396,7 +2370,7 @@
                                             }
                                           }
                                         },
-                                        "id": "p0n2k"
+                                        "id": "p0n2j"
                                       },
                                       {
                                         "kind": "box",
@@ -2433,7 +2407,7 @@
                                             "children": []
                                           }
                                         ],
-                                        "id": "p0n2l"
+                                        "id": "p0n2k"
                                       },
                                       {
                                         "kind": "text",
@@ -2452,10 +2426,10 @@
                                             "nowrap": true
                                           }
                                         },
-                                        "id": "p0n2m"
+                                        "id": "p0n2l"
                                       }
                                     ],
-                                    "id": "p0n2j"
+                                    "id": "p0n2i"
                                   },
                                   {
                                     "kind": "row",
@@ -2490,7 +2464,7 @@
                                             }
                                           }
                                         },
-                                        "id": "p0n2o"
+                                        "id": "p0n2n"
                                       },
                                       {
                                         "kind": "box",
@@ -2527,7 +2501,7 @@
                                             "children": []
                                           }
                                         ],
-                                        "id": "p0n2p"
+                                        "id": "p0n2o"
                                       },
                                       {
                                         "kind": "text",
@@ -2546,10 +2520,10 @@
                                             "nowrap": true
                                           }
                                         },
-                                        "id": "p0n2q"
+                                        "id": "p0n2p"
                                       }
                                     ],
-                                    "id": "p0n2n"
+                                    "id": "p0n2m"
                                   },
                                   {
                                     "kind": "row",
@@ -2588,7 +2562,7 @@
                                             }
                                           }
                                         },
-                                        "id": "p0n2s"
+                                        "id": "p0n2r"
                                       },
                                       {
                                         "kind": "text",
@@ -2606,10 +2580,10 @@
                                             "weight": 700
                                           }
                                         },
-                                        "id": "p0n2t"
+                                        "id": "p0n2s"
                                       }
                                     ],
-                                    "id": "p0n2r"
+                                    "id": "p0n2q"
                                   },
                                   {
                                     "kind": "text",
@@ -2627,10 +2601,10 @@
                                         "color": "#ADA897"
                                       }
                                     },
-                                    "id": "p0n2u"
+                                    "id": "p0n2t"
                                   }
                                 ],
-                                "id": "p0n2h"
+                                "id": "p0n2g"
                               },
                               {
                                 "kind": "column",
@@ -2665,7 +2639,7 @@
                                         "letterSpacing": 0.04
                                       }
                                     },
-                                    "id": "p0n2w"
+                                    "id": "p0n2v"
                                   },
                                   {
                                     "kind": "row",
@@ -2700,7 +2674,7 @@
                                             }
                                           }
                                         },
-                                        "id": "p0n2y"
+                                        "id": "p0n2x"
                                       },
                                       {
                                         "kind": "box",
@@ -2737,7 +2711,7 @@
                                             "children": []
                                           }
                                         ],
-                                        "id": "p0n2z"
+                                        "id": "p0n2y"
                                       },
                                       {
                                         "kind": "text",
@@ -2756,10 +2730,10 @@
                                             "nowrap": true
                                           }
                                         },
-                                        "id": "p0n30"
+                                        "id": "p0n2z"
                                       }
                                     ],
-                                    "id": "p0n2x"
+                                    "id": "p0n2w"
                                   },
                                   {
                                     "kind": "row",
@@ -2794,7 +2768,7 @@
                                             }
                                           }
                                         },
-                                        "id": "p0n32"
+                                        "id": "p0n31"
                                       },
                                       {
                                         "kind": "box",
@@ -2831,7 +2805,7 @@
                                             "children": []
                                           }
                                         ],
-                                        "id": "p0n33"
+                                        "id": "p0n32"
                                       },
                                       {
                                         "kind": "text",
@@ -2850,10 +2824,10 @@
                                             "nowrap": true
                                           }
                                         },
-                                        "id": "p0n34"
+                                        "id": "p0n33"
                                       }
                                     ],
-                                    "id": "p0n31"
+                                    "id": "p0n30"
                                   },
                                   {
                                     "kind": "row",
@@ -2892,7 +2866,7 @@
                                             }
                                           }
                                         },
-                                        "id": "p0n36"
+                                        "id": "p0n35"
                                       },
                                       {
                                         "kind": "text",
@@ -2910,10 +2884,10 @@
                                             "weight": 700
                                           }
                                         },
-                                        "id": "p0n37"
+                                        "id": "p0n36"
                                       }
                                     ],
-                                    "id": "p0n35"
+                                    "id": "p0n34"
                                   },
                                   {
                                     "kind": "text",
@@ -2931,16 +2905,16 @@
                                         "color": "#ADA897"
                                       }
                                     },
-                                    "id": "p0n38"
+                                    "id": "p0n37"
                                   }
                                 ],
-                                "id": "p0n2v"
+                                "id": "p0n2u"
                               }
                             ],
-                            "id": "p0n2g"
+                            "id": "p0n2f"
                           }
                         ],
-                        "id": "p0n2e"
+                        "id": "p0n2d"
                       },
                       {
                         "kind": "column",
@@ -2980,7 +2954,7 @@
                                 "weight": 700
                               }
                             },
-                            "id": "p0n3a"
+                            "id": "p0n39"
                           },
                           {
                             "kind": "row",
@@ -3107,7 +3081,7 @@
                                         "letterSpacing": 0.04
                                       }
                                     },
-                                    "id": "p0n3d"
+                                    "id": "p0n3c"
                                   },
                                   {
                                     "kind": "row",
@@ -3142,7 +3116,7 @@
                                             }
                                           }
                                         },
-                                        "id": "p0n3f"
+                                        "id": "p0n3e"
                                       },
                                       {
                                         "kind": "box",
@@ -3179,7 +3153,7 @@
                                             "children": []
                                           }
                                         ],
-                                        "id": "p0n3g"
+                                        "id": "p0n3f"
                                       },
                                       {
                                         "kind": "text",
@@ -3198,10 +3172,10 @@
                                             "nowrap": true
                                           }
                                         },
-                                        "id": "p0n3h"
+                                        "id": "p0n3g"
                                       }
                                     ],
-                                    "id": "p0n3e"
+                                    "id": "p0n3d"
                                   },
                                   {
                                     "kind": "row",
@@ -3236,7 +3210,7 @@
                                             }
                                           }
                                         },
-                                        "id": "p0n3j"
+                                        "id": "p0n3i"
                                       },
                                       {
                                         "kind": "box",
@@ -3273,7 +3247,7 @@
                                             "children": []
                                           }
                                         ],
-                                        "id": "p0n3k"
+                                        "id": "p0n3j"
                                       },
                                       {
                                         "kind": "text",
@@ -3292,10 +3266,10 @@
                                             "nowrap": true
                                           }
                                         },
-                                        "id": "p0n3l"
+                                        "id": "p0n3k"
                                       }
                                     ],
-                                    "id": "p0n3i"
+                                    "id": "p0n3h"
                                   },
                                   {
                                     "kind": "row",
@@ -3334,7 +3308,7 @@
                                             }
                                           }
                                         },
-                                        "id": "p0n3n"
+                                        "id": "p0n3m"
                                       },
                                       {
                                         "kind": "text",
@@ -3352,10 +3326,10 @@
                                             "weight": 700
                                           }
                                         },
-                                        "id": "p0n3o"
+                                        "id": "p0n3n"
                                       }
                                     ],
-                                    "id": "p0n3m"
+                                    "id": "p0n3l"
                                   },
                                   {
                                     "kind": "text",
@@ -3373,10 +3347,10 @@
                                         "color": "#ADA897"
                                       }
                                     },
-                                    "id": "p0n3p"
+                                    "id": "p0n3o"
                                   }
                                 ],
-                                "id": "p0n3c"
+                                "id": "p0n3b"
                               },
                               {
                                 "kind": "column",
@@ -3411,7 +3385,7 @@
                                         "letterSpacing": 0.04
                                       }
                                     },
-                                    "id": "p0n3r"
+                                    "id": "p0n3q"
                                   },
                                   {
                                     "kind": "row",
@@ -3446,7 +3420,7 @@
                                             }
                                           }
                                         },
-                                        "id": "p0n3t"
+                                        "id": "p0n3s"
                                       },
                                       {
                                         "kind": "box",
@@ -3483,7 +3457,7 @@
                                             "children": []
                                           }
                                         ],
-                                        "id": "p0n3u"
+                                        "id": "p0n3t"
                                       },
                                       {
                                         "kind": "text",
@@ -3502,10 +3476,10 @@
                                             "nowrap": true
                                           }
                                         },
-                                        "id": "p0n3v"
+                                        "id": "p0n3u"
                                       }
                                     ],
-                                    "id": "p0n3s"
+                                    "id": "p0n3r"
                                   },
                                   {
                                     "kind": "row",
@@ -3540,7 +3514,7 @@
                                             }
                                           }
                                         },
-                                        "id": "p0n3x"
+                                        "id": "p0n3w"
                                       },
                                       {
                                         "kind": "box",
@@ -3577,7 +3551,7 @@
                                             "children": []
                                           }
                                         ],
-                                        "id": "p0n3y"
+                                        "id": "p0n3x"
                                       },
                                       {
                                         "kind": "text",
@@ -3596,10 +3570,10 @@
                                             "nowrap": true
                                           }
                                         },
-                                        "id": "p0n3z"
+                                        "id": "p0n3y"
                                       }
                                     ],
-                                    "id": "p0n3w"
+                                    "id": "p0n3v"
                                   },
                                   {
                                     "kind": "row",
@@ -3638,7 +3612,7 @@
                                             }
                                           }
                                         },
-                                        "id": "p0n41"
+                                        "id": "p0n40"
                                       },
                                       {
                                         "kind": "text",
@@ -3656,10 +3630,10 @@
                                             "weight": 700
                                           }
                                         },
-                                        "id": "p0n42"
+                                        "id": "p0n41"
                                       }
                                     ],
-                                    "id": "p0n40"
+                                    "id": "p0n3z"
                                   },
                                   {
                                     "kind": "text",
@@ -3677,16 +3651,16 @@
                                         "color": "#ADA897"
                                       }
                                     },
-                                    "id": "p0n43"
+                                    "id": "p0n42"
                                   }
                                 ],
-                                "id": "p0n3q"
+                                "id": "p0n3p"
                               }
                             ],
-                            "id": "p0n3b"
+                            "id": "p0n3a"
                           }
                         ],
-                        "id": "p0n39"
+                        "id": "p0n38"
                       },
                       {
                         "kind": "column",
@@ -3726,7 +3700,7 @@
                                 "weight": 700
                               }
                             },
-                            "id": "p0n45"
+                            "id": "p0n44"
                           },
                           {
                             "kind": "row",
@@ -3853,7 +3827,7 @@
                                         "letterSpacing": 0.04
                                       }
                                     },
-                                    "id": "p0n48"
+                                    "id": "p0n47"
                                   },
                                   {
                                     "kind": "row",
@@ -3888,7 +3862,7 @@
                                             }
                                           }
                                         },
-                                        "id": "p0n4a"
+                                        "id": "p0n49"
                                       },
                                       {
                                         "kind": "box",
@@ -3925,7 +3899,7 @@
                                             "children": []
                                           }
                                         ],
-                                        "id": "p0n4b"
+                                        "id": "p0n4a"
                                       },
                                       {
                                         "kind": "text",
@@ -3944,10 +3918,10 @@
                                             "nowrap": true
                                           }
                                         },
-                                        "id": "p0n4c"
+                                        "id": "p0n4b"
                                       }
                                     ],
-                                    "id": "p0n49"
+                                    "id": "p0n48"
                                   },
                                   {
                                     "kind": "row",
@@ -3982,7 +3956,7 @@
                                             }
                                           }
                                         },
-                                        "id": "p0n4e"
+                                        "id": "p0n4d"
                                       },
                                       {
                                         "kind": "box",
@@ -4019,7 +3993,7 @@
                                             "children": []
                                           }
                                         ],
-                                        "id": "p0n4f"
+                                        "id": "p0n4e"
                                       },
                                       {
                                         "kind": "text",
@@ -4038,10 +4012,10 @@
                                             "nowrap": true
                                           }
                                         },
-                                        "id": "p0n4g"
+                                        "id": "p0n4f"
                                       }
                                     ],
-                                    "id": "p0n4d"
+                                    "id": "p0n4c"
                                   },
                                   {
                                     "kind": "row",
@@ -4080,7 +4054,7 @@
                                             }
                                           }
                                         },
-                                        "id": "p0n4i"
+                                        "id": "p0n4h"
                                       },
                                       {
                                         "kind": "text",
@@ -4088,7 +4062,7 @@
                                           "level": "p",
                                           "runs": [
                                             {
-                                              "text": "faster first paint"
+                                              "text": "faster LCP"
                                             }
                                           ]
                                         },
@@ -4098,10 +4072,10 @@
                                             "weight": 700
                                           }
                                         },
-                                        "id": "p0n4j"
+                                        "id": "p0n4i"
                                       }
                                     ],
-                                    "id": "p0n4h"
+                                    "id": "p0n4g"
                                   },
                                   {
                                     "kind": "text",
@@ -4119,10 +4093,10 @@
                                         "color": "#ADA897"
                                       }
                                     },
-                                    "id": "p0n4k"
+                                    "id": "p0n4j"
                                   }
                                 ],
-                                "id": "p0n47"
+                                "id": "p0n46"
                               },
                               {
                                 "kind": "column",
@@ -4157,7 +4131,7 @@
                                         "letterSpacing": 0.04
                                       }
                                     },
-                                    "id": "p0n4m"
+                                    "id": "p0n4l"
                                   },
                                   {
                                     "kind": "row",
@@ -4192,7 +4166,7 @@
                                             }
                                           }
                                         },
-                                        "id": "p0n4o"
+                                        "id": "p0n4n"
                                       },
                                       {
                                         "kind": "box",
@@ -4229,7 +4203,7 @@
                                             "children": []
                                           }
                                         ],
-                                        "id": "p0n4p"
+                                        "id": "p0n4o"
                                       },
                                       {
                                         "kind": "text",
@@ -4248,10 +4222,10 @@
                                             "nowrap": true
                                           }
                                         },
-                                        "id": "p0n4q"
+                                        "id": "p0n4p"
                                       }
                                     ],
-                                    "id": "p0n4n"
+                                    "id": "p0n4m"
                                   },
                                   {
                                     "kind": "row",
@@ -4286,7 +4260,7 @@
                                             }
                                           }
                                         },
-                                        "id": "p0n4s"
+                                        "id": "p0n4r"
                                       },
                                       {
                                         "kind": "box",
@@ -4323,7 +4297,7 @@
                                             "children": []
                                           }
                                         ],
-                                        "id": "p0n4t"
+                                        "id": "p0n4s"
                                       },
                                       {
                                         "kind": "text",
@@ -4342,10 +4316,10 @@
                                             "nowrap": true
                                           }
                                         },
-                                        "id": "p0n4u"
+                                        "id": "p0n4t"
                                       }
                                     ],
-                                    "id": "p0n4r"
+                                    "id": "p0n4q"
                                   },
                                   {
                                     "kind": "row",
@@ -4384,7 +4358,7 @@
                                             }
                                           }
                                         },
-                                        "id": "p0n4w"
+                                        "id": "p0n4v"
                                       },
                                       {
                                         "kind": "text",
@@ -4392,7 +4366,7 @@
                                           "level": "p",
                                           "runs": [
                                             {
-                                              "text": "faster first paint"
+                                              "text": "faster LCP"
                                             }
                                           ]
                                         },
@@ -4402,10 +4376,10 @@
                                             "weight": 700
                                           }
                                         },
-                                        "id": "p0n4x"
+                                        "id": "p0n4w"
                                       }
                                     ],
-                                    "id": "p0n4v"
+                                    "id": "p0n4u"
                                   },
                                   {
                                     "kind": "text",
@@ -4423,16 +4397,16 @@
                                         "color": "#ADA897"
                                       }
                                     },
-                                    "id": "p0n4y"
+                                    "id": "p0n4x"
                                   }
                                 ],
-                                "id": "p0n4l"
+                                "id": "p0n4k"
                               }
                             ],
-                            "id": "p0n46"
+                            "id": "p0n45"
                           }
                         ],
-                        "id": "p0n44"
+                        "id": "p0n43"
                       },
                       {
                         "kind": "column",
@@ -4472,7 +4446,7 @@
                                 "weight": 700
                               }
                             },
-                            "id": "p0n50"
+                            "id": "p0n4z"
                           },
                           {
                             "kind": "row",
@@ -4599,7 +4573,7 @@
                                         "letterSpacing": 0.04
                                       }
                                     },
-                                    "id": "p0n53"
+                                    "id": "p0n52"
                                   },
                                   {
                                     "kind": "row",
@@ -4634,7 +4608,7 @@
                                             }
                                           }
                                         },
-                                        "id": "p0n55"
+                                        "id": "p0n54"
                                       },
                                       {
                                         "kind": "box",
@@ -4671,7 +4645,7 @@
                                             "children": []
                                           }
                                         ],
-                                        "id": "p0n56"
+                                        "id": "p0n55"
                                       },
                                       {
                                         "kind": "text",
@@ -4690,10 +4664,10 @@
                                             "nowrap": true
                                           }
                                         },
-                                        "id": "p0n57"
+                                        "id": "p0n56"
                                       }
                                     ],
-                                    "id": "p0n54"
+                                    "id": "p0n53"
                                   },
                                   {
                                     "kind": "row",
@@ -4728,7 +4702,7 @@
                                             }
                                           }
                                         },
-                                        "id": "p0n59"
+                                        "id": "p0n58"
                                       },
                                       {
                                         "kind": "box",
@@ -4765,7 +4739,7 @@
                                             "children": []
                                           }
                                         ],
-                                        "id": "p0n5a"
+                                        "id": "p0n59"
                                       },
                                       {
                                         "kind": "text",
@@ -4784,10 +4758,10 @@
                                             "nowrap": true
                                           }
                                         },
-                                        "id": "p0n5b"
+                                        "id": "p0n5a"
                                       }
                                     ],
-                                    "id": "p0n58"
+                                    "id": "p0n57"
                                   },
                                   {
                                     "kind": "row",
@@ -4826,7 +4800,7 @@
                                             }
                                           }
                                         },
-                                        "id": "p0n5d"
+                                        "id": "p0n5c"
                                       },
                                       {
                                         "kind": "text",
@@ -4844,10 +4818,10 @@
                                             "weight": 700
                                           }
                                         },
-                                        "id": "p0n5e"
+                                        "id": "p0n5d"
                                       }
                                     ],
-                                    "id": "p0n5c"
+                                    "id": "p0n5b"
                                   },
                                   {
                                     "kind": "text",
@@ -4865,10 +4839,10 @@
                                         "color": "#ADA897"
                                       }
                                     },
-                                    "id": "p0n5f"
+                                    "id": "p0n5e"
                                   }
                                 ],
-                                "id": "p0n52"
+                                "id": "p0n51"
                               },
                               {
                                 "kind": "column",
@@ -4903,7 +4877,7 @@
                                         "letterSpacing": 0.04
                                       }
                                     },
-                                    "id": "p0n5h"
+                                    "id": "p0n5g"
                                   },
                                   {
                                     "kind": "row",
@@ -4938,7 +4912,7 @@
                                             }
                                           }
                                         },
-                                        "id": "p0n5j"
+                                        "id": "p0n5i"
                                       },
                                       {
                                         "kind": "box",
@@ -4975,7 +4949,7 @@
                                             "children": []
                                           }
                                         ],
-                                        "id": "p0n5k"
+                                        "id": "p0n5j"
                                       },
                                       {
                                         "kind": "text",
@@ -4994,10 +4968,10 @@
                                             "nowrap": true
                                           }
                                         },
-                                        "id": "p0n5l"
+                                        "id": "p0n5k"
                                       }
                                     ],
-                                    "id": "p0n5i"
+                                    "id": "p0n5h"
                                   },
                                   {
                                     "kind": "row",
@@ -5032,7 +5006,7 @@
                                             }
                                           }
                                         },
-                                        "id": "p0n5n"
+                                        "id": "p0n5m"
                                       },
                                       {
                                         "kind": "box",
@@ -5069,7 +5043,7 @@
                                             "children": []
                                           }
                                         ],
-                                        "id": "p0n5o"
+                                        "id": "p0n5n"
                                       },
                                       {
                                         "kind": "text",
@@ -5088,10 +5062,10 @@
                                             "nowrap": true
                                           }
                                         },
-                                        "id": "p0n5p"
+                                        "id": "p0n5o"
                                       }
                                     ],
-                                    "id": "p0n5m"
+                                    "id": "p0n5l"
                                   },
                                   {
                                     "kind": "row",
@@ -5130,7 +5104,7 @@
                                             }
                                           }
                                         },
-                                        "id": "p0n5r"
+                                        "id": "p0n5q"
                                       },
                                       {
                                         "kind": "text",
@@ -5148,10 +5122,10 @@
                                             "weight": 700
                                           }
                                         },
-                                        "id": "p0n5s"
+                                        "id": "p0n5r"
                                       }
                                     ],
-                                    "id": "p0n5q"
+                                    "id": "p0n5p"
                                   },
                                   {
                                     "kind": "text",
@@ -5169,16 +5143,16 @@
                                         "color": "#ADA897"
                                       }
                                     },
-                                    "id": "p0n5t"
+                                    "id": "p0n5s"
                                   }
                                 ],
-                                "id": "p0n5g"
+                                "id": "p0n5f"
                               }
                             ],
-                            "id": "p0n51"
+                            "id": "p0n50"
                           }
                         ],
-                        "id": "p0n4z"
+                        "id": "p0n4y"
                       },
                       {
                         "kind": "column",
@@ -5218,7 +5192,7 @@
                                 "weight": 700
                               }
                             },
-                            "id": "p0n5v"
+                            "id": "p0n5u"
                           },
                           {
                             "kind": "row",
@@ -5345,7 +5319,7 @@
                                         "letterSpacing": 0.04
                                       }
                                     },
-                                    "id": "p0n5y"
+                                    "id": "p0n5x"
                                   },
                                   {
                                     "kind": "row",
@@ -5380,7 +5354,7 @@
                                             }
                                           }
                                         },
-                                        "id": "p0n60"
+                                        "id": "p0n5z"
                                       },
                                       {
                                         "kind": "box",
@@ -5417,7 +5391,7 @@
                                             "children": []
                                           }
                                         ],
-                                        "id": "p0n61"
+                                        "id": "p0n60"
                                       },
                                       {
                                         "kind": "text",
@@ -5436,10 +5410,10 @@
                                             "nowrap": true
                                           }
                                         },
-                                        "id": "p0n62"
+                                        "id": "p0n61"
                                       }
                                     ],
-                                    "id": "p0n5z"
+                                    "id": "p0n5y"
                                   },
                                   {
                                     "kind": "row",
@@ -5474,7 +5448,7 @@
                                             }
                                           }
                                         },
-                                        "id": "p0n64"
+                                        "id": "p0n63"
                                       },
                                       {
                                         "kind": "box",
@@ -5511,7 +5485,7 @@
                                             "children": []
                                           }
                                         ],
-                                        "id": "p0n65"
+                                        "id": "p0n64"
                                       },
                                       {
                                         "kind": "text",
@@ -5530,10 +5504,10 @@
                                             "nowrap": true
                                           }
                                         },
-                                        "id": "p0n66"
+                                        "id": "p0n65"
                                       }
                                     ],
-                                    "id": "p0n63"
+                                    "id": "p0n62"
                                   },
                                   {
                                     "kind": "row",
@@ -5572,7 +5546,7 @@
                                             }
                                           }
                                         },
-                                        "id": "p0n68"
+                                        "id": "p0n67"
                                       },
                                       {
                                         "kind": "text",
@@ -5590,10 +5564,10 @@
                                             "weight": 700
                                           }
                                         },
-                                        "id": "p0n69"
+                                        "id": "p0n68"
                                       }
                                     ],
-                                    "id": "p0n67"
+                                    "id": "p0n66"
                                   },
                                   {
                                     "kind": "text",
@@ -5611,10 +5585,10 @@
                                         "color": "#ADA897"
                                       }
                                     },
-                                    "id": "p0n6a"
+                                    "id": "p0n69"
                                   }
                                 ],
-                                "id": "p0n5x"
+                                "id": "p0n5w"
                               },
                               {
                                 "kind": "column",
@@ -5649,7 +5623,7 @@
                                         "letterSpacing": 0.04
                                       }
                                     },
-                                    "id": "p0n6c"
+                                    "id": "p0n6b"
                                   },
                                   {
                                     "kind": "row",
@@ -5684,7 +5658,7 @@
                                             }
                                           }
                                         },
-                                        "id": "p0n6e"
+                                        "id": "p0n6d"
                                       },
                                       {
                                         "kind": "box",
@@ -5721,7 +5695,7 @@
                                             "children": []
                                           }
                                         ],
-                                        "id": "p0n6f"
+                                        "id": "p0n6e"
                                       },
                                       {
                                         "kind": "text",
@@ -5740,10 +5714,10 @@
                                             "nowrap": true
                                           }
                                         },
-                                        "id": "p0n6g"
+                                        "id": "p0n6f"
                                       }
                                     ],
-                                    "id": "p0n6d"
+                                    "id": "p0n6c"
                                   },
                                   {
                                     "kind": "row",
@@ -5778,7 +5752,7 @@
                                             }
                                           }
                                         },
-                                        "id": "p0n6i"
+                                        "id": "p0n6h"
                                       },
                                       {
                                         "kind": "box",
@@ -5815,7 +5789,7 @@
                                             "children": []
                                           }
                                         ],
-                                        "id": "p0n6j"
+                                        "id": "p0n6i"
                                       },
                                       {
                                         "kind": "text",
@@ -5834,10 +5808,10 @@
                                             "nowrap": true
                                           }
                                         },
-                                        "id": "p0n6k"
+                                        "id": "p0n6j"
                                       }
                                     ],
-                                    "id": "p0n6h"
+                                    "id": "p0n6g"
                                   },
                                   {
                                     "kind": "row",
@@ -5876,7 +5850,7 @@
                                             }
                                           }
                                         },
-                                        "id": "p0n6m"
+                                        "id": "p0n6l"
                                       },
                                       {
                                         "kind": "text",
@@ -5894,10 +5868,10 @@
                                             "weight": 700
                                           }
                                         },
-                                        "id": "p0n6n"
+                                        "id": "p0n6m"
                                       }
                                     ],
-                                    "id": "p0n6l"
+                                    "id": "p0n6k"
                                   },
                                   {
                                     "kind": "text",
@@ -5915,19 +5889,19 @@
                                         "color": "#ADA897"
                                       }
                                     },
-                                    "id": "p0n6o"
+                                    "id": "p0n6n"
                                   }
                                 ],
-                                "id": "p0n6b"
+                                "id": "p0n6a"
                               }
                             ],
-                            "id": "p0n5w"
+                            "id": "p0n5v"
                           }
                         ],
-                        "id": "p0n5u"
+                        "id": "p0n5t"
                       }
                     ],
-                    "id": "p0n1i"
+                    "id": "p0n1h"
                   }
                 ]
               },
@@ -5955,7 +5929,7 @@
                     }
                   }
                 },
-                "id": "p0n6p"
+                "id": "p0n6o"
               },
               {
                 "kind": "row",
@@ -5996,7 +5970,7 @@
                         "bg": "#FFF9DF"
                       }
                     },
-                    "id": "p0n6r"
+                    "id": "p0n6q"
                   },
                   {
                     "kind": "button",
@@ -6031,13 +6005,13 @@
                         }
                       }
                     },
-                    "id": "p0n6s"
+                    "id": "p0n6r"
                   }
                 ],
-                "id": "p0n6q"
+                "id": "p0n6p"
               }
             ],
-            "id": "p0n18"
+            "id": "p0n17"
           },
           {
             "kind": "column",
@@ -6085,7 +6059,7 @@
                     "letterSpacing": 0.04
                   }
                 },
-                "id": "p0n6u"
+                "id": "p0n6t"
               },
               {
                 "kind": "text",
@@ -6128,7 +6102,7 @@
                     }
                   }
                 },
-                "id": "p0n6v"
+                "id": "p0n6u"
               },
               {
                 "kind": "grid",
@@ -6197,7 +6171,7 @@
                             }
                           }
                         },
-                        "id": "p0n6y"
+                        "id": "p0n6x"
                       },
                       {
                         "kind": "text",
@@ -6216,10 +6190,10 @@
                             "color": "#ADA897"
                           }
                         },
-                        "id": "p0n6z"
+                        "id": "p0n6y"
                       }
                     ],
-                    "id": "p0n6x"
+                    "id": "p0n6w"
                   },
                   {
                     "kind": "column",
@@ -6253,7 +6227,7 @@
                             }
                           }
                         },
-                        "id": "p0n71"
+                        "id": "p0n70"
                       },
                       {
                         "kind": "text",
@@ -6272,10 +6246,10 @@
                             "color": "#ADA897"
                           }
                         },
-                        "id": "p0n72"
+                        "id": "p0n71"
                       }
                     ],
-                    "id": "p0n70"
+                    "id": "p0n6z"
                   },
                   {
                     "kind": "column",
@@ -6309,7 +6283,7 @@
                             }
                           }
                         },
-                        "id": "p0n74"
+                        "id": "p0n73"
                       },
                       {
                         "kind": "text",
@@ -6328,10 +6302,10 @@
                             "color": "#ADA897"
                           }
                         },
-                        "id": "p0n75"
+                        "id": "p0n74"
                       }
                     ],
-                    "id": "p0n73"
+                    "id": "p0n72"
                   },
                   {
                     "kind": "column",
@@ -6365,7 +6339,7 @@
                             }
                           }
                         },
-                        "id": "p0n77"
+                        "id": "p0n76"
                       },
                       {
                         "kind": "text",
@@ -6384,13 +6358,13 @@
                             "color": "#ADA897"
                           }
                         },
-                        "id": "p0n78"
+                        "id": "p0n77"
                       }
                     ],
-                    "id": "p0n76"
+                    "id": "p0n75"
                   }
                 ],
-                "id": "p0n6w"
+                "id": "p0n6v"
               },
               {
                 "kind": "text",
@@ -6416,7 +6390,7 @@
                     }
                   }
                 },
-                "id": "p0n79"
+                "id": "p0n78"
               },
               {
                 "kind": "row",
@@ -6457,7 +6431,7 @@
                         "bg": "#FFF9DF"
                       }
                     },
-                    "id": "p0n7b"
+                    "id": "p0n7a"
                   },
                   {
                     "kind": "button",
@@ -6492,13 +6466,13 @@
                         }
                       }
                     },
-                    "id": "p0n7c"
+                    "id": "p0n7b"
                   }
                 ],
-                "id": "p0n7a"
+                "id": "p0n79"
               }
             ],
-            "id": "p0n6t"
+            "id": "p0n6s"
           },
           {
             "kind": "column",
@@ -6546,7 +6520,7 @@
                     "letterSpacing": 0.04
                   }
                 },
-                "id": "p0n7e"
+                "id": "p0n7d"
               },
               {
                 "kind": "text",
@@ -6589,7 +6563,7 @@
                     }
                   }
                 },
-                "id": "p0n7f"
+                "id": "p0n7e"
               },
               {
                 "kind": "grid",
@@ -6658,7 +6632,7 @@
                             }
                           }
                         },
-                        "id": "p0n7i"
+                        "id": "p0n7h"
                       },
                       {
                         "kind": "text",
@@ -6677,10 +6651,10 @@
                             "color": "#ADA897"
                           }
                         },
-                        "id": "p0n7j"
+                        "id": "p0n7i"
                       }
                     ],
-                    "id": "p0n7h"
+                    "id": "p0n7g"
                   },
                   {
                     "kind": "column",
@@ -6714,7 +6688,7 @@
                             }
                           }
                         },
-                        "id": "p0n7l"
+                        "id": "p0n7k"
                       },
                       {
                         "kind": "text",
@@ -6733,10 +6707,10 @@
                             "color": "#ADA897"
                           }
                         },
-                        "id": "p0n7m"
+                        "id": "p0n7l"
                       }
                     ],
-                    "id": "p0n7k"
+                    "id": "p0n7j"
                   },
                   {
                     "kind": "column",
@@ -6770,7 +6744,7 @@
                             }
                           }
                         },
-                        "id": "p0n7o"
+                        "id": "p0n7n"
                       },
                       {
                         "kind": "text",
@@ -6789,10 +6763,10 @@
                             "color": "#ADA897"
                           }
                         },
-                        "id": "p0n7p"
+                        "id": "p0n7o"
                       }
                     ],
-                    "id": "p0n7n"
+                    "id": "p0n7m"
                   },
                   {
                     "kind": "column",
@@ -6826,7 +6800,7 @@
                             }
                           }
                         },
-                        "id": "p0n7r"
+                        "id": "p0n7q"
                       },
                       {
                         "kind": "text",
@@ -6845,13 +6819,13 @@
                             "color": "#ADA897"
                           }
                         },
-                        "id": "p0n7s"
+                        "id": "p0n7r"
                       }
                     ],
-                    "id": "p0n7q"
+                    "id": "p0n7p"
                   }
                 ],
-                "id": "p0n7g"
+                "id": "p0n7f"
               },
               {
                 "kind": "text",
@@ -6877,7 +6851,7 @@
                     }
                   }
                 },
-                "id": "p0n7t"
+                "id": "p0n7s"
               },
               {
                 "kind": "row",
@@ -6918,7 +6892,7 @@
                         "bg": "#FFF9DF"
                       }
                     },
-                    "id": "p0n7v"
+                    "id": "p0n7u"
                   },
                   {
                     "kind": "button",
@@ -6953,13 +6927,13 @@
                         }
                       }
                     },
-                    "id": "p0n7w"
+                    "id": "p0n7v"
                   }
                 ],
-                "id": "p0n7u"
+                "id": "p0n7t"
               }
             ],
-            "id": "p0n7d"
+            "id": "p0n7c"
           },
           {
             "kind": "column",
@@ -7035,10 +7009,10 @@
                             }
                           }
                         },
-                        "id": "p0n80"
+                        "id": "p0n7z"
                       }
                     ],
-                    "id": "p0n7z"
+                    "id": "p0n7y"
                   },
                   {
                     "kind": "column",
@@ -7074,13 +7048,13 @@
                             }
                           }
                         },
-                        "id": "p0n82"
+                        "id": "p0n81"
                       }
                     ],
-                    "id": "p0n81"
+                    "id": "p0n80"
                   }
                 ],
-                "id": "p0n7y"
+                "id": "p0n7x"
               },
               {
                 "kind": "column",
@@ -7163,7 +7137,7 @@
                             }
                           ]
                         },
-                        "id": "p0n85"
+                        "id": "p0n84"
                       },
                       {
                         "kind": "button",
@@ -7198,7 +7172,7 @@
                             }
                           ]
                         },
-                        "id": "p0n86"
+                        "id": "p0n85"
                       },
                       {
                         "kind": "button",
@@ -7233,7 +7207,7 @@
                             }
                           ]
                         },
-                        "id": "p0n87"
+                        "id": "p0n86"
                       },
                       {
                         "kind": "button",
@@ -7268,7 +7242,7 @@
                             }
                           ]
                         },
-                        "id": "p0n88"
+                        "id": "p0n87"
                       },
                       {
                         "kind": "button",
@@ -7303,7 +7277,7 @@
                             }
                           ]
                         },
-                        "id": "p0n89"
+                        "id": "p0n88"
                       },
                       {
                         "kind": "button",
@@ -7338,7 +7312,7 @@
                             }
                           ]
                         },
-                        "id": "p0n8a"
+                        "id": "p0n89"
                       },
                       {
                         "kind": "button",
@@ -7373,7 +7347,7 @@
                             }
                           ]
                         },
-                        "id": "p0n8b"
+                        "id": "p0n8a"
                       },
                       {
                         "kind": "button",
@@ -7408,10 +7382,10 @@
                             }
                           ]
                         },
-                        "id": "p0n8c"
+                        "id": "p0n8b"
                       }
                     ],
-                    "id": "p0n84"
+                    "id": "p0n83"
                   },
                   {
                     "kind": "column",
@@ -7475,7 +7449,7 @@
                                 "size": 22
                               }
                             },
-                            "id": "p0n8f"
+                            "id": "p0n8e"
                           },
                           {
                             "kind": "row",
@@ -7541,7 +7515,7 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0n8i"
+                                    "id": "p0n8h"
                                   },
                                   {
                                     "kind": "text",
@@ -7564,10 +7538,10 @@
                                         }
                                       }
                                     },
-                                    "id": "p0n8j"
+                                    "id": "p0n8i"
                                   }
                                 ],
-                                "id": "p0n8h"
+                                "id": "p0n8g"
                               },
                               {
                                 "kind": "column",
@@ -7597,7 +7571,7 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0n8l"
+                                    "id": "p0n8k"
                                   },
                                   {
                                     "kind": "text",
@@ -7620,10 +7594,10 @@
                                         }
                                       }
                                     },
-                                    "id": "p0n8m"
+                                    "id": "p0n8l"
                                   }
                                 ],
-                                "id": "p0n8k"
+                                "id": "p0n8j"
                               },
                               {
                                 "kind": "column",
@@ -7653,7 +7627,7 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0n8o"
+                                    "id": "p0n8n"
                                   },
                                   {
                                     "kind": "text",
@@ -7676,10 +7650,10 @@
                                         }
                                       }
                                     },
-                                    "id": "p0n8p"
+                                    "id": "p0n8o"
                                   }
                                 ],
-                                "id": "p0n8n"
+                                "id": "p0n8m"
                               },
                               {
                                 "kind": "column",
@@ -7709,7 +7683,7 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0n8r"
+                                    "id": "p0n8q"
                                   },
                                   {
                                     "kind": "text",
@@ -7732,10 +7706,10 @@
                                         }
                                       }
                                     },
-                                    "id": "p0n8s"
+                                    "id": "p0n8r"
                                   }
                                 ],
-                                "id": "p0n8q"
+                                "id": "p0n8p"
                               },
                               {
                                 "kind": "column",
@@ -7765,7 +7739,7 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0n8u"
+                                    "id": "p0n8t"
                                   },
                                   {
                                     "kind": "text",
@@ -7788,10 +7762,10 @@
                                         }
                                       }
                                     },
-                                    "id": "p0n8v"
+                                    "id": "p0n8u"
                                   }
                                 ],
-                                "id": "p0n8t"
+                                "id": "p0n8s"
                               },
                               {
                                 "kind": "column",
@@ -7821,7 +7795,7 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0n8x"
+                                    "id": "p0n8w"
                                   },
                                   {
                                     "kind": "text",
@@ -7844,10 +7818,10 @@
                                         }
                                       }
                                     },
-                                    "id": "p0n8y"
+                                    "id": "p0n8x"
                                   }
                                 ],
-                                "id": "p0n8w"
+                                "id": "p0n8v"
                               },
                               {
                                 "kind": "column",
@@ -7877,7 +7851,7 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0n90"
+                                    "id": "p0n8z"
                                   },
                                   {
                                     "kind": "text",
@@ -7900,13 +7874,13 @@
                                         }
                                       }
                                     },
-                                    "id": "p0n91"
+                                    "id": "p0n90"
                                   }
                                 ],
-                                "id": "p0n8z"
+                                "id": "p0n8y"
                               }
                             ],
-                            "id": "p0n8g"
+                            "id": "p0n8f"
                           },
                           {
                             "kind": "button",
@@ -7941,10 +7915,10 @@
                                 }
                               }
                             },
-                            "id": "p0n92"
+                            "id": "p0n91"
                           }
                         ],
-                        "id": "p0n8e"
+                        "id": "p0n8d"
                       },
                       {
                         "kind": "column",
@@ -7988,7 +7962,7 @@
                                 "size": 22
                               }
                             },
-                            "id": "p0n94"
+                            "id": "p0n93"
                           },
                           {
                             "kind": "row",
@@ -8054,7 +8028,7 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0n97"
+                                    "id": "p0n96"
                                   },
                                   {
                                     "kind": "text",
@@ -8077,10 +8051,10 @@
                                         }
                                       }
                                     },
-                                    "id": "p0n98"
+                                    "id": "p0n97"
                                   }
                                 ],
-                                "id": "p0n96"
+                                "id": "p0n95"
                               },
                               {
                                 "kind": "column",
@@ -8110,7 +8084,7 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0n9a"
+                                    "id": "p0n99"
                                   },
                                   {
                                     "kind": "text",
@@ -8133,10 +8107,10 @@
                                         }
                                       }
                                     },
-                                    "id": "p0n9b"
+                                    "id": "p0n9a"
                                   }
                                 ],
-                                "id": "p0n99"
+                                "id": "p0n98"
                               },
                               {
                                 "kind": "column",
@@ -8166,7 +8140,7 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0n9d"
+                                    "id": "p0n9c"
                                   },
                                   {
                                     "kind": "text",
@@ -8189,10 +8163,10 @@
                                         }
                                       }
                                     },
-                                    "id": "p0n9e"
+                                    "id": "p0n9d"
                                   }
                                 ],
-                                "id": "p0n9c"
+                                "id": "p0n9b"
                               },
                               {
                                 "kind": "column",
@@ -8222,7 +8196,7 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0n9g"
+                                    "id": "p0n9f"
                                   },
                                   {
                                     "kind": "text",
@@ -8245,13 +8219,13 @@
                                         }
                                       }
                                     },
-                                    "id": "p0n9h"
+                                    "id": "p0n9g"
                                   }
                                 ],
-                                "id": "p0n9f"
+                                "id": "p0n9e"
                               }
                             ],
-                            "id": "p0n95"
+                            "id": "p0n94"
                           },
                           {
                             "kind": "button",
@@ -8286,10 +8260,10 @@
                                 }
                               }
                             },
-                            "id": "p0n9i"
+                            "id": "p0n9h"
                           }
                         ],
-                        "id": "p0n93"
+                        "id": "p0n92"
                       },
                       {
                         "kind": "column",
@@ -8333,7 +8307,7 @@
                                 "size": 22
                               }
                             },
-                            "id": "p0n9k"
+                            "id": "p0n9j"
                           },
                           {
                             "kind": "row",
@@ -8399,7 +8373,7 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0n9n"
+                                    "id": "p0n9m"
                                   },
                                   {
                                     "kind": "text",
@@ -8422,10 +8396,10 @@
                                         }
                                       }
                                     },
-                                    "id": "p0n9o"
+                                    "id": "p0n9n"
                                   }
                                 ],
-                                "id": "p0n9m"
+                                "id": "p0n9l"
                               },
                               {
                                 "kind": "column",
@@ -8455,7 +8429,7 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0n9q"
+                                    "id": "p0n9p"
                                   },
                                   {
                                     "kind": "text",
@@ -8478,10 +8452,10 @@
                                         }
                                       }
                                     },
-                                    "id": "p0n9r"
+                                    "id": "p0n9q"
                                   }
                                 ],
-                                "id": "p0n9p"
+                                "id": "p0n9o"
                               },
                               {
                                 "kind": "column",
@@ -8511,7 +8485,7 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0n9t"
+                                    "id": "p0n9s"
                                   },
                                   {
                                     "kind": "text",
@@ -8534,13 +8508,13 @@
                                         }
                                       }
                                     },
-                                    "id": "p0n9u"
+                                    "id": "p0n9t"
                                   }
                                 ],
-                                "id": "p0n9s"
+                                "id": "p0n9r"
                               }
                             ],
-                            "id": "p0n9l"
+                            "id": "p0n9k"
                           },
                           {
                             "kind": "button",
@@ -8575,10 +8549,10 @@
                                 }
                               }
                             },
-                            "id": "p0n9v"
+                            "id": "p0n9u"
                           }
                         ],
-                        "id": "p0n9j"
+                        "id": "p0n9i"
                       },
                       {
                         "kind": "column",
@@ -8622,7 +8596,7 @@
                                 "size": 22
                               }
                             },
-                            "id": "p0n9x"
+                            "id": "p0n9w"
                           },
                           {
                             "kind": "row",
@@ -8688,7 +8662,7 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0na0"
+                                    "id": "p0n9z"
                                   },
                                   {
                                     "kind": "text",
@@ -8711,10 +8685,10 @@
                                         }
                                       }
                                     },
-                                    "id": "p0na1"
+                                    "id": "p0na0"
                                   }
                                 ],
-                                "id": "p0n9z"
+                                "id": "p0n9y"
                               },
                               {
                                 "kind": "column",
@@ -8744,7 +8718,7 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0na3"
+                                    "id": "p0na2"
                                   },
                                   {
                                     "kind": "text",
@@ -8767,10 +8741,10 @@
                                         }
                                       }
                                     },
-                                    "id": "p0na4"
+                                    "id": "p0na3"
                                   }
                                 ],
-                                "id": "p0na2"
+                                "id": "p0na1"
                               },
                               {
                                 "kind": "column",
@@ -8800,7 +8774,7 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0na6"
+                                    "id": "p0na5"
                                   },
                                   {
                                     "kind": "text",
@@ -8823,10 +8797,10 @@
                                         }
                                       }
                                     },
-                                    "id": "p0na7"
+                                    "id": "p0na6"
                                   }
                                 ],
-                                "id": "p0na5"
+                                "id": "p0na4"
                               },
                               {
                                 "kind": "column",
@@ -8856,7 +8830,7 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0na9"
+                                    "id": "p0na8"
                                   },
                                   {
                                     "kind": "text",
@@ -8879,13 +8853,13 @@
                                         }
                                       }
                                     },
-                                    "id": "p0naa"
+                                    "id": "p0na9"
                                   }
                                 ],
-                                "id": "p0na8"
+                                "id": "p0na7"
                               }
                             ],
-                            "id": "p0n9y"
+                            "id": "p0n9x"
                           },
                           {
                             "kind": "button",
@@ -8920,10 +8894,10 @@
                                 }
                               }
                             },
-                            "id": "p0nab"
+                            "id": "p0naa"
                           }
                         ],
-                        "id": "p0n9w"
+                        "id": "p0n9v"
                       },
                       {
                         "kind": "column",
@@ -8967,7 +8941,7 @@
                                 "size": 22
                               }
                             },
-                            "id": "p0nad"
+                            "id": "p0nac"
                           },
                           {
                             "kind": "row",
@@ -9033,7 +9007,7 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0nag"
+                                    "id": "p0naf"
                                   },
                                   {
                                     "kind": "text",
@@ -9056,10 +9030,10 @@
                                         }
                                       }
                                     },
-                                    "id": "p0nah"
+                                    "id": "p0nag"
                                   }
                                 ],
-                                "id": "p0naf"
+                                "id": "p0nae"
                               },
                               {
                                 "kind": "column",
@@ -9089,7 +9063,7 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0naj"
+                                    "id": "p0nai"
                                   },
                                   {
                                     "kind": "text",
@@ -9112,10 +9086,10 @@
                                         }
                                       }
                                     },
-                                    "id": "p0nak"
+                                    "id": "p0naj"
                                   }
                                 ],
-                                "id": "p0nai"
+                                "id": "p0nah"
                               },
                               {
                                 "kind": "column",
@@ -9145,7 +9119,7 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0nam"
+                                    "id": "p0nal"
                                   },
                                   {
                                     "kind": "text",
@@ -9168,13 +9142,13 @@
                                         }
                                       }
                                     },
-                                    "id": "p0nan"
+                                    "id": "p0nam"
                                   }
                                 ],
-                                "id": "p0nal"
+                                "id": "p0nak"
                               }
                             ],
-                            "id": "p0nae"
+                            "id": "p0nad"
                           },
                           {
                             "kind": "button",
@@ -9209,10 +9183,10 @@
                                 }
                               }
                             },
-                            "id": "p0nao"
+                            "id": "p0nan"
                           }
                         ],
-                        "id": "p0nac"
+                        "id": "p0nab"
                       },
                       {
                         "kind": "column",
@@ -9256,7 +9230,7 @@
                                 "size": 22
                               }
                             },
-                            "id": "p0naq"
+                            "id": "p0nap"
                           },
                           {
                             "kind": "row",
@@ -9322,7 +9296,7 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0nat"
+                                    "id": "p0nas"
                                   },
                                   {
                                     "kind": "text",
@@ -9345,10 +9319,10 @@
                                         }
                                       }
                                     },
-                                    "id": "p0nau"
+                                    "id": "p0nat"
                                   }
                                 ],
-                                "id": "p0nas"
+                                "id": "p0nar"
                               },
                               {
                                 "kind": "column",
@@ -9378,7 +9352,7 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0naw"
+                                    "id": "p0nav"
                                   },
                                   {
                                     "kind": "text",
@@ -9401,10 +9375,10 @@
                                         }
                                       }
                                     },
-                                    "id": "p0nax"
+                                    "id": "p0naw"
                                   }
                                 ],
-                                "id": "p0nav"
+                                "id": "p0nau"
                               },
                               {
                                 "kind": "column",
@@ -9434,7 +9408,7 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0naz"
+                                    "id": "p0nay"
                                   },
                                   {
                                     "kind": "text",
@@ -9457,13 +9431,13 @@
                                         }
                                       }
                                     },
-                                    "id": "p0nb0"
+                                    "id": "p0naz"
                                   }
                                 ],
-                                "id": "p0nay"
+                                "id": "p0nax"
                               }
                             ],
-                            "id": "p0nar"
+                            "id": "p0naq"
                           },
                           {
                             "kind": "button",
@@ -9498,10 +9472,10 @@
                                 }
                               }
                             },
-                            "id": "p0nb1"
+                            "id": "p0nb0"
                           }
                         ],
-                        "id": "p0nap"
+                        "id": "p0nao"
                       },
                       {
                         "kind": "column",
@@ -9545,7 +9519,7 @@
                                 "size": 22
                               }
                             },
-                            "id": "p0nb3"
+                            "id": "p0nb2"
                           },
                           {
                             "kind": "row",
@@ -9611,7 +9585,7 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0nb6"
+                                    "id": "p0nb5"
                                   },
                                   {
                                     "kind": "text",
@@ -9634,10 +9608,10 @@
                                         }
                                       }
                                     },
-                                    "id": "p0nb7"
+                                    "id": "p0nb6"
                                   }
                                 ],
-                                "id": "p0nb5"
+                                "id": "p0nb4"
                               },
                               {
                                 "kind": "column",
@@ -9667,7 +9641,7 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0nb9"
+                                    "id": "p0nb8"
                                   },
                                   {
                                     "kind": "text",
@@ -9690,10 +9664,10 @@
                                         }
                                       }
                                     },
-                                    "id": "p0nba"
+                                    "id": "p0nb9"
                                   }
                                 ],
-                                "id": "p0nb8"
+                                "id": "p0nb7"
                               },
                               {
                                 "kind": "column",
@@ -9723,7 +9697,7 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0nbc"
+                                    "id": "p0nbb"
                                   },
                                   {
                                     "kind": "text",
@@ -9746,10 +9720,10 @@
                                         }
                                       }
                                     },
-                                    "id": "p0nbd"
+                                    "id": "p0nbc"
                                   }
                                 ],
-                                "id": "p0nbb"
+                                "id": "p0nba"
                               },
                               {
                                 "kind": "column",
@@ -9779,7 +9753,7 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0nbf"
+                                    "id": "p0nbe"
                                   },
                                   {
                                     "kind": "text",
@@ -9802,10 +9776,10 @@
                                         }
                                       }
                                     },
-                                    "id": "p0nbg"
+                                    "id": "p0nbf"
                                   }
                                 ],
-                                "id": "p0nbe"
+                                "id": "p0nbd"
                               },
                               {
                                 "kind": "column",
@@ -9835,7 +9809,7 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0nbi"
+                                    "id": "p0nbh"
                                   },
                                   {
                                     "kind": "text",
@@ -9858,13 +9832,13 @@
                                         }
                                       }
                                     },
-                                    "id": "p0nbj"
+                                    "id": "p0nbi"
                                   }
                                 ],
-                                "id": "p0nbh"
+                                "id": "p0nbg"
                               }
                             ],
-                            "id": "p0nb4"
+                            "id": "p0nb3"
                           },
                           {
                             "kind": "button",
@@ -9899,10 +9873,10 @@
                                 }
                               }
                             },
-                            "id": "p0nbk"
+                            "id": "p0nbj"
                           }
                         ],
-                        "id": "p0nb2"
+                        "id": "p0nb1"
                       },
                       {
                         "kind": "column",
@@ -9946,7 +9920,7 @@
                                 "size": 22
                               }
                             },
-                            "id": "p0nbm"
+                            "id": "p0nbl"
                           },
                           {
                             "kind": "row",
@@ -10012,7 +9986,7 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0nbp"
+                                    "id": "p0nbo"
                                   },
                                   {
                                     "kind": "text",
@@ -10035,10 +10009,10 @@
                                         }
                                       }
                                     },
-                                    "id": "p0nbq"
+                                    "id": "p0nbp"
                                   }
                                 ],
-                                "id": "p0nbo"
+                                "id": "p0nbn"
                               },
                               {
                                 "kind": "column",
@@ -10068,7 +10042,7 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0nbs"
+                                    "id": "p0nbr"
                                   },
                                   {
                                     "kind": "text",
@@ -10091,10 +10065,10 @@
                                         }
                                       }
                                     },
-                                    "id": "p0nbt"
+                                    "id": "p0nbs"
                                   }
                                 ],
-                                "id": "p0nbr"
+                                "id": "p0nbq"
                               },
                               {
                                 "kind": "column",
@@ -10124,7 +10098,7 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0nbv"
+                                    "id": "p0nbu"
                                   },
                                   {
                                     "kind": "text",
@@ -10147,10 +10121,10 @@
                                         }
                                       }
                                     },
-                                    "id": "p0nbw"
+                                    "id": "p0nbv"
                                   }
                                 ],
-                                "id": "p0nbu"
+                                "id": "p0nbt"
                               },
                               {
                                 "kind": "column",
@@ -10180,7 +10154,7 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0nby"
+                                    "id": "p0nbx"
                                   },
                                   {
                                     "kind": "text",
@@ -10203,13 +10177,13 @@
                                         }
                                       }
                                     },
-                                    "id": "p0nbz"
+                                    "id": "p0nby"
                                   }
                                 ],
-                                "id": "p0nbx"
+                                "id": "p0nbw"
                               }
                             ],
-                            "id": "p0nbn"
+                            "id": "p0nbm"
                           },
                           {
                             "kind": "button",
@@ -10244,19 +10218,19 @@
                                 }
                               }
                             },
-                            "id": "p0nc0"
+                            "id": "p0nbz"
                           }
                         ],
-                        "id": "p0nbl"
+                        "id": "p0nbk"
                       }
                     ],
-                    "id": "p0n8d"
+                    "id": "p0n8c"
                   }
                 ],
-                "id": "p0n83"
+                "id": "p0n82"
               }
             ],
-            "id": "p0n7x"
+            "id": "p0n7w"
           },
           {
             "kind": "row",
@@ -10322,7 +10296,7 @@
                         }
                       }
                     },
-                    "id": "p0nc3"
+                    "id": "p0nc2"
                   },
                   {
                     "kind": "text",
@@ -10333,7 +10307,7 @@
                       "level": "p",
                       "runs": [
                         {
-                          "text": "init writes a blank one-page site. dev previews it and reloads on save. Until the packages are on npm, you build them from a checkout."
+                          "text": "init writes a blank one-page site. dev previews it and reloads on save."
                         }
                       ]
                     },
@@ -10348,7 +10322,7 @@
                         }
                       }
                     },
-                    "id": "p0nc4"
+                    "id": "p0nc3"
                   },
                   {
                     "kind": "row",
@@ -10389,7 +10363,7 @@
                             "bg": "#FFF9DF"
                           }
                         },
-                        "id": "p0nc6"
+                        "id": "p0nc5"
                       },
                       {
                         "kind": "button",
@@ -10424,13 +10398,13 @@
                             }
                           }
                         },
-                        "id": "p0nc7"
+                        "id": "p0nc6"
                       }
                     ],
-                    "id": "p0nc5"
+                    "id": "p0nc4"
                   }
                 ],
-                "id": "p0nc2"
+                "id": "p0nc1"
               },
               {
                 "kind": "column",
@@ -10508,25 +10482,19 @@
                               "level": "code",
                               "runs": [
                                 {
-                                  "text": "$ git clone https://github.com/Culmjs/core"
+                                  "text": "$ npx culmjs init my-site"
                                 },
                                 {
                                   "br": true
                                 },
                                 {
-                                  "text": "$ cd core && npm ci && npm run pack:all"
+                                  "text": "$ cd my-site && npm install"
                                 },
                                 {
                                   "br": true
                                 },
                                 {
-                                  "text": "$ node packages/tools/bin/culm.js init my-site --from .pack"
-                                },
-                                {
-                                  "br": true
-                                },
-                                {
-                                  "text": "$ cd my-site && npm install && npx culm dev"
+                                  "text": "$ npm run dev"
                                 }
                               ]
                             },
@@ -10544,19 +10512,19 @@
                                 ]
                               }
                             },
-                            "id": "p0ncb"
+                            "id": "p0nca"
                           }
                         ],
-                        "id": "p0nca"
+                        "id": "p0nc9"
                       }
                     ],
-                    "id": "p0nc9"
+                    "id": "p0nc8"
                   }
                 ],
-                "id": "p0nc8"
+                "id": "p0nc7"
               }
             ],
-            "id": "p0nc1"
+            "id": "p0nc0"
           }
         ],
         "id": "p0n1"
