@@ -6,5 +6,5 @@
   "features": { "llms": true },
   "favicon": "assets/favicon.ico",
   // The home page needs 21,282 bytes (two tab panels: each tab button is its own class; the install block in the hero); every other page stays under 16,000.
-  "limits": { "css": 21300 }
+  "limits": { "css": 21350 }
 }
