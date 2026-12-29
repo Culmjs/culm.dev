@@ -8,6 +8,7 @@ import { parse } from 'jsonc-parser'
 import { C, GH, SANS, withIds, count, depth } from './lib.mjs'
 import { header, footer, home, compare } from './marketing.mjs'
 import { agents, webmcp, generativeUi, reading, motion, trust, start } from './features.mjs'
+import { examples, exampleRows, EXAMPLES, DESCRIPTION as EXAMPLES_TEXT } from './examples.mjs'
 
 const root = new URL('..', import.meta.url).pathname
 const write = (rel, obj) => writeFileSync(root + rel, JSON.stringify(obj, null, 2) + '\n')
@@ -23,6 +24,7 @@ const pages = [
   { file: 'compare.json', id: 'compare', title: 'Benchmarks and the full comparison', slug: '/compare', root: compare() },
   // last, so the node ids of the pages before it stay as they were
   { file: 'start.json', id: 'start', title: 'Get started with an agent', slug: '/start', root: start() },
+  { file: 'examples.json', id: 'examples', title: `Examples: ${EXAMPLES.length} sites and apps to open`, slug: '/examples', root: examples() },
 ]
 
 const ORIGIN = 'https://culm.dev'
@@ -37,6 +39,7 @@ const DESCRIPTION = {
   '/motion': 'Motion is a checked field on the node: entrances, scroll tracks, pins, split text and pointer effects. CSS-only effects ship no timeline script.',
   '/trust': 'Every byte of HTML through one writer and one escape, one Content Security Policy with script hashes, and the limits written down beside them.',
   '/compare': 'Culm measured against Astro and the alternatives: agent sessions, output tokens, cost, phone paint, JavaScript, reading and generated UI, with records.',
+  '/examples': EXAMPLES_TEXT,
 }
 const ORG = { '@type': 'Organization', '@id': ORIGIN + '/#org', name: 'Culm', url: ORIGIN + '/', logo: ORIGIN + '/assets/apple-touch-icon.png', sameAs: [GH, 'https://www.npmjs.com/package/@culmjs/core'] }
 const WEBSITE = { '@type': 'WebSite', '@id': ORIGIN + '/#website', name: 'Culm', url: ORIGIN + '/', publisher: { '@id': ORG['@id'] } }
@@ -48,7 +51,7 @@ const about = (p) => {
     { '@type': 'WebPage', '@id': at, url: at, name: p.title + ' · Culm', description: DESCRIPTION[p.slug], isPartOf: { '@id': WEBSITE['@id'] }, about: { '@id': CODE['@id'] } },
     { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Culm', item: ORIGIN + '/' }, { '@type': 'ListItem', position: 2, name: p.title, item: at }] },
   ]
-  return { description: DESCRIPTION[p.slug], image: 'og.png', jsonLd: { '@context': 'https://schema.org', '@graph': graph } }
+  return { description: DESCRIPTION[p.slug], image: p.slug === '/examples' ? 'examples-social.jpg' : 'og.png', jsonLd: { '@context': 'https://schema.org', '@graph': graph } }
 }
 
 // Core writes each <title> as `<page title> · Culm`, so no page title names Culm at its end.
@@ -68,6 +71,9 @@ site.header = withIds(header(1200), 'hd')
 site.footer = withIds(footer(1200), 'ft')
 site.pages = pages.map((p) => p.file)
 write('site.json', site)
+
+mkdirSync(root + 'data', { recursive: true })
+write('data/examples.json', { $schema: '../culm.schema.json', ...exampleRows() })
 
 mkdirSync(root + 'pages', { recursive: true })
 for (const f of readdirSync(root + 'pages')) if (!site.pages.includes(f)) rmSync(root + 'pages/' + f)

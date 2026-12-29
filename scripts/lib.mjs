@@ -23,7 +23,7 @@ export const PADX_PHONE = pct(4)
 const styleOf = (base, x) => {
   const s = {}
   if (base && Object.keys(base).length) s.base = base
-  for (const k of ['phone', 'tablet', 'hover', 'when']) if (x[k]) s[k] = x[k]
+  for (const k of ['phone', 'tablet', 'hover', 'focus', 'focusWithin', 'when']) if (x[k]) s[k] = x[k]
   return Object.keys(s).length ? s : undefined
 }
 export const node = (kind, base, x = {}, children) => {
@@ -295,3 +295,8 @@ const tabButton = (state, value, label) => ({
 })
 export const tabList = (state, tabs) => hrow(tabs.map(([v, l]) => tabButton(state, v, l)), { width: 'fill', bg: C.inset, wrap: true, borderBottom: LINE }, { props: { tabs: 'list' } })
 export const panel = (state, value, children, base = {}) => col(children, { hidden: true, width: 'fill', ...base }, { props: { tabs: 'panel' }, when: [{ state, is: value, decl: { hidden: false } }] })
+
+// ---------------------------------------------------------------- pictures of the examples
+/** The widths scripts/pictures.mjs writes beside each 1200 px picture, as `<name>-<width>.webp`. */
+export const PICTURE_WIDTHS = [240, 360, 640]
+export const picture = (name, width) => `examples/${name}${width ? '-' + width : ''}.webp`
