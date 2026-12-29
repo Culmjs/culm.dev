@@ -372,7 +372,7 @@ export const trust = () =>
     section([
       subhead('One site policy.', 'Every built site carries one Content Security Policy, written by the compiler. It starts from nothing allowed.'),
       specs([
-        ['Scripts', 'Only the hashes of the scripts the site runs. No unsafe-inline, no strict-dynamic. Each _culm/ file carries a matching integrity.'],
+        ['Scripts', 'Only the hashes of the scripts the site runs. No unsafe-inline, no strict-dynamic. Each _culm/ file carries a matching integrity. This site also allows one host, www.googletagmanager.com, for Google Analytics; nothing is loaded from it until you accept.'],
         ['Requests', 'On a host that sends the header, resources, script requests and form posts go only to origins the site declares.'],
       ]),
       bounds('What it does not do', 'It does not restrict navigation: no policy a browser supports does. On a host that cannot send headers it is only a meta tag, without frame-ancestors.'),

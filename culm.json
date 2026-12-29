@@ -6,5 +6,7 @@
   "features": { "llms": true },
   "favicon": "assets/favicon.ico",
   // The home page needs 21,282 bytes (two tab panels: each tab button is its own class; the install block in the hero); every other page stays under 16,000.
+  // Google Analytics loads only after a visitor accepts; the footer link "Cookie choice" opens the prompt again. The Tag Manager container GTM-MJS27JKN is empty, so it is not loaded.
+  "analytics": { "vendors": { "ga4": "G-T6XYK8S70M" }, "widenPolicy": true, "consent": "ask" },
   "limits": { "css": 21350 }
 }

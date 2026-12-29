@@ -18,7 +18,7 @@ export const header = (max = 1200) =>
 
 export const footer = (max = 1200) =>
   col(
-    [barRow(tx('p', 'Culm · MIT licence', T.small), [navLink('Authoring', '/agents'), navLink('WebMCP', '/webmcp'), navLink('Generative UI', '/generative-ui'), navLink('Reading', '/reading'), navLink('Motion', '/motion'), navLink('Trust', '/trust'), navLink('Benchmarks', '/compare'), navLink('Docs', DOCS), navLink('Brand assets', GH + '/tree/main/docs/brand')], max)],
+    [barRow(tx('p', 'Culm · MIT licence', T.small), [navLink('Authoring', '/agents'), navLink('WebMCP', '/webmcp'), navLink('Generative UI', '/generative-ui'), navLink('Reading', '/reading'), navLink('Motion', '/motion'), navLink('Trust', '/trust'), navLink('Benchmarks', '/compare'), navLink('Docs', DOCS), navLink('Brand assets', GH + '/tree/main/docs/brand'), navLink('Cookie choice', '#culm-consent')], max)],
     { width: 'fill', bg: C.bg, color: C.text, align: 'center', borderTop: LINE },
     { id: 'footer', name: 'Footer' },
   )

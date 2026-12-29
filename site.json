@@ -717,6 +717,29 @@
                   }
                 },
                 "id": "ftb"
+              },
+              {
+                "kind": "text",
+                "props": {
+                  "level": "p",
+                  "runs": [
+                    {
+                      "text": "Cookie choice",
+                      "link": {
+                        "url": "#culm-consent"
+                      },
+                      "style": {
+                        "color": "#ADA897"
+                      }
+                    }
+                  ]
+                },
+                "style": {
+                  "base": {
+                    "size": 15
+                  }
+                },
+                "id": "ftc"
               }
             ],
             "id": "ft2"

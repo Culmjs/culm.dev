@@ -1009,7 +1009,7 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "Only the hashes of the scripts the site runs. No unsafe-inline, no strict-dynamic. Each _culm/ file carries a matching integrity."
+                                  "text": "Only the hashes of the scripts the site runs. No unsafe-inline, no strict-dynamic. Each _culm/ file carries a matching integrity. This site also allows one host, www.googletagmanager.com, for Google Analytics; nothing is loaded from it until you accept."
                                 }
                               ]
                             },
