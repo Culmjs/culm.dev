@@ -284,7 +284,7 @@ export const modelNote = () =>
   tx('p', 'Culm calls no model. The product, or the person\'s agent host, calls it. "An agent such as Claude Opus" names a role in these diagrams: the flows are exercised by tests with scripted callers, and nothing here was measured with Claude Opus.', { ...T.note, maxWidth: px(760) }, { slot: { align: 'start' } })
 
 // Inline script bytes of the built pages that state them, read from dist/ after a build. scripts/check-script-bytes.mjs fails when they drift.
-export const SCRIPT_BYTES = { '/': 12363, '/motion': 0 }
+export const SCRIPT_BYTES = { '/': 12473, '/motion': 0 }
 
 // ---------------------------------------------------------------- tabs: a declared state, buttons that set it, panels shown by it
 const tabButton = (state, value, label) => ({

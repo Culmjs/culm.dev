@@ -1068,7 +1068,7 @@
               "level": "p",
               "runs": [
                 {
-                  "text": "Moving on this page: the headline, the three doors, the pillar headings, the figures and both tab panels, each a motion field on its node; choosing a tab plays its panel, and no single animation runs longer than 350 ms. The page's inline script, motion host included, is 12,363 bytes in this build. With JavaScript off or reduced motion on, nothing moves and everything is in place."
+                  "text": "Moving on this page: the headline, the three doors, the pillar headings, the figures and both tab panels, each a motion field on its node; choosing a tab plays its panel, and no single animation runs longer than 350 ms. The page's inline script, motion host included, is 12,473 bytes in this build. With JavaScript off or reduced motion on, nothing moves and everything is in place."
                 }
               ]
             },
