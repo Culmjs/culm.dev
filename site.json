@@ -151,7 +151,8 @@
     "reading.json",
     "motion.json",
     "trust.json",
-    "compare.json"
+    "compare.json",
+    "examples.json"
   ],
   "header": {
     "kind": "column",
@@ -259,6 +260,9 @@
               "phone": {
                 "direction": "row",
                 "gap": 12
+              },
+              "tablet": {
+                "gap": 16
               }
             },
             "children": [
@@ -294,9 +298,9 @@
                   "level": "p",
                   "runs": [
                     {
-                      "text": "WebMCP",
+                      "text": "Examples",
                       "link": {
-                        "page": "/webmcp"
+                        "page": "/examples"
                       },
                       "style": {
                         "color": "#ADA897"
@@ -310,6 +314,32 @@
                   }
                 },
                 "id": "hd4"
+              },
+              {
+                "kind": "text",
+                "props": {
+                  "level": "p",
+                  "runs": [
+                    {
+                      "text": "WebMCP",
+                      "link": {
+                        "page": "/webmcp"
+                      },
+                      "style": {
+                        "color": "#ADA897"
+                      }
+                    }
+                  ]
+                },
+                "hide": {
+                  "phone": true
+                },
+                "style": {
+                  "base": {
+                    "size": 15
+                  }
+                },
+                "id": "hd5"
               },
               {
                 "kind": "text",
@@ -332,7 +362,7 @@
                     "size": 15
                   }
                 },
-                "id": "hd5"
+                "id": "hd6"
               },
               {
                 "kind": "text",
@@ -358,7 +388,7 @@
                     "size": 15
                   }
                 },
-                "id": "hd6"
+                "id": "hd7"
               },
               {
                 "kind": "text",
@@ -381,7 +411,7 @@
                     "size": 15
                   }
                 },
-                "id": "hd7"
+                "id": "hd8"
               },
               {
                 "kind": "text",
@@ -407,7 +437,7 @@
                     "size": 15
                   }
                 },
-                "id": "hd8"
+                "id": "hd9"
               }
             ],
             "id": "hd2"
@@ -517,6 +547,29 @@
                   "level": "p",
                   "runs": [
                     {
+                      "text": "Examples",
+                      "link": {
+                        "page": "/examples"
+                      },
+                      "style": {
+                        "color": "#ADA897"
+                      }
+                    }
+                  ]
+                },
+                "style": {
+                  "base": {
+                    "size": 15
+                  }
+                },
+                "id": "ft3"
+              },
+              {
+                "kind": "text",
+                "props": {
+                  "level": "p",
+                  "runs": [
+                    {
                       "text": "Authoring",
                       "link": {
                         "page": "/agents"
@@ -532,7 +585,7 @@
                     "size": 15
                   }
                 },
-                "id": "ft3"
+                "id": "ft4"
               },
               {
                 "kind": "text",
@@ -555,7 +608,7 @@
                     "size": 15
                   }
                 },
-                "id": "ft4"
+                "id": "ft5"
               },
               {
                 "kind": "text",
@@ -578,7 +631,7 @@
                     "size": 15
                   }
                 },
-                "id": "ft5"
+                "id": "ft6"
               },
               {
                 "kind": "text",
@@ -601,7 +654,7 @@
                     "size": 15
                   }
                 },
-                "id": "ft6"
+                "id": "ft7"
               },
               {
                 "kind": "text",
@@ -624,7 +677,7 @@
                     "size": 15
                   }
                 },
-                "id": "ft7"
+                "id": "ft8"
               },
               {
                 "kind": "text",
@@ -647,7 +700,7 @@
                     "size": 15
                   }
                 },
-                "id": "ft8"
+                "id": "ft9"
               },
               {
                 "kind": "text",
@@ -670,7 +723,7 @@
                     "size": 15
                   }
                 },
-                "id": "ft9"
+                "id": "fta"
               },
               {
                 "kind": "text",
@@ -693,7 +746,7 @@
                     "size": 15
                   }
                 },
-                "id": "fta"
+                "id": "ftb"
               },
               {
                 "kind": "text",
@@ -716,7 +769,7 @@
                     "size": 15
                   }
                 },
-                "id": "ftb"
+                "id": "ftc"
               },
               {
                 "kind": "text",
@@ -739,7 +792,7 @@
                     "size": 15
                   }
                 },
-                "id": "ftc"
+                "id": "ftd"
               }
             ],
             "id": "ft2"

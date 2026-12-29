@@ -19,7 +19,7 @@ npm run build    # generates the pages, then writes the site to dist/
 | --- | --- |
 | `npm run gen` | Writes `site.json` and `pages/*.json` from `scripts/`. |
 | `npm run dev` | `gen`, then `culm dev`. |
-| `npm run build` | `gen`, then `culm build` into `dist/`. |
+| `npm run build` | `gen`, then `culm build` into `dist/`, then `scripts/publish.mjs`. |
 | `npm run check` | `culm check`: validates and measures every page in Chrome. |
 
 ## Where things live
@@ -28,16 +28,21 @@ npm run build    # generates the pages, then writes the site to dist/
 | --- | --- |
 | `scripts/marketing.mjs` | The header, the footer, the home page (`/`) and the comparison page (`/compare`). |
 | `scripts/features.mjs` | One page per large feature: `/agents`, `/webmcp`, `/generative-ui`, `/reading`, `/motion`, `/trust`, and `FACTS`, every feature as concrete facts by area (a big value and a short label each), shown as tabs on the home page. |
+| `scripts/examples.json`, `scripts/examples.mjs` | The examples gallery (`/examples`) and its band on the home page: one entry per example, and the page made from them. |
+| `scripts/pictures.mjs` | Writes the 240, 360 and 640 px copies (also 960 and 1200 for the six large examples) of each `assets/examples/<name>.webp`. Needs `cwebp`; the copies are committed. |
+| `scripts/publish.mjs` | Runs after `culm build`: lazy pictures with `srcset`, new-tab links to live examples, and the description and social card of `/examples`. |
 | `scripts/flows.mjs` | The five data flows (authoring, WebMCP, generative UI, reading, hosting the MCP server), as data for `flow()`: each step names its actor and the payload that travels (a declaration, a call, a JSON line, a result). |
 | `scripts/check-script-bytes.mjs` | After a build, checks the inline-script bytes the pages state (`SCRIPT_BYTES` in `lib.mjs`) against `dist/`. Run it after any motion change and update `SCRIPT_BYTES` if it fails. |
 | `scripts/build-site.mjs` | `site.json`: look, fonts, page order and the page list. |
 | `scripts/lib.mjs` | The helpers that write Culm nodes as data, the shared text styles (`T`), `flow()` (a data flow as one numbered spine, with actor chips and payloads), and `bars()` / `multiples()` (paired bars on one scale, as small multiples). |
 | `scripts/css-budget.mjs` | Prints each page's CSS, HTML, element count and depth against Culm's ceilings. |
-| `pages/`, `site.json` | Generated. Edit the scripts, then run `npm run gen`. |
+| `pages/`, `data/`, `site.json` | Generated. Edit the scripts, then run `npm run gen`. |
 | `assets/`, `fonts/` | Images and the one web font. |
 | `.github/actions/culm` | The action that installs Culm, builds the site and uploads it for GitHub Pages. |
 
 Culm's CSS ceiling is 16,000 bytes a page by default. This site sets `"limits": { "css": 21350 }` in `culm.json` for the home page alone (about 21,320 bytes with the `@font-face` rule, since core added a `100dvh` fallback to every page): it carries two tab panels, and each tab button has its own class because its selected style is its own `when` rule. Every other page stays under 16,000. The setting is on the core repository's main branch, committed locally and not pushed yet when this was written; CI builds Culm from that branch. Nodes with the same style share a class, so every page draws from the same few style objects in `lib.mjs` (`T`, `spec`, `bars`, `bounds`, `flow`); bar widths round to steps of 4% for the same reason. Run `node scripts/css-budget.mjs` after a change. Prefer reusing a style over raising the ceiling: a larger ceiling means more blocking CSS and a slower first paint.
+
+To add an example to the gallery: put its first screen in `assets/examples/<name>.webp` (1200×750), run `node scripts/pictures.mjs`, and add an entry to `scripts/examples.json`: `name`, `title`, `kind` (`website`, `agent` or `surface`), `text` (one sentence), `shows` (up to three short facts, shown on hover), `live` (or `null`), `limits` (or `null`), `source`, `dark` and `tags` (the filters, listed as `SHOWS` in `examples.mjs`). `wall: 3` or `2` asks for a large place in the wall at the top; the wall repacks itself for any count. The six large examples are `FIRST` in `examples.mjs`. After a change, take the social picture `assets/examples-social.jpg` (1200×630) again.
 
 The diagrams are built from nodes, not from a `shape` diagram, so their step names and payloads are real text: they read top to bottom at every width and appear in each page's Markdown twin. In the diagrams the actor is "an agent such as Claude Opus"; every page that has one says once that Culm calls no model and that the flows are exercised by tests with scripted callers, not measured with Claude Opus.
 

@@ -23,7 +23,7 @@ export const PADX_PHONE = pct(4)
 const styleOf = (base, x) => {
   const s = {}
   if (base && Object.keys(base).length) s.base = base
-  for (const k of ['phone', 'tablet', 'hover', 'when']) if (x[k]) s[k] = x[k]
+  for (const k of ['phone', 'tablet', 'hover', 'focus', 'focusWithin', 'when']) if (x[k]) s[k] = x[k]
   return Object.keys(s).length ? s : undefined
 }
 const node = (kind, base, x = {}, children) => {
@@ -284,7 +284,7 @@ export const modelNote = () =>
   tx('p', 'Culm calls no model. The product, or the person\'s agent host, calls it. "An agent such as Claude Opus" names a role in these diagrams: the flows are exercised by tests with scripted callers, and nothing here was measured with Claude Opus.', { ...T.note, maxWidth: px(760) }, { slot: { align: 'start' } })
 
 // Inline script bytes of the built pages that state them, read from dist/ after a build. scripts/check-script-bytes.mjs fails when they drift.
-export const SCRIPT_BYTES = { '/': 9198, '/motion': 304 }
+export const SCRIPT_BYTES = { '/': 12134, '/motion': 304 }
 
 // ---------------------------------------------------------------- tabs: a declared state, buttons that set it, panels shown by it
 const tabButton = (state, value, label) => ({
@@ -295,3 +295,8 @@ const tabButton = (state, value, label) => ({
 })
 export const tabList = (state, tabs) => hrow(tabs.map(([v, l]) => tabButton(state, v, l)), { width: 'fill', bg: C.inset, wrap: true, borderBottom: LINE }, { props: { tabs: 'list' } })
 export const panel = (state, value, children, base = {}) => col(children, { hidden: true, width: 'fill', ...base }, { props: { tabs: 'panel' }, when: [{ state, is: value, decl: { hidden: false } }] })
+
+// ---------------------------------------------------------------- pictures of the examples
+/** The widths scripts/pictures.mjs writes beside each 1200 px picture, as `<name>-<width>.webp`. */
+export const PICTURE_WIDTHS = [240, 360, 640]
+export const picture = (name, width) => `examples/${name}${width ? '-' + width : ''}.webp`

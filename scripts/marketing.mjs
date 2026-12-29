@@ -1,24 +1,26 @@
 // The site header and footer, the home page and the full comparison page.
 import { C, GH, px, pct, PADX, tx, col, row, box, grid, img, link, btn, h1, h2, lead, section, frame, code, T, DOCS, LINE, PAD, ROWPAD, twoUp, half, hrow, headPair, kicker, display, h2big, modelNote, bars, barRows, multiples, SCRIPT_BYTES, tabList, panel, specs, rtable } from './lib.mjs'
 import { featureIndex } from './features.mjs'
+import { examplesBand } from './examples.mjs'
 
 const navLink = (label, to, x = {}) => link(label, to, { size: 15, color: C.mute }, x)
 const PHONE_OFF = { hide: { phone: true } }
 
 // The header bar and the footer bar are the same two rows with different content, so they compile to the same classes.
-const barRow = (left, links, max) =>
-  hrow([left, hrow(links, { align: 'center', gap: 24, wrap: true }, { props: { as: 'nav' }, phone: { gap: 12 } })], { width: 'fill', maxWidth: px(max), align: 'center', justify: 'between', gap: 14, wrap: true, padding: [14, PADX, 14, PADX], borderLeft: LINE, borderRight: LINE }, { slot: { align: 'center' } })
+const barRow = (left, links, max, tablet) =>
+  hrow([left, hrow(links, { align: 'center', gap: 24, wrap: true }, { props: { as: 'nav' }, phone: { gap: 12 }, ...(tablet ? { tablet } : {}) })], { width: 'fill', maxWidth: px(max), align: 'center', justify: 'between', gap: 14, wrap: true, padding: [14, PADX, 14, PADX], borderLeft: LINE, borderRight: LINE }, { slot: { align: 'center' } })
 
+// Four links do not fit beside the logo on a phone, so WebMCP is left to the footer and the home page there.
 export const header = (max = 1200) =>
   col(
-    [barRow(img('culm-logo-reverse.svg', 'Culm, home', { width: px(162), height: px(47) }, { props: { link: { page: '/' } }, phone: { width: px(90), height: px(26) } }), [navLink('Home', '/', PHONE_OFF), navLink('WebMCP', '/webmcp'), navLink('Generative UI', '/generative-ui'), navLink('Benchmarks', '/compare', PHONE_OFF), navLink('Docs', DOCS), navLink('GitHub', GH, PHONE_OFF)], max)],
+    [barRow(img('culm-logo-reverse.svg', 'Culm, home', { width: px(162), height: px(47) }, { props: { link: { page: '/' } }, phone: { width: px(90), height: px(26) } }), [navLink('Home', '/', PHONE_OFF), navLink('Examples', '/examples'), navLink('WebMCP', '/webmcp', PHONE_OFF), navLink('Generative UI', '/generative-ui'), navLink('Benchmarks', '/compare', PHONE_OFF), navLink('Docs', DOCS), navLink('GitHub', GH, PHONE_OFF)], max, { gap: 16 })],
     { width: 'fill', bg: C.bg, color: C.text, align: 'center', borderBottom: LINE },
     { id: 'header', name: 'Header' },
   )
 
 export const footer = (max = 1200) =>
   col(
-    [barRow(tx('p', 'Culm · MIT licence', T.small), [navLink('Authoring', '/agents'), navLink('WebMCP', '/webmcp'), navLink('Generative UI', '/generative-ui'), navLink('Reading', '/reading'), navLink('Motion', '/motion'), navLink('Trust', '/trust'), navLink('Benchmarks', '/compare'), navLink('Docs', DOCS), navLink('Brand assets', GH + '/tree/main/docs/brand'), navLink('Cookie choice', '#culm-consent')], max)],
+    [barRow(tx('p', 'Culm · MIT licence', T.small), [navLink('Examples', '/examples'), navLink('Authoring', '/agents'), navLink('WebMCP', '/webmcp'), navLink('Generative UI', '/generative-ui'), navLink('Reading', '/reading'), navLink('Motion', '/motion'), navLink('Trust', '/trust'), navLink('Benchmarks', '/compare'), navLink('Docs', DOCS), navLink('Brand assets', GH + '/tree/main/docs/brand'), navLink('Cookie choice', '#culm-consent')], max)],
     { width: 'fill', bg: C.bg, color: C.text, align: 'center', borderTop: LINE },
     { id: 'footer', name: 'Footer' },
   )
@@ -123,6 +125,7 @@ export const home = () =>
       { gap: 40, padding: [104, PADX, 88, PADX] },
     ),
     tx('p', 'Moving on this page: the headline, the three doors, the pillar headings, the figures and both tab panels, each a motion field on its node; choosing a tab plays its panel, and no single animation runs longer than 350 ms. The page\'s inline script, motion host included, is ' + SCRIPT_BYTES['/'].toLocaleString('en-US') + ' bytes in this build. With JavaScript off or reduced motion on, nothing moves and everything is in place.', { ...T.small, padding: [16, PADX, 16, PADX], borderBottom: LINE, width: 'fill' }),
+    examplesBand(),
 
     pillar('01 · For the agent that builds your site', 'Faster builds. Fewer output tokens. The same functional checks.', [
       col(

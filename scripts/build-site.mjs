@@ -7,6 +7,7 @@ import { readFileSync, writeFileSync, readdirSync, rmSync, mkdirSync } from 'nod
 import { parse } from 'jsonc-parser'
 import { C, SANS, withIds, count, depth } from './lib.mjs'
 import { header, footer, home, compare } from './marketing.mjs'
+import { examples, exampleRows, EXAMPLES } from './examples.mjs'
 import { agents, webmcp, generativeUi, reading, motion, trust } from './features.mjs'
 
 const root = new URL('..', import.meta.url).pathname
@@ -21,6 +22,7 @@ const pages = [
   { file: 'motion.json', id: 'motion', title: 'Motion, GPU and graphics · Culm', slug: '/motion', root: motion() },
   { file: 'trust.json', id: 'trust', title: 'Safe output and trust · Culm', slug: '/trust', root: trust() },
   { file: 'compare.json', id: 'compare', title: 'Culm against the alternatives · Full comparison', slug: '/compare', root: compare() },
+  { file: 'examples.json', id: 'examples', title: `Examples: ${EXAMPLES.length} sites and apps to open`, slug: '/examples', root: examples() },
 ]
 
 // site.json: keep what `culm init` and setFonts wrote, replace the look, styles, chrome and page order
@@ -38,6 +40,9 @@ site.header = withIds(header(1200), 'hd')
 site.footer = withIds(footer(1200), 'ft')
 site.pages = pages.map((p) => p.file)
 write('site.json', site)
+
+mkdirSync(root + 'data', { recursive: true })
+write('data/examples.json', { $schema: '../culm.schema.json', ...exampleRows() })
 
 mkdirSync(root + 'pages', { recursive: true })
 for (const f of readdirSync(root + 'pages')) if (!site.pages.includes(f)) rmSync(root + 'pages/' + f)
