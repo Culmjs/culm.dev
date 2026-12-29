@@ -26,7 +26,7 @@ const styleOf = (base, x) => {
   for (const k of ['phone', 'tablet', 'hover', 'when']) if (x[k]) s[k] = x[k]
   return Object.keys(s).length ? s : undefined
 }
-const node = (kind, base, x = {}, children) => {
+export const node = (kind, base, x = {}, children) => {
   const n = { kind }
   for (const k of ['id', 'name', 'slot', 'props', 'state', 'on', 'hide', 'placement', 'motion']) if (x[k] !== undefined) n[k] = x[k]
   const s = styleOf(base, x)
@@ -135,7 +135,7 @@ export const count = (n) => 1 + (n.children || []).reduce((a, c) => a + count(c)
 export const depth = (n) => 1 + Math.max(0, ...(n.children || []).map(depth))
 
 // ---------------------------------------------------------------- the shared vocabulary of every page
-// One object per text style: nodes that share a style share a class, which keeps a page inside Culm's 16,000-byte CSS ceiling.
+// One object per text style: nodes that share a style share a class, which keeps a page small.
 export const T = {
   small: { size: 13, color: C.mute },
   note: { size: 15, lineHeight: 1.5, color: C.mute },
@@ -228,8 +228,8 @@ export const multiples = (cells, cols = 2) => grid(cells, cols, { width: 'fill',
 /** The display heading of a page: the biggest type on the site. */
 export const display = (t, x = {}) =>
   tx('h1', t, { size: 168, weight: 800, lineHeight: 0.9, letterSpacing: -0.05, balance: true, fluidSize: { min: 50, max: 168 } }, x)
-export const h2big = (t, x = {}) =>
-  tx('h2', t, { size: 112, weight: 800, lineHeight: 0.92, letterSpacing: -0.045, balance: true, fluidSize: { min: 44, max: 112 } }, x)
+export const h2big = (t, { balance = true, ...x } = {}) =>
+  tx('h2', t, { size: 112, weight: 800, lineHeight: 0.92, letterSpacing: -0.045, ...(balance ? { balance } : {}), fluidSize: { min: 44, max: 112 } }, x)
 
 /** Who acts in a flow, as a small chip: the agent amber, Culm cream, a person outlined, the browser grey, the product dark. */
 const CHIP = { font: MONO, size: 12, weight: 700, padding: [3, 8, 3, 8], nowrap: true }
@@ -284,7 +284,7 @@ export const modelNote = () =>
   tx('p', 'Culm calls no model. The product, or the person\'s agent host, calls it. "An agent such as Claude Opus" names a role in these diagrams: the flows are exercised by tests with scripted callers, and nothing here was measured with Claude Opus.', { ...T.note, maxWidth: px(760) }, { slot: { align: 'start' } })
 
 // Inline script bytes of the built pages that state them, read from dist/ after a build. scripts/check-script-bytes.mjs fails when they drift.
-export const SCRIPT_BYTES = { '/': 9198, '/motion': 304 }
+export const SCRIPT_BYTES = { '/': 12363, '/motion': 0 }
 
 // ---------------------------------------------------------------- tabs: a declared state, buttons that set it, panels shown by it
 const tabButton = (state, value, label) => ({

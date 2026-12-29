@@ -151,7 +151,8 @@
     "reading.json",
     "motion.json",
     "trust.json",
-    "compare.json"
+    "compare.json",
+    "start.json"
   ],
   "header": {
     "kind": "column",
@@ -517,6 +518,29 @@
                   "level": "p",
                   "runs": [
                     {
+                      "text": "Get started",
+                      "link": {
+                        "page": "/start"
+                      },
+                      "style": {
+                        "color": "#ADA897"
+                      }
+                    }
+                  ]
+                },
+                "style": {
+                  "base": {
+                    "size": 15
+                  }
+                },
+                "id": "ft3"
+              },
+              {
+                "kind": "text",
+                "props": {
+                  "level": "p",
+                  "runs": [
+                    {
                       "text": "Authoring",
                       "link": {
                         "page": "/agents"
@@ -532,7 +556,7 @@
                     "size": 15
                   }
                 },
-                "id": "ft3"
+                "id": "ft4"
               },
               {
                 "kind": "text",
@@ -555,7 +579,7 @@
                     "size": 15
                   }
                 },
-                "id": "ft4"
+                "id": "ft5"
               },
               {
                 "kind": "text",
@@ -578,7 +602,7 @@
                     "size": 15
                   }
                 },
-                "id": "ft5"
+                "id": "ft6"
               },
               {
                 "kind": "text",
@@ -601,7 +625,7 @@
                     "size": 15
                   }
                 },
-                "id": "ft6"
+                "id": "ft7"
               },
               {
                 "kind": "text",
@@ -624,7 +648,7 @@
                     "size": 15
                   }
                 },
-                "id": "ft7"
+                "id": "ft8"
               },
               {
                 "kind": "text",
@@ -647,7 +671,7 @@
                     "size": 15
                   }
                 },
-                "id": "ft8"
+                "id": "ft9"
               },
               {
                 "kind": "text",
@@ -670,7 +694,7 @@
                     "size": 15
                   }
                 },
-                "id": "ft9"
+                "id": "fta"
               },
               {
                 "kind": "text",
@@ -693,7 +717,7 @@
                     "size": 15
                   }
                 },
-                "id": "fta"
+                "id": "ftb"
               },
               {
                 "kind": "text",
@@ -716,7 +740,7 @@
                     "size": 15
                   }
                 },
-                "id": "ftb"
+                "id": "ftc"
               },
               {
                 "kind": "text",
@@ -739,7 +763,7 @@
                     "size": 15
                   }
                 },
-                "id": "ftc"
+                "id": "ftd"
               }
             ],
             "id": "ft2"
@@ -748,5 +772,6 @@
         "id": "ft0"
       }
     ]
-  }
+  },
+  "url": "https://culm.dev"
 }

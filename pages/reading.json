@@ -1,8 +1,45 @@
 {
   "$schema": "../culm.schema.json",
   "id": "reading",
-  "title": "Markdown twins and llms.txt · Culm",
+  "title": "Markdown twins and llms.txt",
   "slug": "/reading",
+  "description": "With one setting, Culm writes a Markdown twin beside every page, an llms.txt that lists them and an llms-full.txt that holds them, for readers that run no browser.",
+  "image": "og.png",
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://culm.dev/reading",
+        "url": "https://culm.dev/reading",
+        "name": "Markdown twins and llms.txt · Culm",
+        "description": "With one setting, Culm writes a Markdown twin beside every page, an llms.txt that lists them and an llms-full.txt that holds them, for readers that run no browser.",
+        "isPartOf": {
+          "@id": "https://culm.dev/#website"
+        },
+        "about": {
+          "@id": "https://culm.dev/#code"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Culm",
+            "item": "https://culm.dev/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Markdown twins and llms.txt",
+            "item": "https://culm.dev/reading"
+          }
+        ]
+      }
+    ]
+  },
   "on": true,
   "inMenu": false,
   "inFooter": false,
@@ -123,7 +160,7 @@
                   "level": "p",
                   "runs": [
                     {
-                      "text": "With one setting the build writes a plain Markdown twin beside each page and one llms.txt that lists them. A reader that runs no browser reads the twin, not the HTML."
+                      "text": "With one setting the build writes a plain Markdown twin beside each page, one llms.txt that lists them and one llms-full.txt that holds them all. A reader that runs no browser reads the twin, not the HTML."
                     }
                   ]
                 },
@@ -2064,7 +2101,7 @@
                                       "level": "p",
                                       "runs": [
                                         {
-                                          "text": "The site's name and one link per page, in page order."
+                                          "text": "The site's name, one link and one line per page, in page order. llms-full.txt holds every twin."
                                         }
                                       ]
                                     },
@@ -2113,7 +2150,7 @@
                                       "level": "code",
                                       "runs": [
                                         {
-                                          "text": "- [Authoring with an agent · Culm](/agents/index.html.md)"
+                                          "text": "- [Authoring with an agent](https://culm.dev/agents/index.html.md)"
                                         }
                                       ]
                                     },
@@ -2994,6 +3031,15 @@
                                   "br": true
                                 },
                                 {
+                                  "text": "> Open-source JavaScript framework …"
+                                },
+                                {
+                                  "br": true
+                                },
+                                {
+                                  "br": true
+                                },
+                                {
                                   "text": "## Pages"
                                 },
                                 {
@@ -3003,13 +3049,7 @@
                                   "br": true
                                 },
                                 {
-                                  "text": "- [Culm · The modern JS framework …](/index.html.md)"
-                                },
-                                {
-                                  "br": true
-                                },
-                                {
-                                  "text": "- [Authoring with an agent · Culm](/agents/index.html.md)"
+                                  "text": "- [Authoring with an agent](https://culm.dev/agents/index.html.md): A Culm site is one versioned JSON document. …"
                                 }
                               ]
                             },
@@ -3404,7 +3444,7 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "A node hidden on every layout. One hidden on the phone only is kept."
+                                  "text": "A node hidden on every layout. One hidden on the phone only is kept, and so is the open panel of a set of tabs."
                                 }
                               ]
                             },
@@ -3500,7 +3540,7 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "Styling"
+                                  "text": "Menus and dialogs"
                                 }
                               ]
                             },
@@ -3519,7 +3559,7 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "No colour, size, spacing or layout."
+                                  "text": "The header, the footer, every menu, and dialogs and popovers."
                                 }
                               ]
                             },
@@ -3615,7 +3655,7 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "Images"
+                                  "text": "Styling"
                                 }
                               ]
                             },
@@ -3634,7 +3674,7 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "Written as their alt text."
+                                  "text": "No colour, size, spacing or layout."
                                 }
                               ]
                             },
@@ -3730,7 +3770,7 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "Mail addresses"
+                                  "text": "Images"
                                 }
                               ]
                             },
@@ -3749,7 +3789,7 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "Not written, as on the page."
+                                  "text": "Written as their alt text."
                                 }
                               ]
                             },
@@ -3845,7 +3885,7 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "Text stays text"
+                                  "text": "Mail addresses"
                                 }
                               ]
                             },
@@ -3864,7 +3904,7 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "Author text goes through its own Markdown escape, so a page's words cannot become a link, a heading or HTML in the twin."
+                                  "text": "Not written, as on the page, unless the site says \"hideEmails\": false."
                                 }
                               ]
                             },
@@ -3882,6 +3922,121 @@
                       }
                     ],
                     "id": "p4n4z"
+                  },
+                  {
+                    "kind": "row",
+                    "style": {
+                      "base": {
+                        "gap": 16,
+                        "padding": [
+                          14,
+                          12,
+                          14,
+                          12
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "width": "fill",
+                        "align": "start",
+                        "transition": {
+                          "what": "colour",
+                          "ms": 150,
+                          "ease": "out"
+                        }
+                      },
+                      "phone": {
+                        "direction": "row",
+                        "wrap": true
+                      },
+                      "hover": {
+                        "bg": "#1D1D1C"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "box",
+                        "style": {
+                          "base": {
+                            "width": {
+                              "n": 14,
+                              "unit": "px"
+                            },
+                            "height": {
+                              "n": 2,
+                              "unit": "px"
+                            },
+                            "bg": "#FF9400",
+                            "margin": [
+                              11,
+                              0,
+                              0,
+                              0
+                            ]
+                          }
+                        },
+                        "children": [],
+                        "id": "p4n55"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "grow": 1,
+                          "basis": {
+                            "n": 70,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 4
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Text stays text"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 17,
+                                "weight": 700,
+                                "lineHeight": 1.3
+                              }
+                            },
+                            "id": "p4n57"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Author text goes through its own Markdown escape, so a page's words cannot become a link, a heading or HTML in the twin."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p4n58"
+                          }
+                        ],
+                        "id": "p4n56"
+                      }
+                    ],
+                    "id": "p4n54"
                   }
                 ],
                 "id": "p4n49"
@@ -3925,10 +4080,10 @@
                         "bg": "#FFF9DF"
                       }
                     },
-                    "id": "p4n55"
+                    "id": "p4n5a"
                   }
                 ],
-                "id": "p4n54"
+                "id": "p4n59"
               }
             ],
             "id": "p4n43"
@@ -3979,7 +4134,7 @@
                     "letterSpacing": 0.04
                   }
                 },
-                "id": "p4n57"
+                "id": "p4n5c"
               },
               {
                 "kind": "row",
@@ -3994,6 +4149,41 @@
                   }
                 },
                 "children": [
+                  {
+                    "kind": "button",
+                    "props": {
+                      "label": "Get started",
+                      "link": {
+                        "page": "/start"
+                      }
+                    },
+                    "style": {
+                      "base": {
+                        "bg": "#262626",
+                        "color": "#FFF9DF",
+                        "radius": 0,
+                        "padding": [
+                          13,
+                          22,
+                          13,
+                          22
+                        ],
+                        "weight": 600,
+                        "size": 16,
+                        "border": {
+                          "width": 1,
+                          "color": "#77746A"
+                        }
+                      },
+                      "hover": {
+                        "border": {
+                          "width": 1,
+                          "color": "#FF9400"
+                        }
+                      }
+                    },
+                    "id": "p4n5e"
+                  },
                   {
                     "kind": "button",
                     "props": {
@@ -4027,7 +4217,7 @@
                         }
                       }
                     },
-                    "id": "p4n59"
+                    "id": "p4n5f"
                   },
                   {
                     "kind": "button",
@@ -4062,7 +4252,7 @@
                         }
                       }
                     },
-                    "id": "p4n5a"
+                    "id": "p4n5g"
                   },
                   {
                     "kind": "button",
@@ -4097,7 +4287,7 @@
                         }
                       }
                     },
-                    "id": "p4n5b"
+                    "id": "p4n5h"
                   },
                   {
                     "kind": "button",
@@ -4132,7 +4322,7 @@
                         }
                       }
                     },
-                    "id": "p4n5c"
+                    "id": "p4n5i"
                   },
                   {
                     "kind": "button",
@@ -4167,7 +4357,7 @@
                         }
                       }
                     },
-                    "id": "p4n5d"
+                    "id": "p4n5j"
                   },
                   {
                     "kind": "button",
@@ -4202,7 +4392,7 @@
                         }
                       }
                     },
-                    "id": "p4n5e"
+                    "id": "p4n5k"
                   },
                   {
                     "kind": "button",
@@ -4237,7 +4427,7 @@
                         }
                       }
                     },
-                    "id": "p4n5f"
+                    "id": "p4n5l"
                   },
                   {
                     "kind": "button",
@@ -4272,13 +4462,13 @@
                         }
                       }
                     },
-                    "id": "p4n5g"
+                    "id": "p4n5m"
                   }
                 ],
-                "id": "p4n58"
+                "id": "p4n5d"
               }
             ],
-            "id": "p4n56"
+            "id": "p4n5b"
           }
         ],
         "id": "p4n1"

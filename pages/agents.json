@@ -1,8 +1,45 @@
 {
   "$schema": "../culm.schema.json",
   "id": "agents",
-  "title": "Authoring with an agent · Culm",
+  "title": "Authoring with an agent",
   "slug": "/agents",
+  "description": "A Culm site is one versioned JSON document. Agents change it over MCP; Culm checks every write and compiles static HTML and CSS.",
+  "image": "og.png",
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://culm.dev/agents",
+        "url": "https://culm.dev/agents",
+        "name": "Authoring with an agent · Culm",
+        "description": "A Culm site is one versioned JSON document. Agents change it over MCP; Culm checks every write and compiles static HTML and CSS.",
+        "isPartOf": {
+          "@id": "https://culm.dev/#website"
+        },
+        "about": {
+          "@id": "https://culm.dev/#code"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Culm",
+            "item": "https://culm.dev/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Authoring with an agent",
+            "item": "https://culm.dev/agents"
+          }
+        ]
+      }
+    ]
+  },
   "on": true,
   "inMenu": false,
   "inFooter": false,
@@ -1864,7 +1901,7 @@
                                       "level": "p",
                                       "runs": [
                                         {
-                                          "text": "31 checks at 1280, 834 and 390 px. A checked PNG, WebP or SVG of any node."
+                                          "text": "42 checks at 1280, 834 and 390 px. A checked PNG, WebP or SVG of any node."
                                         }
                                       ]
                                     },
@@ -2369,7 +2406,7 @@
                                       "level": "p",
                                       "runs": [
                                         {
-                                          "text": "No runtime, no hydration. With one setting, a Markdown twin of each page and an llms.txt."
+                                          "text": "No runtime, no hydration. With one setting, a Markdown twin of each page, an llms.txt and an llms-full.txt."
                                         }
                                       ]
                                     },
@@ -4421,7 +4458,7 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "31 checks"
+                                  "text": "42 checks"
                                 }
                               ]
                             },
@@ -4440,7 +4477,7 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "Measure runs 31 checks on the rendered page at 1280, 834 and 390 wide, light and dark, in each text direction: overflow, overlap, contrast, tap targets, sideways scroll and design findings, each with a fix."
+                                  "text": "Measure runs 42 checks on the rendered page at 1280, 834 and 390 wide, light and dark, in each text direction: overflow, overlap, contrast, tap targets, sideways scroll and design findings, each with a fix."
                                 }
                               ]
                             },
@@ -4536,7 +4573,7 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "Whole batches"
+                                  "text": "Every state"
                                 }
                               ]
                             },
@@ -4555,7 +4592,7 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "A batch is saved whole or not at all, and a request key applies once."
+                                  "text": "It then opens each dialog, popover and details, and sets each value of a state, so a fault behind a tab or in a menu is found too."
                                 }
                               ]
                             },
@@ -4651,7 +4688,7 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "Budgets"
+                                  "text": "Every problem at once"
                                 }
                               ]
                             },
@@ -4670,7 +4707,7 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "A page may use 16,000 bytes of CSS, 2,000 elements and 12 levels of nesting. This site is held to them."
+                                  "text": "One run names all the problems of a site, and what a page asks for and does not have: an icon, a picture, a link to a page that is not there."
                                 }
                               ]
                             },
@@ -4688,6 +4725,236 @@
                       }
                     ],
                     "id": "p1n5g"
+                  },
+                  {
+                    "kind": "row",
+                    "style": {
+                      "base": {
+                        "gap": 16,
+                        "padding": [
+                          14,
+                          12,
+                          14,
+                          12
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "width": "fill",
+                        "align": "start",
+                        "transition": {
+                          "what": "colour",
+                          "ms": 150,
+                          "ease": "out"
+                        }
+                      },
+                      "phone": {
+                        "direction": "row",
+                        "wrap": true
+                      },
+                      "hover": {
+                        "bg": "#1D1D1C"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "box",
+                        "style": {
+                          "base": {
+                            "width": {
+                              "n": 14,
+                              "unit": "px"
+                            },
+                            "height": {
+                              "n": 2,
+                              "unit": "px"
+                            },
+                            "bg": "#FF9400",
+                            "margin": [
+                              11,
+                              0,
+                              0,
+                              0
+                            ]
+                          }
+                        },
+                        "children": [],
+                        "id": "p1n5m"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "grow": 1,
+                          "basis": {
+                            "n": 70,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 4
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Whole batches"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 17,
+                                "weight": 700,
+                                "lineHeight": 1.3
+                              }
+                            },
+                            "id": "p1n5o"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "A batch is saved whole or not at all, and a request key applies once."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p1n5p"
+                          }
+                        ],
+                        "id": "p1n5n"
+                      }
+                    ],
+                    "id": "p1n5l"
+                  },
+                  {
+                    "kind": "row",
+                    "style": {
+                      "base": {
+                        "gap": 16,
+                        "padding": [
+                          14,
+                          12,
+                          14,
+                          12
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "width": "fill",
+                        "align": "start",
+                        "transition": {
+                          "what": "colour",
+                          "ms": 150,
+                          "ease": "out"
+                        }
+                      },
+                      "phone": {
+                        "direction": "row",
+                        "wrap": true
+                      },
+                      "hover": {
+                        "bg": "#1D1D1C"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "box",
+                        "style": {
+                          "base": {
+                            "width": {
+                              "n": 14,
+                              "unit": "px"
+                            },
+                            "height": {
+                              "n": 2,
+                              "unit": "px"
+                            },
+                            "bg": "#FF9400",
+                            "margin": [
+                              11,
+                              0,
+                              0,
+                              0
+                            ]
+                          }
+                        },
+                        "children": [],
+                        "id": "p1n5r"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "grow": 1,
+                          "basis": {
+                            "n": 70,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 4
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Budgets"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 17,
+                                "weight": 700,
+                                "lineHeight": 1.3
+                              }
+                            },
+                            "id": "p1n5t"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "By default a page may use 40,000 bytes of CSS, 2,000 elements and 12 levels of nesting. This site is held to them."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p1n5u"
+                          }
+                        ],
+                        "id": "p1n5s"
+                      }
+                    ],
+                    "id": "p1n5q"
                   }
                 ],
                 "id": "p1n4v"
@@ -4769,10 +5036,10 @@
                             }
                           }
                         },
-                        "id": "p1n5o"
+                        "id": "p1n5y"
                       }
                     ],
-                    "id": "p1n5n"
+                    "id": "p1n5x"
                   },
                   {
                     "kind": "column",
@@ -4808,13 +5075,13 @@
                             }
                           }
                         },
-                        "id": "p1n5q"
+                        "id": "p1n60"
                       }
                     ],
-                    "id": "p1n5p"
+                    "id": "p1n5z"
                   }
                 ],
-                "id": "p1n5m"
+                "id": "p1n5w"
               },
               {
                 "kind": "column",
@@ -4901,7 +5168,7 @@
                           }
                         },
                         "children": [],
-                        "id": "p1n5t"
+                        "id": "p1n63"
                       },
                       {
                         "kind": "column",
@@ -4935,236 +5202,6 @@
                                 "lineHeight": 1.3
                               }
                             },
-                            "id": "p1n5v"
-                          },
-                          {
-                            "kind": "text",
-                            "props": {
-                              "level": "p",
-                              "runs": [
-                                {
-                                  "text": "Style layers on every node for tablet, phone, dark mode, hover, pressed and focus, and for declared states that triggers change."
-                                }
-                              ]
-                            },
-                            "style": {
-                              "base": {
-                                "size": 15,
-                                "lineHeight": 1.5,
-                                "color": "#ADA897"
-                              }
-                            },
-                            "id": "p1n5w"
-                          }
-                        ],
-                        "id": "p1n5u"
-                      }
-                    ],
-                    "id": "p1n5s"
-                  },
-                  {
-                    "kind": "row",
-                    "style": {
-                      "base": {
-                        "gap": 16,
-                        "padding": [
-                          14,
-                          12,
-                          14,
-                          12
-                        ],
-                        "borderTop": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        },
-                        "width": "fill",
-                        "align": "start",
-                        "transition": {
-                          "what": "colour",
-                          "ms": 150,
-                          "ease": "out"
-                        }
-                      },
-                      "phone": {
-                        "direction": "row",
-                        "wrap": true
-                      },
-                      "hover": {
-                        "bg": "#1D1D1C"
-                      }
-                    },
-                    "children": [
-                      {
-                        "kind": "box",
-                        "style": {
-                          "base": {
-                            "width": {
-                              "n": 14,
-                              "unit": "px"
-                            },
-                            "height": {
-                              "n": 2,
-                              "unit": "px"
-                            },
-                            "bg": "#FF9400",
-                            "margin": [
-                              11,
-                              0,
-                              0,
-                              0
-                            ]
-                          }
-                        },
-                        "children": [],
-                        "id": "p1n5y"
-                      },
-                      {
-                        "kind": "column",
-                        "slot": {
-                          "grow": 1,
-                          "basis": {
-                            "n": 70,
-                            "unit": "%"
-                          }
-                        },
-                        "style": {
-                          "base": {
-                            "gap": 4
-                          }
-                        },
-                        "children": [
-                          {
-                            "kind": "text",
-                            "props": {
-                              "level": "p",
-                              "runs": [
-                                {
-                                  "text": "Data"
-                                }
-                              ]
-                            },
-                            "style": {
-                              "base": {
-                                "size": 17,
-                                "weight": 700,
-                                "lineHeight": 1.3
-                              }
-                            },
-                            "id": "p1n60"
-                          },
-                          {
-                            "kind": "text",
-                            "props": {
-                              "level": "p",
-                              "runs": [
-                                {
-                                  "text": "List nodes filter, sort, group and nest over rows you pass in. Rows are checked against declared fields before anything compiles."
-                                }
-                              ]
-                            },
-                            "style": {
-                              "base": {
-                                "size": 15,
-                                "lineHeight": 1.5,
-                                "color": "#ADA897"
-                              }
-                            },
-                            "id": "p1n61"
-                          }
-                        ],
-                        "id": "p1n5z"
-                      }
-                    ],
-                    "id": "p1n5x"
-                  },
-                  {
-                    "kind": "row",
-                    "style": {
-                      "base": {
-                        "gap": 16,
-                        "padding": [
-                          14,
-                          12,
-                          14,
-                          12
-                        ],
-                        "borderTop": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        },
-                        "width": "fill",
-                        "align": "start",
-                        "transition": {
-                          "what": "colour",
-                          "ms": 150,
-                          "ease": "out"
-                        }
-                      },
-                      "phone": {
-                        "direction": "row",
-                        "wrap": true
-                      },
-                      "hover": {
-                        "bg": "#1D1D1C"
-                      }
-                    },
-                    "children": [
-                      {
-                        "kind": "box",
-                        "style": {
-                          "base": {
-                            "width": {
-                              "n": 14,
-                              "unit": "px"
-                            },
-                            "height": {
-                              "n": 2,
-                              "unit": "px"
-                            },
-                            "bg": "#FF9400",
-                            "margin": [
-                              11,
-                              0,
-                              0,
-                              0
-                            ]
-                          }
-                        },
-                        "children": [],
-                        "id": "p1n63"
-                      },
-                      {
-                        "kind": "column",
-                        "slot": {
-                          "grow": 1,
-                          "basis": {
-                            "n": 70,
-                            "unit": "%"
-                          }
-                        },
-                        "style": {
-                          "base": {
-                            "gap": 4
-                          }
-                        },
-                        "children": [
-                          {
-                            "kind": "text",
-                            "props": {
-                              "level": "p",
-                              "runs": [
-                                {
-                                  "text": "Live data"
-                                }
-                              ]
-                            },
-                            "style": {
-                              "base": {
-                                "size": 17,
-                                "weight": 700,
-                                "lineHeight": 1.3
-                              }
-                            },
                             "id": "p1n65"
                           },
                           {
@@ -5173,7 +5210,7 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "A page can read a web service in the visitor's browser: a list, a form that saves, a sign-in. Opt-in, loaded only on a page that has a live node."
+                                  "text": "Style layers on every node for tablet, phone, print, dark mode, hover, pressed and focus, for declared states that triggers change, and for a field of a row: a late train is red because its row says so."
                                 }
                               ]
                             },
@@ -5269,7 +5306,7 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "History"
+                                  "text": "Data"
                                 }
                               ]
                             },
@@ -5288,7 +5325,7 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "Every change is a revision. diffSites compares two; restore commits an old one as a new revision, and the history is kept."
+                                  "text": "List nodes filter, sort, group and nest over rows you pass in, and a visitor can filter, search and sort them on the page. Rows are checked against declared fields before anything compiles."
                                 }
                               ]
                             },
@@ -5384,7 +5421,7 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "Import"
+                                  "text": "A page for each row"
                                 }
                               ]
                             },
@@ -5403,7 +5440,7 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "In full mode, write imports HTML and CSS, literal JSX or JSONC into editable nodes. Unsupported elements and selectors are reported."
+                                  "text": "each on a page builds one page for every row of a data source, with its own address, title, description and share picture. features.feed writes a feed.xml of the same rows."
                                 }
                               ]
                             },
@@ -5499,7 +5536,7 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "Graphics"
+                                  "text": "Forms"
                                 }
                               ]
                             },
@@ -5518,7 +5555,7 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "Charts, diagrams, contours and stamps are shape nodes. render exports a node as a checked PNG, WebP or SVG."
+                                  "text": "A question can follow an answer, a step moves on when its fields are right, and a field has a hint and an error that a screen reader reads with it. While a question is hidden, its answer is not asked for and not sent."
                                 }
                               ]
                             },
@@ -5536,12 +5573,702 @@
                       }
                     ],
                     "id": "p1n6h"
+                  },
+                  {
+                    "kind": "row",
+                    "style": {
+                      "base": {
+                        "gap": 16,
+                        "padding": [
+                          14,
+                          12,
+                          14,
+                          12
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "width": "fill",
+                        "align": "start",
+                        "transition": {
+                          "what": "colour",
+                          "ms": 150,
+                          "ease": "out"
+                        }
+                      },
+                      "phone": {
+                        "direction": "row",
+                        "wrap": true
+                      },
+                      "hover": {
+                        "bg": "#1D1D1C"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "box",
+                        "style": {
+                          "base": {
+                            "width": {
+                              "n": 14,
+                              "unit": "px"
+                            },
+                            "height": {
+                              "n": 2,
+                              "unit": "px"
+                            },
+                            "bg": "#FF9400",
+                            "margin": [
+                              11,
+                              0,
+                              0,
+                              0
+                            ]
+                          }
+                        },
+                        "children": [],
+                        "id": "p1n6n"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "grow": 1,
+                          "basis": {
+                            "n": 70,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 4
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Languages"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 17,
+                                "weight": 700,
+                                "lineHeight": 1.3
+                              }
+                            },
+                            "id": "p1n6p"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "One folder holds a site in several languages. Each page has its own language and direction and names its translations to search engines."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p1n6q"
+                          }
+                        ],
+                        "id": "p1n6o"
+                      }
+                    ],
+                    "id": "p1n6m"
+                  },
+                  {
+                    "kind": "row",
+                    "style": {
+                      "base": {
+                        "gap": 16,
+                        "padding": [
+                          14,
+                          12,
+                          14,
+                          12
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "width": "fill",
+                        "align": "start",
+                        "transition": {
+                          "what": "colour",
+                          "ms": 150,
+                          "ease": "out"
+                        }
+                      },
+                      "phone": {
+                        "direction": "row",
+                        "wrap": true
+                      },
+                      "hover": {
+                        "bg": "#1D1D1C"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "box",
+                        "style": {
+                          "base": {
+                            "width": {
+                              "n": 14,
+                              "unit": "px"
+                            },
+                            "height": {
+                              "n": 2,
+                              "unit": "px"
+                            },
+                            "bg": "#FF9400",
+                            "margin": [
+                              11,
+                              0,
+                              0,
+                              0
+                            ]
+                          }
+                        },
+                        "children": [],
+                        "id": "p1n6s"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "grow": 1,
+                          "basis": {
+                            "n": 70,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 4
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Search and sharing"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 17,
+                                "weight": 700,
+                                "lineHeight": 1.3
+                              }
+                            },
+                            "id": "p1n6u"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "A page holds its description, share picture and structured data. With the site's address the build writes full addresses and a sitemap.xml."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p1n6v"
+                          }
+                        ],
+                        "id": "p1n6t"
+                      }
+                    ],
+                    "id": "p1n6r"
+                  },
+                  {
+                    "kind": "row",
+                    "style": {
+                      "base": {
+                        "gap": 16,
+                        "padding": [
+                          14,
+                          12,
+                          14,
+                          12
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "width": "fill",
+                        "align": "start",
+                        "transition": {
+                          "what": "colour",
+                          "ms": 150,
+                          "ease": "out"
+                        }
+                      },
+                      "phone": {
+                        "direction": "row",
+                        "wrap": true
+                      },
+                      "hover": {
+                        "bg": "#1D1D1C"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "box",
+                        "style": {
+                          "base": {
+                            "width": {
+                              "n": 14,
+                              "unit": "px"
+                            },
+                            "height": {
+                              "n": 2,
+                              "unit": "px"
+                            },
+                            "bg": "#FF9400",
+                            "margin": [
+                              11,
+                              0,
+                              0,
+                              0
+                            ]
+                          }
+                        },
+                        "children": [],
+                        "id": "p1n6x"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "grow": 1,
+                          "basis": {
+                            "n": 70,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 4
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Live data"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 17,
+                                "weight": 700,
+                                "lineHeight": 1.3
+                              }
+                            },
+                            "id": "p1n6z"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "A page can read a web service in the visitor's browser: a list, a form that saves, a sign-in. Opt-in, loaded only on a page that has a live node."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p1n70"
+                          }
+                        ],
+                        "id": "p1n6y"
+                      }
+                    ],
+                    "id": "p1n6w"
+                  },
+                  {
+                    "kind": "row",
+                    "style": {
+                      "base": {
+                        "gap": 16,
+                        "padding": [
+                          14,
+                          12,
+                          14,
+                          12
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "width": "fill",
+                        "align": "start",
+                        "transition": {
+                          "what": "colour",
+                          "ms": 150,
+                          "ease": "out"
+                        }
+                      },
+                      "phone": {
+                        "direction": "row",
+                        "wrap": true
+                      },
+                      "hover": {
+                        "bg": "#1D1D1C"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "box",
+                        "style": {
+                          "base": {
+                            "width": {
+                              "n": 14,
+                              "unit": "px"
+                            },
+                            "height": {
+                              "n": 2,
+                              "unit": "px"
+                            },
+                            "bg": "#FF9400",
+                            "margin": [
+                              11,
+                              0,
+                              0,
+                              0
+                            ]
+                          }
+                        },
+                        "children": [],
+                        "id": "p1n72"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "grow": 1,
+                          "basis": {
+                            "n": 70,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 4
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "History"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 17,
+                                "weight": 700,
+                                "lineHeight": 1.3
+                              }
+                            },
+                            "id": "p1n74"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Every change is a revision. diffSites compares two; restore commits an old one as a new revision, and the history is kept."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p1n75"
+                          }
+                        ],
+                        "id": "p1n73"
+                      }
+                    ],
+                    "id": "p1n71"
+                  },
+                  {
+                    "kind": "row",
+                    "style": {
+                      "base": {
+                        "gap": 16,
+                        "padding": [
+                          14,
+                          12,
+                          14,
+                          12
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "width": "fill",
+                        "align": "start",
+                        "transition": {
+                          "what": "colour",
+                          "ms": 150,
+                          "ease": "out"
+                        }
+                      },
+                      "phone": {
+                        "direction": "row",
+                        "wrap": true
+                      },
+                      "hover": {
+                        "bg": "#1D1D1C"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "box",
+                        "style": {
+                          "base": {
+                            "width": {
+                              "n": 14,
+                              "unit": "px"
+                            },
+                            "height": {
+                              "n": 2,
+                              "unit": "px"
+                            },
+                            "bg": "#FF9400",
+                            "margin": [
+                              11,
+                              0,
+                              0,
+                              0
+                            ]
+                          }
+                        },
+                        "children": [],
+                        "id": "p1n77"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "grow": 1,
+                          "basis": {
+                            "n": 70,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 4
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Import"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 17,
+                                "weight": 700,
+                                "lineHeight": 1.3
+                              }
+                            },
+                            "id": "p1n79"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "In full mode, write imports HTML and CSS, literal JSX or JSONC into editable nodes. Unsupported elements and selectors are reported."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p1n7a"
+                          }
+                        ],
+                        "id": "p1n78"
+                      }
+                    ],
+                    "id": "p1n76"
+                  },
+                  {
+                    "kind": "row",
+                    "style": {
+                      "base": {
+                        "gap": 16,
+                        "padding": [
+                          14,
+                          12,
+                          14,
+                          12
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "width": "fill",
+                        "align": "start",
+                        "transition": {
+                          "what": "colour",
+                          "ms": 150,
+                          "ease": "out"
+                        }
+                      },
+                      "phone": {
+                        "direction": "row",
+                        "wrap": true
+                      },
+                      "hover": {
+                        "bg": "#1D1D1C"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "box",
+                        "style": {
+                          "base": {
+                            "width": {
+                              "n": 14,
+                              "unit": "px"
+                            },
+                            "height": {
+                              "n": 2,
+                              "unit": "px"
+                            },
+                            "bg": "#FF9400",
+                            "margin": [
+                              11,
+                              0,
+                              0,
+                              0
+                            ]
+                          }
+                        },
+                        "children": [],
+                        "id": "p1n7c"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "grow": 1,
+                          "basis": {
+                            "n": 70,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 4
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Graphics"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 17,
+                                "weight": 700,
+                                "lineHeight": 1.3
+                              }
+                            },
+                            "id": "p1n7e"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Charts, diagrams, contours and stamps are shape nodes. render exports a node as a checked PNG, WebP or SVG."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p1n7f"
+                          }
+                        ],
+                        "id": "p1n7d"
+                      }
+                    ],
+                    "id": "p1n7b"
                   }
                 ],
-                "id": "p1n5r"
+                "id": "p1n61"
               }
             ],
-            "id": "p1n5l"
+            "id": "p1n5v"
           },
           {
             "kind": "column",
@@ -5617,10 +6344,10 @@
                             }
                           }
                         },
-                        "id": "p1n6p"
+                        "id": "p1n7j"
                       }
                     ],
-                    "id": "p1n6o"
+                    "id": "p1n7i"
                   },
                   {
                     "kind": "column",
@@ -5656,13 +6383,13 @@
                             }
                           }
                         },
-                        "id": "p1n6r"
+                        "id": "p1n7l"
                       }
                     ],
-                    "id": "p1n6q"
+                    "id": "p1n7k"
                   }
                 ],
-                "id": "p1n6n"
+                "id": "p1n7h"
               },
               {
                 "kind": "row",
@@ -5709,7 +6436,7 @@
                             }
                           }
                         },
-                        "id": "p1n6u"
+                        "id": "p1n7o"
                       },
                       {
                         "kind": "row",
@@ -5742,7 +6469,7 @@
                                 "weight": 700
                               }
                             },
-                            "id": "p1n6w"
+                            "id": "p1n7q"
                           },
                           {
                             "kind": "text",
@@ -5760,13 +6487,13 @@
                                 "color": "#ADA897"
                               }
                             },
-                            "id": "p1n6x"
+                            "id": "p1n7r"
                           }
                         ],
-                        "id": "p1n6v"
+                        "id": "p1n7p"
                       }
                     ],
-                    "id": "p1n6t"
+                    "id": "p1n7n"
                   },
                   {
                     "kind": "column",
@@ -5800,7 +6527,7 @@
                             }
                           }
                         },
-                        "id": "p1n6z"
+                        "id": "p1n7t"
                       },
                       {
                         "kind": "row",
@@ -5833,7 +6560,7 @@
                                 "weight": 700
                               }
                             },
-                            "id": "p1n71"
+                            "id": "p1n7v"
                           },
                           {
                             "kind": "text",
@@ -5851,16 +6578,16 @@
                                 "color": "#ADA897"
                               }
                             },
-                            "id": "p1n72"
+                            "id": "p1n7w"
                           }
                         ],
-                        "id": "p1n70"
+                        "id": "p1n7u"
                       }
                     ],
-                    "id": "p1n6y"
+                    "id": "p1n7s"
                   }
                 ],
-                "id": "p1n6s"
+                "id": "p1n7m"
               },
               {
                 "kind": "row",
@@ -5907,7 +6634,7 @@
                             }
                           }
                         },
-                        "id": "p1n75"
+                        "id": "p1n7z"
                       },
                       {
                         "kind": "row",
@@ -5940,7 +6667,7 @@
                                 "weight": 700
                               }
                             },
-                            "id": "p1n77"
+                            "id": "p1n81"
                           },
                           {
                             "kind": "text",
@@ -5958,13 +6685,13 @@
                                 "color": "#ADA897"
                               }
                             },
-                            "id": "p1n78"
+                            "id": "p1n82"
                           }
                         ],
-                        "id": "p1n76"
+                        "id": "p1n80"
                       }
                     ],
-                    "id": "p1n74"
+                    "id": "p1n7y"
                   },
                   {
                     "kind": "column",
@@ -5998,7 +6725,7 @@
                             }
                           }
                         },
-                        "id": "p1n7a"
+                        "id": "p1n84"
                       },
                       {
                         "kind": "row",
@@ -6031,7 +6758,7 @@
                                 "weight": 700
                               }
                             },
-                            "id": "p1n7c"
+                            "id": "p1n86"
                           },
                           {
                             "kind": "text",
@@ -6049,19 +6776,19 @@
                                 "color": "#ADA897"
                               }
                             },
-                            "id": "p1n7d"
+                            "id": "p1n87"
                           }
                         ],
-                        "id": "p1n7b"
+                        "id": "p1n85"
                       }
                     ],
-                    "id": "p1n79"
+                    "id": "p1n83"
                   }
                 ],
-                "id": "p1n73"
+                "id": "p1n7x"
               }
             ],
-            "id": "p1n6m"
+            "id": "p1n7g"
           },
           {
             "kind": "column",
@@ -6137,10 +6864,10 @@
                             }
                           }
                         },
-                        "id": "p1n7h"
+                        "id": "p1n8b"
                       }
                     ],
-                    "id": "p1n7g"
+                    "id": "p1n8a"
                   },
                   {
                     "kind": "column",
@@ -6176,13 +6903,13 @@
                             }
                           }
                         },
-                        "id": "p1n7j"
+                        "id": "p1n8d"
                       }
                     ],
-                    "id": "p1n7i"
+                    "id": "p1n8c"
                   }
                 ],
-                "id": "p1n7f"
+                "id": "p1n89"
               },
               {
                 "kind": "column",
@@ -6247,7 +6974,7 @@
                                 "color": "#262626"
                               }
                             },
-                            "id": "p1n7n"
+                            "id": "p1n8h"
                           },
                           {
                             "kind": "text",
@@ -6265,10 +6992,10 @@
                                 "color": "#ADA897"
                               }
                             },
-                            "id": "p1n7o"
+                            "id": "p1n8i"
                           }
                         ],
-                        "id": "p1n7m"
+                        "id": "p1n8g"
                       },
                       {
                         "kind": "row",
@@ -6312,7 +7039,7 @@
                                 }
                               }
                             },
-                            "id": "p1n7q"
+                            "id": "p1n8k"
                           },
                           {
                             "kind": "text",
@@ -6330,10 +7057,10 @@
                                 "color": "#ADA897"
                               }
                             },
-                            "id": "p1n7r"
+                            "id": "p1n8l"
                           }
                         ],
-                        "id": "p1n7p"
+                        "id": "p1n8j"
                       },
                       {
                         "kind": "row",
@@ -6373,7 +7100,7 @@
                                 "color": "#262626"
                               }
                             },
-                            "id": "p1n7t"
+                            "id": "p1n8n"
                           },
                           {
                             "kind": "text",
@@ -6391,10 +7118,10 @@
                                 "color": "#ADA897"
                               }
                             },
-                            "id": "p1n7u"
+                            "id": "p1n8o"
                           }
                         ],
-                        "id": "p1n7s"
+                        "id": "p1n8m"
                       },
                       {
                         "kind": "row",
@@ -6434,7 +7161,7 @@
                                 "color": "#FFF9DF"
                               }
                             },
-                            "id": "p1n7w"
+                            "id": "p1n8q"
                           },
                           {
                             "kind": "text",
@@ -6452,13 +7179,13 @@
                                 "color": "#ADA897"
                               }
                             },
-                            "id": "p1n7x"
+                            "id": "p1n8r"
                           }
                         ],
-                        "id": "p1n7v"
+                        "id": "p1n8p"
                       }
                     ],
-                    "id": "p1n7l"
+                    "id": "p1n8f"
                   },
                   {
                     "kind": "column",
@@ -6552,10 +7279,10 @@
                                         "color": "#FF9400"
                                       }
                                     },
-                                    "id": "p1n82"
+                                    "id": "p1n8w"
                                   }
                                 ],
-                                "id": "p1n81"
+                                "id": "p1n8v"
                               },
                               {
                                 "kind": "box",
@@ -6572,10 +7299,10 @@
                                   }
                                 },
                                 "children": [],
-                                "id": "p1n83"
+                                "id": "p1n8x"
                               }
                             ],
-                            "id": "p1n80"
+                            "id": "p1n8u"
                           },
                           {
                             "kind": "row",
@@ -6642,7 +7369,7 @@
                                         "color": "#262626"
                                       }
                                     },
-                                    "id": "p1n86"
+                                    "id": "p1n90"
                                   },
                                   {
                                     "kind": "text",
@@ -6661,7 +7388,7 @@
                                         "lineHeight": 1.25
                                       }
                                     },
-                                    "id": "p1n87"
+                                    "id": "p1n91"
                                   },
                                   {
                                     "kind": "text",
@@ -6680,10 +7407,10 @@
                                         "color": "#ADA897"
                                       }
                                     },
-                                    "id": "p1n88"
+                                    "id": "p1n92"
                                   }
                                 ],
-                                "id": "p1n85"
+                                "id": "p1n8z"
                               },
                               {
                                 "kind": "box",
@@ -6737,16 +7464,16 @@
                                         ]
                                       }
                                     },
-                                    "id": "p1n8a"
+                                    "id": "p1n94"
                                   }
                                 ],
-                                "id": "p1n89"
+                                "id": "p1n93"
                               }
                             ],
-                            "id": "p1n84"
+                            "id": "p1n8y"
                           }
                         ],
-                        "id": "p1n7z"
+                        "id": "p1n8t"
                       },
                       {
                         "kind": "row",
@@ -6813,10 +7540,10 @@
                                         "color": "#FF9400"
                                       }
                                     },
-                                    "id": "p1n8e"
+                                    "id": "p1n98"
                                   }
                                 ],
-                                "id": "p1n8d"
+                                "id": "p1n97"
                               },
                               {
                                 "kind": "box",
@@ -6833,10 +7560,10 @@
                                   }
                                 },
                                 "children": [],
-                                "id": "p1n8f"
+                                "id": "p1n99"
                               }
                             ],
-                            "id": "p1n8c"
+                            "id": "p1n96"
                           },
                           {
                             "kind": "row",
@@ -6907,7 +7634,7 @@
                                         }
                                       }
                                     },
-                                    "id": "p1n8i"
+                                    "id": "p1n9c"
                                   },
                                   {
                                     "kind": "text",
@@ -6926,7 +7653,7 @@
                                         "lineHeight": 1.25
                                       }
                                     },
-                                    "id": "p1n8j"
+                                    "id": "p1n9d"
                                   },
                                   {
                                     "kind": "text",
@@ -6945,10 +7672,10 @@
                                         "color": "#ADA897"
                                       }
                                     },
-                                    "id": "p1n8k"
+                                    "id": "p1n9e"
                                   }
                                 ],
-                                "id": "p1n8h"
+                                "id": "p1n9b"
                               },
                               {
                                 "kind": "box",
@@ -7002,16 +7729,16 @@
                                         ]
                                       }
                                     },
-                                    "id": "p1n8m"
+                                    "id": "p1n9g"
                                   }
                                 ],
-                                "id": "p1n8l"
+                                "id": "p1n9f"
                               }
                             ],
-                            "id": "p1n8g"
+                            "id": "p1n9a"
                           }
                         ],
-                        "id": "p1n8b"
+                        "id": "p1n95"
                       },
                       {
                         "kind": "row",
@@ -7078,10 +7805,10 @@
                                         "color": "#FF9400"
                                       }
                                     },
-                                    "id": "p1n8q"
+                                    "id": "p1n9k"
                                   }
                                 ],
-                                "id": "p1n8p"
+                                "id": "p1n9j"
                               },
                               {
                                 "kind": "box",
@@ -7098,10 +7825,10 @@
                                   }
                                 },
                                 "children": [],
-                                "id": "p1n8r"
+                                "id": "p1n9l"
                               }
                             ],
-                            "id": "p1n8o"
+                            "id": "p1n9i"
                           },
                           {
                             "kind": "row",
@@ -7168,7 +7895,7 @@
                                         "color": "#262626"
                                       }
                                     },
-                                    "id": "p1n8u"
+                                    "id": "p1n9o"
                                   },
                                   {
                                     "kind": "text",
@@ -7187,7 +7914,7 @@
                                         "lineHeight": 1.25
                                       }
                                     },
-                                    "id": "p1n8v"
+                                    "id": "p1n9p"
                                   },
                                   {
                                     "kind": "text",
@@ -7206,10 +7933,10 @@
                                         "color": "#ADA897"
                                       }
                                     },
-                                    "id": "p1n8w"
+                                    "id": "p1n9q"
                                   }
                                 ],
-                                "id": "p1n8t"
+                                "id": "p1n9n"
                               },
                               {
                                 "kind": "box",
@@ -7263,16 +7990,16 @@
                                         ]
                                       }
                                     },
-                                    "id": "p1n8y"
+                                    "id": "p1n9s"
                                   }
                                 ],
-                                "id": "p1n8x"
+                                "id": "p1n9r"
                               }
                             ],
-                            "id": "p1n8s"
+                            "id": "p1n9m"
                           }
                         ],
-                        "id": "p1n8n"
+                        "id": "p1n9h"
                       },
                       {
                         "kind": "row",
@@ -7339,10 +8066,10 @@
                                         "color": "#FF9400"
                                       }
                                     },
-                                    "id": "p1n92"
+                                    "id": "p1n9w"
                                   }
                                 ],
-                                "id": "p1n91"
+                                "id": "p1n9v"
                               },
                               {
                                 "kind": "box",
@@ -7359,10 +8086,10 @@
                                   }
                                 },
                                 "children": [],
-                                "id": "p1n93"
+                                "id": "p1n9x"
                               }
                             ],
-                            "id": "p1n90"
+                            "id": "p1n9u"
                           },
                           {
                             "kind": "row",
@@ -7429,7 +8156,7 @@
                                         "color": "#262626"
                                       }
                                     },
-                                    "id": "p1n96"
+                                    "id": "p1na0"
                                   },
                                   {
                                     "kind": "text",
@@ -7448,7 +8175,7 @@
                                         "lineHeight": 1.25
                                       }
                                     },
-                                    "id": "p1n97"
+                                    "id": "p1na1"
                                   },
                                   {
                                     "kind": "text",
@@ -7456,7 +8183,7 @@
                                       "level": "p",
                                       "runs": [
                                         {
-                                          "text": "Each with its rule: backends, grants, secret, protected, textRange, agents, package."
+                                          "text": "Each with its rule: backends, grants, secret, consent, protected, textRange, agents, package."
                                         }
                                       ]
                                     },
@@ -7467,10 +8194,10 @@
                                         "color": "#ADA897"
                                       }
                                     },
-                                    "id": "p1n98"
+                                    "id": "p1na2"
                                   }
                                 ],
-                                "id": "p1n95"
+                                "id": "p1n9z"
                               },
                               {
                                 "kind": "box",
@@ -7524,16 +8251,16 @@
                                         ]
                                       }
                                     },
-                                    "id": "p1n9a"
+                                    "id": "p1na4"
                                   }
                                 ],
-                                "id": "p1n99"
+                                "id": "p1na3"
                               }
                             ],
-                            "id": "p1n94"
+                            "id": "p1n9y"
                           }
                         ],
-                        "id": "p1n8z"
+                        "id": "p1n9t"
                       },
                       {
                         "kind": "row",
@@ -7600,13 +8327,13 @@
                                         "color": "#262626"
                                       }
                                     },
-                                    "id": "p1n9e"
+                                    "id": "p1na8"
                                   }
                                 ],
-                                "id": "p1n9d"
+                                "id": "p1na7"
                               }
                             ],
-                            "id": "p1n9c"
+                            "id": "p1na6"
                           },
                           {
                             "kind": "row",
@@ -7673,7 +8400,7 @@
                                         "color": "#FFF9DF"
                                       }
                                     },
-                                    "id": "p1n9h"
+                                    "id": "p1nab"
                                   },
                                   {
                                     "kind": "text",
@@ -7692,7 +8419,7 @@
                                         "lineHeight": 1.25
                                       }
                                     },
-                                    "id": "p1n9i"
+                                    "id": "p1nac"
                                   },
                                   {
                                     "kind": "text",
@@ -7711,10 +8438,10 @@
                                         "color": "#ADA897"
                                       }
                                     },
-                                    "id": "p1n9j"
+                                    "id": "p1nad"
                                   }
                                 ],
-                                "id": "p1n9g"
+                                "id": "p1naa"
                               },
                               {
                                 "kind": "box",
@@ -7768,22 +8495,22 @@
                                         ]
                                       }
                                     },
-                                    "id": "p1n9l"
+                                    "id": "p1naf"
                                   }
                                 ],
-                                "id": "p1n9k"
+                                "id": "p1nae"
                               }
                             ],
-                            "id": "p1n9f"
+                            "id": "p1na9"
                           }
                         ],
-                        "id": "p1n9b"
+                        "id": "p1na5"
                       }
                     ],
-                    "id": "p1n7y"
+                    "id": "p1n8s"
                   }
                 ],
-                "id": "p1n7k"
+                "id": "p1n8e"
               },
               {
                 "kind": "column",
@@ -7822,7 +8549,7 @@
                         "color": "#FF9400"
                       }
                     },
-                    "id": "p1n9n"
+                    "id": "p1nah"
                   },
                   {
                     "kind": "text",
@@ -7830,7 +8557,7 @@
                       "level": "p",
                       "runs": [
                         {
-                          "text": "Identity, accounts, audit of who called, and the transport. A remote caller can still reach add_package (it cannot approve one), fetching fonts, icons and images, build, measure and render."
+                          "text": "Identity, accounts, audit of who called, and the transport. A remote caller can still fetch fonts, icons and images, build, measure and render. It is not offered add_package."
                         }
                       ]
                     },
@@ -7840,10 +8567,10 @@
                         "lineHeight": 1.5
                       }
                     },
-                    "id": "p1n9o"
+                    "id": "p1nai"
                   }
                 ],
-                "id": "p1n9m"
+                "id": "p1nag"
               },
               {
                 "kind": "row",
@@ -7884,7 +8611,7 @@
                         "bg": "#FFF9DF"
                       }
                     },
-                    "id": "p1n9q"
+                    "id": "p1nak"
                   },
                   {
                     "kind": "text",
@@ -7907,13 +8634,13 @@
                         "size": 15
                       }
                     },
-                    "id": "p1n9r"
+                    "id": "p1nal"
                   }
                 ],
-                "id": "p1n9p"
+                "id": "p1naj"
               }
             ],
-            "id": "p1n7e"
+            "id": "p1n88"
           },
           {
             "kind": "column",
@@ -7961,7 +8688,7 @@
                     "letterSpacing": 0.04
                   }
                 },
-                "id": "p1n9t"
+                "id": "p1nan"
               },
               {
                 "kind": "row",
@@ -7976,6 +8703,41 @@
                   }
                 },
                 "children": [
+                  {
+                    "kind": "button",
+                    "props": {
+                      "label": "Get started",
+                      "link": {
+                        "page": "/start"
+                      }
+                    },
+                    "style": {
+                      "base": {
+                        "bg": "#262626",
+                        "color": "#FFF9DF",
+                        "radius": 0,
+                        "padding": [
+                          13,
+                          22,
+                          13,
+                          22
+                        ],
+                        "weight": 600,
+                        "size": 16,
+                        "border": {
+                          "width": 1,
+                          "color": "#77746A"
+                        }
+                      },
+                      "hover": {
+                        "border": {
+                          "width": 1,
+                          "color": "#FF9400"
+                        }
+                      }
+                    },
+                    "id": "p1nap"
+                  },
                   {
                     "kind": "button",
                     "props": {
@@ -8009,7 +8771,7 @@
                         }
                       }
                     },
-                    "id": "p1n9v"
+                    "id": "p1naq"
                   },
                   {
                     "kind": "button",
@@ -8044,7 +8806,7 @@
                         }
                       }
                     },
-                    "id": "p1n9w"
+                    "id": "p1nar"
                   },
                   {
                     "kind": "button",
@@ -8079,7 +8841,7 @@
                         }
                       }
                     },
-                    "id": "p1n9x"
+                    "id": "p1nas"
                   },
                   {
                     "kind": "button",
@@ -8114,7 +8876,7 @@
                         }
                       }
                     },
-                    "id": "p1n9y"
+                    "id": "p1nat"
                   },
                   {
                     "kind": "button",
@@ -8149,7 +8911,7 @@
                         }
                       }
                     },
-                    "id": "p1n9z"
+                    "id": "p1nau"
                   },
                   {
                     "kind": "button",
@@ -8184,7 +8946,7 @@
                         }
                       }
                     },
-                    "id": "p1na0"
+                    "id": "p1nav"
                   },
                   {
                     "kind": "button",
@@ -8219,7 +8981,7 @@
                         }
                       }
                     },
-                    "id": "p1na1"
+                    "id": "p1naw"
                   },
                   {
                     "kind": "button",
@@ -8254,13 +9016,13 @@
                         }
                       }
                     },
-                    "id": "p1na2"
+                    "id": "p1nax"
                   }
                 ],
-                "id": "p1n9u"
+                "id": "p1nao"
               }
             ],
-            "id": "p1n9s"
+            "id": "p1nam"
           }
         ],
         "id": "p1n1"

@@ -1,8 +1,45 @@
 {
   "$schema": "../culm.schema.json",
   "id": "compare",
-  "title": "Culm against the alternatives · Full comparison",
+  "title": "Benchmarks and the full comparison",
   "slug": "/compare",
+  "description": "Culm measured against Astro and the alternatives: agent sessions, output tokens, cost, phone paint, JavaScript, reading and generated UI, with records.",
+  "image": "og.png",
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://culm.dev/compare",
+        "url": "https://culm.dev/compare",
+        "name": "Benchmarks and the full comparison · Culm",
+        "description": "Culm measured against Astro and the alternatives: agent sessions, output tokens, cost, phone paint, JavaScript, reading and generated UI, with records.",
+        "isPartOf": {
+          "@id": "https://culm.dev/#website"
+        },
+        "about": {
+          "@id": "https://culm.dev/#code"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Culm",
+            "item": "https://culm.dev/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Benchmarks and the full comparison",
+            "item": "https://culm.dev/compare"
+          }
+        ]
+      }
+    ]
+  },
   "on": true,
   "inMenu": false,
   "inFooter": false,
@@ -11821,7 +11858,7 @@
                   "level": "p",
                   "runs": [
                     {
-                      "text": "From our reading of each project's public documentation in December 2026. Native: a central capability of the project. Partial: reached through an integration or more work of your own. –: not a primary capability. This compares architecture, not performance."
+                      "text": "From our reading of each project's public documentation in December 2026. Native: a central capability of the project. Partial: reached through an integration or more work of your own. –: not a primary capability. This compares architecture, not performance. Culm's generative UI is experimental."
                     }
                   ]
                 },
@@ -14434,14 +14471,15 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "Native"
+                                  "text": "Partial"
                                 }
                               ]
                             },
                             "style": {
                               "base": {
                                 "size": 15,
-                                "lineHeight": 1.5
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
                               }
                             },
                             "id": "p7nj8"

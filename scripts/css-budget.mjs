@@ -1,4 +1,4 @@
-// Prints each page's compiled size next to Culm's ceilings (16,000 bytes of CSS, 2,000 elements, depth 12).
+// Prints each page's compiled size next to Culm's ceilings (40,000 bytes of CSS, 2,000 elements, depth 12).
 //   node scripts/css-budget.mjs [page id]
 import { openProject } from '@culmjs/tools'
 import { compilePage } from '@culmjs/core'

@@ -1,8 +1,45 @@
 {
   "$schema": "../culm.schema.json",
   "id": "webmcp",
-  "title": "WebMCP declared tools · Culm",
+  "title": "WebMCP declared tools",
   "slug": "/webmcp",
+  "description": "Experimental: a Culm site declares which of its forms, live loads, clicks, links and island acts are tools for the browser's own agent.",
+  "image": "og.png",
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://culm.dev/webmcp",
+        "url": "https://culm.dev/webmcp",
+        "name": "WebMCP declared tools · Culm",
+        "description": "Experimental: a Culm site declares which of its forms, live loads, clicks, links and island acts are tools for the browser's own agent.",
+        "isPartOf": {
+          "@id": "https://culm.dev/#website"
+        },
+        "about": {
+          "@id": "https://culm.dev/#code"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Culm",
+            "item": "https://culm.dev/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "WebMCP declared tools",
+            "item": "https://culm.dev/webmcp"
+          }
+        ]
+      }
+    ]
+  },
   "on": true,
   "inMenu": false,
   "inFooter": false,
@@ -123,7 +160,7 @@
                   "level": "p",
                   "runs": [
                     {
-                      "text": "A site says which of its forms, live loads, clicks and island acts are tools. When a person turns tools on and the @culmjs/webmcp plug-in is listed, the build adds a script that registers them with the browser."
+                      "text": "A site says which of its forms, live loads, clicks, links and island acts are tools. When a person turns tools on and the @culmjs/webmcp plug-in is listed, the build adds a script that registers them with the browser."
                     }
                   ]
                 },
@@ -185,7 +222,7 @@
                       "level": "p",
                       "runs": [
                         {
-                          "text": "Experimental. Proved only in Chromium launched with the WebMCP testing flag (HeadlessChrome 156). No trial token has been tried. Safari and Firefox were not run. A browser without document.modelContext gets an ordinary page, and nothing measures whether the tools help a visiting agent."
+                          "text": "Experimental. Proved only in Chromium launched with the WebMCP testing flags (HeadlessChrome 156 and Chrome 158). No trial token has been tried. Safari and Firefox were not run. A browser without document.modelContext gets an ordinary page, and nothing measures whether the tools help a visiting agent."
                         }
                       ]
                     },
@@ -808,7 +845,7 @@
                                       "level": "p",
                                       "runs": [
                                         {
-                                          "text": "An authoring agent marks a form, a live load, a click or an island act."
+                                          "text": "An authoring agent marks a form, a live load, a click, a link or an island act."
                                         }
                                       ]
                                     },
@@ -2377,7 +2414,7 @@
                                       "level": "p",
                                       "runs": [
                                         {
-                                          "text": "Fills the form and focuses it. A form that does not wait is checked and submitted."
+                                          "text": "Fills the form. A form that does not wait is checked and submitted."
                                         }
                                       ]
                                     },
@@ -2934,7 +2971,7 @@
                                       "level": "code",
                                       "runs": [
                                         {
-                                          "text": "{\"state\":\"ready\"} · {\"ok\":false,\"reason\":\"invalid\"}"
+                                          "text": "{\"state\":\"ready\"} · {\"ok\":false,\"reason\":\"invalid\",\"field\":\"guests\"}"
                                         }
                                       ]
                                     },
@@ -3609,6 +3646,236 @@
                               }
                             ],
                             "id": "p2n4g"
+                          },
+                          {
+                            "kind": "row",
+                            "style": {
+                              "base": {
+                                "gap": 16,
+                                "padding": [
+                                  14,
+                                  12,
+                                  14,
+                                  12
+                                ],
+                                "borderTop": {
+                                  "width": 1,
+                                  "color": "#3F3E39"
+                                },
+                                "width": "fill",
+                                "align": "start",
+                                "transition": {
+                                  "what": "colour",
+                                  "ms": 150,
+                                  "ease": "out"
+                                }
+                              },
+                              "phone": {
+                                "direction": "row",
+                                "wrap": true
+                              },
+                              "hover": {
+                                "bg": "#1D1D1C"
+                              }
+                            },
+                            "children": [
+                              {
+                                "kind": "box",
+                                "style": {
+                                  "base": {
+                                    "width": {
+                                      "n": 14,
+                                      "unit": "px"
+                                    },
+                                    "height": {
+                                      "n": 2,
+                                      "unit": "px"
+                                    },
+                                    "bg": "#FF9400",
+                                    "margin": [
+                                      11,
+                                      0,
+                                      0,
+                                      0
+                                    ]
+                                  }
+                                },
+                                "children": [],
+                                "id": "p2n4m"
+                              },
+                              {
+                                "kind": "column",
+                                "slot": {
+                                  "grow": 1,
+                                  "basis": {
+                                    "n": 70,
+                                    "unit": "%"
+                                  }
+                                },
+                                "style": {
+                                  "base": {
+                                    "gap": 4
+                                  }
+                                },
+                                "children": [
+                                  {
+                                    "kind": "text",
+                                    "props": {
+                                      "level": "p",
+                                      "runs": [
+                                        {
+                                          "text": "returns"
+                                        }
+                                      ]
+                                    },
+                                    "style": {
+                                      "base": {
+                                        "size": 17,
+                                        "weight": 700,
+                                        "lineHeight": 1.3
+                                      }
+                                    },
+                                    "id": "p2n4o"
+                                  },
+                                  {
+                                    "kind": "text",
+                                    "props": {
+                                      "level": "p",
+                                      "runs": [
+                                        {
+                                          "text": "Optional: which stored values, or the text of the node, the call brings back."
+                                        }
+                                      ]
+                                    },
+                                    "style": {
+                                      "base": {
+                                        "size": 15,
+                                        "lineHeight": 1.5,
+                                        "color": "#ADA897"
+                                      }
+                                    },
+                                    "id": "p2n4p"
+                                  }
+                                ],
+                                "id": "p2n4n"
+                              }
+                            ],
+                            "id": "p2n4l"
+                          },
+                          {
+                            "kind": "row",
+                            "style": {
+                              "base": {
+                                "gap": 16,
+                                "padding": [
+                                  14,
+                                  12,
+                                  14,
+                                  12
+                                ],
+                                "borderTop": {
+                                  "width": 1,
+                                  "color": "#3F3E39"
+                                },
+                                "width": "fill",
+                                "align": "start",
+                                "transition": {
+                                  "what": "colour",
+                                  "ms": 150,
+                                  "ease": "out"
+                                }
+                              },
+                              "phone": {
+                                "direction": "row",
+                                "wrap": true
+                              },
+                              "hover": {
+                                "bg": "#1D1D1C"
+                              }
+                            },
+                            "children": [
+                              {
+                                "kind": "box",
+                                "style": {
+                                  "base": {
+                                    "width": {
+                                      "n": 14,
+                                      "unit": "px"
+                                    },
+                                    "height": {
+                                      "n": 2,
+                                      "unit": "px"
+                                    },
+                                    "bg": "#FF9400",
+                                    "margin": [
+                                      11,
+                                      0,
+                                      0,
+                                      0
+                                    ]
+                                  }
+                                },
+                                "children": [],
+                                "id": "p2n4r"
+                              },
+                              {
+                                "kind": "column",
+                                "slot": {
+                                  "grow": 1,
+                                  "basis": {
+                                    "n": 70,
+                                    "unit": "%"
+                                  }
+                                },
+                                "style": {
+                                  "base": {
+                                    "gap": 4
+                                  }
+                                },
+                                "children": [
+                                  {
+                                    "kind": "text",
+                                    "props": {
+                                      "level": "p",
+                                      "runs": [
+                                        {
+                                          "text": "fields"
+                                        }
+                                      ]
+                                    },
+                                    "style": {
+                                      "base": {
+                                        "size": 17,
+                                        "weight": 700,
+                                        "lineHeight": 1.3
+                                      }
+                                    },
+                                    "id": "p2n4t"
+                                  },
+                                  {
+                                    "kind": "text",
+                                    "props": {
+                                      "level": "p",
+                                      "runs": [
+                                        {
+                                          "text": "Optional: up to 12 questions of a list that only reads, such as a day and a number of people."
+                                        }
+                                      ]
+                                    },
+                                    "style": {
+                                      "base": {
+                                        "size": 15,
+                                        "lineHeight": 1.5,
+                                        "color": "#ADA897"
+                                      }
+                                    },
+                                    "id": "p2n4u"
+                                  }
+                                ],
+                                "id": "p2n4s"
+                              }
+                            ],
+                            "id": "p2n4q"
                           }
                         ],
                         "id": "p2n45"
@@ -3696,10 +3963,10 @@
                             }
                           }
                         },
-                        "id": "p2n4o"
+                        "id": "p2n4y"
                       }
                     ],
-                    "id": "p2n4n"
+                    "id": "p2n4x"
                   },
                   {
                     "kind": "column",
@@ -3735,13 +4002,13 @@
                             }
                           }
                         },
-                        "id": "p2n4q"
+                        "id": "p2n50"
                       }
                     ],
-                    "id": "p2n4p"
+                    "id": "p2n4z"
                   }
                 ],
-                "id": "p2n4m"
+                "id": "p2n4w"
               },
               {
                 "kind": "column",
@@ -3828,7 +4095,7 @@
                           }
                         },
                         "children": [],
-                        "id": "p2n4t"
+                        "id": "p2n53"
                       },
                       {
                         "kind": "column",
@@ -3862,7 +4129,7 @@
                                 "lineHeight": 1.3
                               }
                             },
-                            "id": "p2n4v"
+                            "id": "p2n55"
                           },
                           {
                             "kind": "text",
@@ -3881,10 +4148,10 @@
                                 "color": "#ADA897"
                               }
                             },
-                            "id": "p2n4w"
+                            "id": "p2n56"
                           }
                         ],
-                        "id": "p2n4u"
+                        "id": "p2n54"
                       },
                       {
                         "kind": "row",
@@ -3926,13 +4193,13 @@
                                 "nowrap": true
                               }
                             },
-                            "id": "p2n4y"
+                            "id": "p2n58"
                           }
                         ],
-                        "id": "p2n4x"
+                        "id": "p2n57"
                       }
                     ],
-                    "id": "p2n4s"
+                    "id": "p2n52"
                   },
                   {
                     "kind": "row",
@@ -3988,7 +4255,7 @@
                           }
                         },
                         "children": [],
-                        "id": "p2n50"
+                        "id": "p2n5a"
                       },
                       {
                         "kind": "column",
@@ -4022,7 +4289,7 @@
                                 "lineHeight": 1.3
                               }
                             },
-                            "id": "p2n52"
+                            "id": "p2n5c"
                           },
                           {
                             "kind": "text",
@@ -4041,10 +4308,10 @@
                                 "color": "#ADA897"
                               }
                             },
-                            "id": "p2n53"
+                            "id": "p2n5d"
                           }
                         ],
-                        "id": "p2n51"
+                        "id": "p2n5b"
                       },
                       {
                         "kind": "row",
@@ -4086,13 +4353,13 @@
                                 "nowrap": true
                               }
                             },
-                            "id": "p2n55"
+                            "id": "p2n5f"
                           }
                         ],
-                        "id": "p2n54"
+                        "id": "p2n5e"
                       }
                     ],
-                    "id": "p2n4z"
+                    "id": "p2n59"
                   },
                   {
                     "kind": "row",
@@ -4148,7 +4415,7 @@
                           }
                         },
                         "children": [],
-                        "id": "p2n57"
+                        "id": "p2n5h"
                       },
                       {
                         "kind": "column",
@@ -4182,7 +4449,7 @@
                                 "lineHeight": 1.3
                               }
                             },
-                            "id": "p2n59"
+                            "id": "p2n5j"
                           },
                           {
                             "kind": "text",
@@ -4201,10 +4468,10 @@
                                 "color": "#ADA897"
                               }
                             },
-                            "id": "p2n5a"
+                            "id": "p2n5k"
                           }
                         ],
-                        "id": "p2n58"
+                        "id": "p2n5i"
                       },
                       {
                         "kind": "row",
@@ -4246,7 +4513,7 @@
                                 "nowrap": true
                               }
                             },
-                            "id": "p2n5c"
+                            "id": "p2n5m"
                           },
                           {
                             "kind": "text",
@@ -4276,13 +4543,13 @@
                                 "nowrap": true
                               }
                             },
-                            "id": "p2n5d"
+                            "id": "p2n5n"
                           }
                         ],
-                        "id": "p2n5b"
+                        "id": "p2n5l"
                       }
                     ],
-                    "id": "p2n56"
+                    "id": "p2n5g"
                   },
                   {
                     "kind": "row",
@@ -4338,7 +4605,7 @@
                           }
                         },
                         "children": [],
-                        "id": "p2n5f"
+                        "id": "p2n5p"
                       },
                       {
                         "kind": "column",
@@ -4372,7 +4639,7 @@
                                 "lineHeight": 1.3
                               }
                             },
-                            "id": "p2n5h"
+                            "id": "p2n5r"
                           },
                           {
                             "kind": "text",
@@ -4380,7 +4647,7 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "A trigger that sets, toggles, steps or scrolls, or opens or closes a layer. No parameters."
+                                  "text": "A trigger that sets, toggles, steps, scrolls, filters or sorts, or opens or closes a layer. No parameters."
                                 }
                               ]
                             },
@@ -4391,10 +4658,10 @@
                                 "color": "#ADA897"
                               }
                             },
-                            "id": "p2n5i"
+                            "id": "p2n5s"
                           }
                         ],
-                        "id": "p2n5g"
+                        "id": "p2n5q"
                       },
                       {
                         "kind": "row",
@@ -4436,402 +4703,174 @@
                                 "nowrap": true
                               }
                             },
-                            "id": "p2n5k"
-                          }
-                        ],
-                        "id": "p2n5j"
-                      }
-                    ],
-                    "id": "p2n5e"
-                  },
-                  {
-                    "kind": "row",
-                    "style": {
-                      "base": {
-                        "gap": 16,
-                        "padding": [
-                          14,
-                          12,
-                          14,
-                          12
-                        ],
-                        "borderTop": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        },
-                        "width": "fill",
-                        "align": "start",
-                        "transition": {
-                          "what": "colour",
-                          "ms": 150,
-                          "ease": "out"
-                        }
-                      },
-                      "phone": {
-                        "direction": "row",
-                        "wrap": true
-                      },
-                      "hover": {
-                        "bg": "#1D1D1C"
-                      }
-                    },
-                    "children": [
-                      {
-                        "kind": "box",
-                        "style": {
-                          "base": {
-                            "width": {
-                              "n": 14,
-                              "unit": "px"
-                            },
-                            "height": {
-                              "n": 2,
-                              "unit": "px"
-                            },
-                            "bg": "#FF9400",
-                            "margin": [
-                              11,
-                              0,
-                              0,
-                              0
-                            ]
-                          }
-                        },
-                        "children": [],
-                        "id": "p2n5m"
-                      },
-                      {
-                        "kind": "column",
-                        "slot": {
-                          "grow": 1,
-                          "basis": {
-                            "n": 70,
-                            "unit": "%"
-                          }
-                        },
-                        "style": {
-                          "base": {
-                            "gap": 4
-                          }
-                        },
-                        "children": [
-                          {
-                            "kind": "text",
-                            "props": {
-                              "level": "p",
-                              "runs": [
-                                {
-                                  "text": "Island act"
-                                }
-                              ]
-                            },
-                            "style": {
-                              "base": {
-                                "size": 17,
-                                "weight": 700,
-                                "lineHeight": 1.3
-                              }
-                            },
-                            "id": "p2n5o"
-                          },
-                          {
-                            "kind": "text",
-                            "props": {
-                              "level": "p",
-                              "runs": [
-                                {
-                                  "text": "An act an in-page island declares, with its declared inputs."
-                                }
-                              ]
-                            },
-                            "style": {
-                              "base": {
-                                "size": 15,
-                                "lineHeight": 1.5,
-                                "color": "#ADA897"
-                              }
-                            },
-                            "id": "p2n5p"
-                          }
-                        ],
-                        "id": "p2n5n"
-                      }
-                    ],
-                    "id": "p2n5l"
-                  },
-                  {
-                    "kind": "row",
-                    "style": {
-                      "base": {
-                        "gap": 16,
-                        "padding": [
-                          14,
-                          12,
-                          14,
-                          12
-                        ],
-                        "borderTop": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        },
-                        "width": "fill",
-                        "align": "start",
-                        "transition": {
-                          "what": "colour",
-                          "ms": 150,
-                          "ease": "out"
-                        }
-                      },
-                      "phone": {
-                        "direction": "row",
-                        "wrap": true
-                      },
-                      "hover": {
-                        "bg": "#1D1D1C"
-                      }
-                    },
-                    "children": [
-                      {
-                        "kind": "box",
-                        "style": {
-                          "base": {
-                            "width": {
-                              "n": 14,
-                              "unit": "px"
-                            },
-                            "height": {
-                              "n": 2,
-                              "unit": "px"
-                            },
-                            "bg": "#FF9400",
-                            "margin": [
-                              11,
-                              0,
-                              0,
-                              0
-                            ]
-                          }
-                        },
-                        "children": [],
-                        "id": "p2n5r"
-                      },
-                      {
-                        "kind": "column",
-                        "slot": {
-                          "grow": 1,
-                          "basis": {
-                            "n": 70,
-                            "unit": "%"
-                          }
-                        },
-                        "style": {
-                          "base": {
-                            "gap": 4
-                          }
-                        },
-                        "children": [
-                          {
-                            "kind": "text",
-                            "props": {
-                              "level": "p",
-                              "runs": [
-                                {
-                                  "text": "Refused"
-                                }
-                              ]
-                            },
-                            "style": {
-                              "base": {
-                                "size": 17,
-                                "weight": 700,
-                                "lineHeight": 1.3
-                              }
-                            },
-                            "id": "p2n5t"
-                          },
-                          {
-                            "kind": "text",
-                            "props": {
-                              "level": "p",
-                              "runs": [
-                                {
-                                  "text": "A tool on or inside a form with a password field. A declaration inside a repeating node, or hidden on every layout."
-                                }
-                              ]
-                            },
-                            "style": {
-                              "base": {
-                                "size": 15,
-                                "lineHeight": 1.5,
-                                "color": "#ADA897"
-                              }
-                            },
                             "id": "p2n5u"
                           }
                         ],
-                        "id": "p2n5s"
+                        "id": "p2n5t"
                       }
                     ],
-                    "id": "p2n5q"
-                  }
-                ],
-                "id": "p2n4r"
-              }
-            ],
-            "id": "p2n4l"
-          },
-          {
-            "kind": "column",
-            "props": {
-              "as": "section"
-            },
-            "style": {
-              "base": {
-                "width": "fill",
-                "padding": [
-                  72,
-                  {
-                    "n": 4,
-                    "unit": "%"
+                    "id": "p2n5o"
                   },
-                  72,
                   {
-                    "n": 4,
-                    "unit": "%"
-                  }
-                ],
-                "borderBottom": {
-                  "width": 1,
-                  "color": "#3F3E39"
-                },
-                "gap": 40
-              }
-            },
-            "children": [
-              {
-                "kind": "row",
-                "style": {
-                  "base": {
-                    "width": "fill",
-                    "align": "stretch",
-                    "gap": 40
-                  },
-                  "phone": {
-                    "direction": "column"
-                  }
-                },
-                "children": [
-                  {
-                    "kind": "column",
-                    "slot": {
-                      "grow": 1,
-                      "basis": {
-                        "n": 50,
-                        "unit": "%"
+                    "kind": "row",
+                    "style": {
+                      "base": {
+                        "gap": 16,
+                        "padding": [
+                          14,
+                          12,
+                          14,
+                          12
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "width": "fill",
+                        "align": "start",
+                        "transition": {
+                          "what": "colour",
+                          "ms": 150,
+                          "ease": "out"
+                        }
+                      },
+                      "phone": {
+                        "direction": "row",
+                        "wrap": true
+                      },
+                      "hover": {
+                        "bg": "#1D1D1C"
                       }
                     },
                     "children": [
                       {
-                        "kind": "text",
-                        "props": {
-                          "level": "h2",
-                          "runs": [
-                            {
-                              "text": "What a call gives back."
-                            }
-                          ]
-                        },
+                        "kind": "box",
                         "style": {
                           "base": {
-                            "size": 50,
-                            "weight": 800,
-                            "lineHeight": 1.02,
-                            "letterSpacing": -0.03,
-                            "balance": true,
-                            "fluidSize": {
-                              "min": 32,
-                              "max": 50
-                            }
-                          }
-                        },
-                        "id": "p2n5y"
-                      }
-                    ],
-                    "id": "p2n5x"
-                  },
-                  {
-                    "kind": "column",
-                    "slot": {
-                      "grow": 1,
-                      "basis": {
-                        "n": 50,
-                        "unit": "%"
-                      }
-                    },
-                    "children": [
-                      {
-                        "kind": "text",
-                        "slot": {
-                          "align": "start"
-                        },
-                        "props": {
-                          "level": "p",
-                          "runs": [
-                            {
-                              "text": "The script does what the visitor's press does, so a live request is the one the page declares, made as the visitor."
-                            }
-                          ]
-                        },
-                        "style": {
-                          "base": {
-                            "size": 18,
-                            "lineHeight": 1.5,
-                            "color": "#ADA897",
-                            "maxWidth": {
-                              "n": 560,
+                            "width": {
+                              "n": 14,
                               "unit": "px"
-                            }
+                            },
+                            "height": {
+                              "n": 2,
+                              "unit": "px"
+                            },
+                            "bg": "#FF9400",
+                            "margin": [
+                              11,
+                              0,
+                              0,
+                              0
+                            ]
                           }
                         },
+                        "children": [],
+                        "id": "p2n5w"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "grow": 1,
+                          "basis": {
+                            "n": 70,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 4
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Link"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 17,
+                                "weight": 700,
+                                "lineHeight": 1.3
+                              }
+                            },
+                            "id": "p2n5y"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "A link to a page of the site, or to a part of one. The call answers with the address it leaves for."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p2n5z"
+                          }
+                        ],
+                        "id": "p2n5x"
+                      },
+                      {
+                        "kind": "row",
+                        "style": {
+                          "base": {
+                            "gap": 6,
+                            "wrap": true
+                          },
+                          "phone": {
+                            "direction": "row"
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "page"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "font": "sys:mono",
+                                "size": 12,
+                                "color": "#FF9400",
+                                "border": {
+                                  "width": 1,
+                                  "color": "#FF9400"
+                                },
+                                "padding": [
+                                  2,
+                                  8,
+                                  2,
+                                  8
+                                ],
+                                "nowrap": true
+                              }
+                            },
+                            "id": "p2n61"
+                          }
+                        ],
                         "id": "p2n60"
                       }
                     ],
-                    "id": "p2n5z"
-                  }
-                ],
-                "id": "p2n5w"
-              },
-              {
-                "kind": "column",
-                "motion": {
-                  "trigger": "enter-view",
-                  "steps": [
-                    {
-                      "target": "children",
-                      "from": {
-                        "opacity": 0,
-                        "yPx": 12
-                      },
-                      "to": {
-                        "opacity": 1,
-                        "yPx": 0
-                      },
-                      "durationMs": 250,
-                      "staggerMs": 30,
-                      "ease": "ease-out"
-                    }
-                  ]
-                },
-                "style": {
-                  "base": {
-                    "width": "fill",
-                    "borderBottom": {
-                      "width": 1,
-                      "color": "#3F3E39"
-                    }
-                  }
-                },
-                "children": [
+                    "id": "p2n5v"
+                  },
                   {
                     "kind": "row",
                     "style": {
@@ -4909,7 +4948,7 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "Click"
+                                  "text": "Row button"
                                 }
                               ]
                             },
@@ -4928,7 +4967,7 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "{ \"state\": … }, the new value of the state it changes, or {}."
+                                  "text": "A button in the rows of a list. It is one tool, however many rows there are, and takes the field that names the row."
                                 }
                               ]
                             },
@@ -4943,6 +4982,81 @@
                           }
                         ],
                         "id": "p2n64"
+                      },
+                      {
+                        "kind": "row",
+                        "style": {
+                          "base": {
+                            "gap": 6,
+                            "wrap": true
+                          },
+                          "phone": {
+                            "direction": "row"
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "page"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "font": "sys:mono",
+                                "size": 12,
+                                "color": "#FF9400",
+                                "border": {
+                                  "width": 1,
+                                  "color": "#FF9400"
+                                },
+                                "padding": [
+                                  2,
+                                  8,
+                                  2,
+                                  8
+                                ],
+                                "nowrap": true
+                              }
+                            },
+                            "id": "p2n68"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "send"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "font": "sys:mono",
+                                "size": 12,
+                                "color": "#FF9400",
+                                "border": {
+                                  "width": 1,
+                                  "color": "#FF9400"
+                                },
+                                "padding": [
+                                  2,
+                                  8,
+                                  2,
+                                  8
+                                ],
+                                "nowrap": true
+                              }
+                            },
+                            "id": "p2n69"
+                          }
+                        ],
+                        "id": "p2n67"
                       }
                     ],
                     "id": "p2n62"
@@ -5001,352 +5115,7 @@
                           }
                         },
                         "children": [],
-                        "id": "p2n68"
-                      },
-                      {
-                        "kind": "column",
-                        "slot": {
-                          "grow": 1,
-                          "basis": {
-                            "n": 70,
-                            "unit": "%"
-                          }
-                        },
-                        "style": {
-                          "base": {
-                            "gap": 4
-                          }
-                        },
-                        "children": [
-                          {
-                            "kind": "text",
-                            "props": {
-                              "level": "p",
-                              "runs": [
-                                {
-                                  "text": "Live form"
-                                }
-                              ]
-                            },
-                            "style": {
-                              "base": {
-                                "size": 17,
-                                "weight": 700,
-                                "lineHeight": 1.3
-                              }
-                            },
-                            "id": "p2n6a"
-                          },
-                          {
-                            "kind": "text",
-                            "props": {
-                              "level": "p",
-                              "runs": [
-                                {
-                                  "text": "Sets the fields, checks validity, calls requestSubmit(). Returns { \"state\": … }: ready, empty or error."
-                                }
-                              ]
-                            },
-                            "style": {
-                              "base": {
-                                "size": 15,
-                                "lineHeight": 1.5,
-                                "color": "#ADA897"
-                              }
-                            },
-                            "id": "p2n6b"
-                          }
-                        ],
-                        "id": "p2n69"
-                      }
-                    ],
-                    "id": "p2n67"
-                  },
-                  {
-                    "kind": "row",
-                    "style": {
-                      "base": {
-                        "gap": 16,
-                        "padding": [
-                          14,
-                          12,
-                          14,
-                          12
-                        ],
-                        "borderTop": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        },
-                        "width": "fill",
-                        "align": "start",
-                        "transition": {
-                          "what": "colour",
-                          "ms": 150,
-                          "ease": "out"
-                        }
-                      },
-                      "phone": {
-                        "direction": "row",
-                        "wrap": true
-                      },
-                      "hover": {
-                        "bg": "#1D1D1C"
-                      }
-                    },
-                    "children": [
-                      {
-                        "kind": "box",
-                        "style": {
-                          "base": {
-                            "width": {
-                              "n": 14,
-                              "unit": "px"
-                            },
-                            "height": {
-                              "n": 2,
-                              "unit": "px"
-                            },
-                            "bg": "#FF9400",
-                            "margin": [
-                              11,
-                              0,
-                              0,
-                              0
-                            ]
-                          }
-                        },
-                        "children": [],
-                        "id": "p2n6d"
-                      },
-                      {
-                        "kind": "column",
-                        "slot": {
-                          "grow": 1,
-                          "basis": {
-                            "n": 70,
-                            "unit": "%"
-                          }
-                        },
-                        "style": {
-                          "base": {
-                            "gap": 4
-                          }
-                        },
-                        "children": [
-                          {
-                            "kind": "text",
-                            "props": {
-                              "level": "p",
-                              "runs": [
-                                {
-                                  "text": "Static form"
-                                }
-                              ]
-                            },
-                            "style": {
-                              "base": {
-                                "size": 17,
-                                "weight": 700,
-                                "lineHeight": 1.3
-                              }
-                            },
-                            "id": "p2n6f"
-                          },
-                          {
-                            "kind": "text",
-                            "props": {
-                              "level": "p",
-                              "runs": [
-                                {
-                                  "text": "The same, then the page navigates: no result."
-                                }
-                              ]
-                            },
-                            "style": {
-                              "base": {
-                                "size": 15,
-                                "lineHeight": 1.5,
-                                "color": "#ADA897"
-                              }
-                            },
-                            "id": "p2n6g"
-                          }
-                        ],
-                        "id": "p2n6e"
-                      }
-                    ],
-                    "id": "p2n6c"
-                  },
-                  {
-                    "kind": "row",
-                    "style": {
-                      "base": {
-                        "gap": 16,
-                        "padding": [
-                          14,
-                          12,
-                          14,
-                          12
-                        ],
-                        "borderTop": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        },
-                        "width": "fill",
-                        "align": "start",
-                        "transition": {
-                          "what": "colour",
-                          "ms": 150,
-                          "ease": "out"
-                        }
-                      },
-                      "phone": {
-                        "direction": "row",
-                        "wrap": true
-                      },
-                      "hover": {
-                        "bg": "#1D1D1C"
-                      }
-                    },
-                    "children": [
-                      {
-                        "kind": "box",
-                        "style": {
-                          "base": {
-                            "width": {
-                              "n": 14,
-                              "unit": "px"
-                            },
-                            "height": {
-                              "n": 2,
-                              "unit": "px"
-                            },
-                            "bg": "#FF9400",
-                            "margin": [
-                              11,
-                              0,
-                              0,
-                              0
-                            ]
-                          }
-                        },
-                        "children": [],
-                        "id": "p2n6i"
-                      },
-                      {
-                        "kind": "column",
-                        "slot": {
-                          "grow": 1,
-                          "basis": {
-                            "n": 70,
-                            "unit": "%"
-                          }
-                        },
-                        "style": {
-                          "base": {
-                            "gap": 4
-                          }
-                        },
-                        "children": [
-                          {
-                            "kind": "text",
-                            "props": {
-                              "level": "p",
-                              "runs": [
-                                {
-                                  "text": "Form that waits"
-                                }
-                              ]
-                            },
-                            "style": {
-                              "base": {
-                                "size": 17,
-                                "weight": 700,
-                                "lineHeight": 1.3
-                              }
-                            },
-                            "id": "p2n6k"
-                          },
-                          {
-                            "kind": "text",
-                            "props": {
-                              "level": "p",
-                              "runs": [
-                                {
-                                  "text": "Sets the fields and focuses the submit button. Sends nothing. Returns { \"pending\": \"visitor\" }."
-                                }
-                              ]
-                            },
-                            "style": {
-                              "base": {
-                                "size": 15,
-                                "lineHeight": 1.5,
-                                "color": "#ADA897"
-                              }
-                            },
-                            "id": "p2n6l"
-                          }
-                        ],
-                        "id": "p2n6j"
-                      }
-                    ],
-                    "id": "p2n6h"
-                  },
-                  {
-                    "kind": "row",
-                    "style": {
-                      "base": {
-                        "gap": 16,
-                        "padding": [
-                          14,
-                          12,
-                          14,
-                          12
-                        ],
-                        "borderTop": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        },
-                        "width": "fill",
-                        "align": "start",
-                        "transition": {
-                          "what": "colour",
-                          "ms": 150,
-                          "ease": "out"
-                        }
-                      },
-                      "phone": {
-                        "direction": "row",
-                        "wrap": true
-                      },
-                      "hover": {
-                        "bg": "#1D1D1C"
-                      }
-                    },
-                    "children": [
-                      {
-                        "kind": "box",
-                        "style": {
-                          "base": {
-                            "width": {
-                              "n": 14,
-                              "unit": "px"
-                            },
-                            "height": {
-                              "n": 2,
-                              "unit": "px"
-                            },
-                            "bg": "#FF9400",
-                            "margin": [
-                              11,
-                              0,
-                              0,
-                              0
-                            ]
-                          }
-                        },
-                        "children": [],
-                        "id": "p2n6n"
+                        "id": "p2n6b"
                       },
                       {
                         "kind": "column",
@@ -5380,7 +5149,7 @@
                                 "lineHeight": 1.3
                               }
                             },
-                            "id": "p2n6p"
+                            "id": "p2n6d"
                           },
                           {
                             "kind": "text",
@@ -5388,7 +5157,7 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "Whatever the island replies, copied through JSON."
+                                  "text": "An act an in-page island declares, with its declared inputs."
                                 }
                               ]
                             },
@@ -5399,13 +5168,13 @@
                                 "color": "#ADA897"
                               }
                             },
-                            "id": "p2n6q"
+                            "id": "p2n6e"
                           }
                         ],
-                        "id": "p2n6o"
+                        "id": "p2n6c"
                       }
                     ],
-                    "id": "p2n6m"
+                    "id": "p2n6a"
                   },
                   {
                     "kind": "row",
@@ -5461,7 +5230,7 @@
                           }
                         },
                         "children": [],
-                        "id": "p2n6s"
+                        "id": "p2n6g"
                       },
                       {
                         "kind": "column",
@@ -5484,7 +5253,7 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "Refusal"
+                                  "text": "Refused"
                                 }
                               ]
                             },
@@ -5495,7 +5264,7 @@
                                 "lineHeight": 1.3
                               }
                             },
-                            "id": "p2n6u"
+                            "id": "p2n6i"
                           },
                           {
                             "kind": "text",
@@ -5503,7 +5272,7 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "{ \"ok\": false, \"reason\": … }: invalid (nothing is sent), not-started, not-ready, or timeout after 10 seconds."
+                                  "text": "A tool on or inside a form with a password field. Any other declaration inside a repeating node, and one hidden on every layout."
                                 }
                               ]
                             },
@@ -5514,19 +5283,19 @@
                                 "color": "#ADA897"
                               }
                             },
-                            "id": "p2n6v"
+                            "id": "p2n6j"
                           }
                         ],
-                        "id": "p2n6t"
+                        "id": "p2n6h"
                       }
                     ],
-                    "id": "p2n6r"
+                    "id": "p2n6f"
                   }
                 ],
-                "id": "p2n61"
+                "id": "p2n51"
               }
             ],
-            "id": "p2n5v"
+            "id": "p2n4v"
           },
           {
             "kind": "column",
@@ -5585,7 +5354,7 @@
                           "level": "h2",
                           "runs": [
                             {
-                              "text": "A person turns them on."
+                              "text": "What a call gives back."
                             }
                           ]
                         },
@@ -5602,10 +5371,10 @@
                             }
                           }
                         },
-                        "id": "p2n6z"
+                        "id": "p2n6n"
                       }
                     ],
-                    "id": "p2n6y"
+                    "id": "p2n6m"
                   },
                   {
                     "kind": "column",
@@ -5626,7 +5395,7 @@
                           "level": "p",
                           "runs": [
                             {
-                              "text": "Declaring a tool is open to an agent. Turning tools on is the one guarded change."
+                              "text": "The script does what the visitor's press does, so a live request is the one the page declares, made as the visitor."
                             }
                           ]
                         },
@@ -5641,13 +5410,13 @@
                             }
                           }
                         },
-                        "id": "p2n71"
+                        "id": "p2n6p"
                       }
                     ],
-                    "id": "p2n70"
+                    "id": "p2n6o"
                   }
                 ],
-                "id": "p2n6x"
+                "id": "p2n6l"
               },
               {
                 "kind": "column",
@@ -5734,7 +5503,970 @@
                           }
                         },
                         "children": [],
-                        "id": "p2n74"
+                        "id": "p2n6s"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "grow": 1,
+                          "basis": {
+                            "n": 70,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 4
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Click"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 17,
+                                "weight": 700,
+                                "lineHeight": 1.3
+                              }
+                            },
+                            "id": "p2n6u"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "{ \"state\": … }, the new value of the state it changes, or {}. A filter answers with counts: { \"shown\": 5, \"total\": 8 }."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p2n6v"
+                          }
+                        ],
+                        "id": "p2n6t"
+                      }
+                    ],
+                    "id": "p2n6r"
+                  },
+                  {
+                    "kind": "row",
+                    "style": {
+                      "base": {
+                        "gap": 16,
+                        "padding": [
+                          14,
+                          12,
+                          14,
+                          12
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "width": "fill",
+                        "align": "start",
+                        "transition": {
+                          "what": "colour",
+                          "ms": 150,
+                          "ease": "out"
+                        }
+                      },
+                      "phone": {
+                        "direction": "row",
+                        "wrap": true
+                      },
+                      "hover": {
+                        "bg": "#1D1D1C"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "box",
+                        "style": {
+                          "base": {
+                            "width": {
+                              "n": 14,
+                              "unit": "px"
+                            },
+                            "height": {
+                              "n": 2,
+                              "unit": "px"
+                            },
+                            "bg": "#FF9400",
+                            "margin": [
+                              11,
+                              0,
+                              0,
+                              0
+                            ]
+                          }
+                        },
+                        "children": [],
+                        "id": "p2n6x"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "grow": 1,
+                          "basis": {
+                            "n": 70,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 4
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Live form"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 17,
+                                "weight": 700,
+                                "lineHeight": 1.3
+                              }
+                            },
+                            "id": "p2n6z"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Sets the fields, checks validity, calls requestSubmit(). Returns { \"state\": … }: ready, empty or error."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p2n70"
+                          }
+                        ],
+                        "id": "p2n6y"
+                      }
+                    ],
+                    "id": "p2n6w"
+                  },
+                  {
+                    "kind": "row",
+                    "style": {
+                      "base": {
+                        "gap": 16,
+                        "padding": [
+                          14,
+                          12,
+                          14,
+                          12
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "width": "fill",
+                        "align": "start",
+                        "transition": {
+                          "what": "colour",
+                          "ms": 150,
+                          "ease": "out"
+                        }
+                      },
+                      "phone": {
+                        "direction": "row",
+                        "wrap": true
+                      },
+                      "hover": {
+                        "bg": "#1D1D1C"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "box",
+                        "style": {
+                          "base": {
+                            "width": {
+                              "n": 14,
+                              "unit": "px"
+                            },
+                            "height": {
+                              "n": 2,
+                              "unit": "px"
+                            },
+                            "bg": "#FF9400",
+                            "margin": [
+                              11,
+                              0,
+                              0,
+                              0
+                            ]
+                          }
+                        },
+                        "children": [],
+                        "id": "p2n72"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "grow": 1,
+                          "basis": {
+                            "n": 70,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 4
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Static form"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 17,
+                                "weight": 700,
+                                "lineHeight": 1.3
+                              }
+                            },
+                            "id": "p2n74"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "The same, then the page navigates: no result."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p2n75"
+                          }
+                        ],
+                        "id": "p2n73"
+                      }
+                    ],
+                    "id": "p2n71"
+                  },
+                  {
+                    "kind": "row",
+                    "style": {
+                      "base": {
+                        "gap": 16,
+                        "padding": [
+                          14,
+                          12,
+                          14,
+                          12
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "width": "fill",
+                        "align": "start",
+                        "transition": {
+                          "what": "colour",
+                          "ms": 150,
+                          "ease": "out"
+                        }
+                      },
+                      "phone": {
+                        "direction": "row",
+                        "wrap": true
+                      },
+                      "hover": {
+                        "bg": "#1D1D1C"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "box",
+                        "style": {
+                          "base": {
+                            "width": {
+                              "n": 14,
+                              "unit": "px"
+                            },
+                            "height": {
+                              "n": 2,
+                              "unit": "px"
+                            },
+                            "bg": "#FF9400",
+                            "margin": [
+                              11,
+                              0,
+                              0,
+                              0
+                            ]
+                          }
+                        },
+                        "children": [],
+                        "id": "p2n77"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "grow": 1,
+                          "basis": {
+                            "n": 70,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 4
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Form that waits"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 17,
+                                "weight": 700,
+                                "lineHeight": 1.3
+                              }
+                            },
+                            "id": "p2n79"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Sets the fields, leaves the focus where it is and sends nothing. Returns { \"pending\": \"visitor\" }. With returns, the call stays open for up to 5 minutes and brings back what the server said after the visitor's press."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p2n7a"
+                          }
+                        ],
+                        "id": "p2n78"
+                      }
+                    ],
+                    "id": "p2n76"
+                  },
+                  {
+                    "kind": "row",
+                    "style": {
+                      "base": {
+                        "gap": 16,
+                        "padding": [
+                          14,
+                          12,
+                          14,
+                          12
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "width": "fill",
+                        "align": "start",
+                        "transition": {
+                          "what": "colour",
+                          "ms": 150,
+                          "ease": "out"
+                        }
+                      },
+                      "phone": {
+                        "direction": "row",
+                        "wrap": true
+                      },
+                      "hover": {
+                        "bg": "#1D1D1C"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "box",
+                        "style": {
+                          "base": {
+                            "width": {
+                              "n": 14,
+                              "unit": "px"
+                            },
+                            "height": {
+                              "n": 2,
+                              "unit": "px"
+                            },
+                            "bg": "#FF9400",
+                            "margin": [
+                              11,
+                              0,
+                              0,
+                              0
+                            ]
+                          }
+                        },
+                        "children": [],
+                        "id": "p2n7c"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "grow": 1,
+                          "basis": {
+                            "n": 70,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 4
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "While it waits"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 17,
+                                "weight": 700,
+                                "lineHeight": 1.3
+                              }
+                            },
+                            "id": "p2n7e"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Every other tool of the page that acts answers busy, so nothing changes under the visitor's eyes. A site value the form sends must stand in it as text, or the site is refused."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p2n7f"
+                          }
+                        ],
+                        "id": "p2n7d"
+                      }
+                    ],
+                    "id": "p2n7b"
+                  },
+                  {
+                    "kind": "row",
+                    "style": {
+                      "base": {
+                        "gap": 16,
+                        "padding": [
+                          14,
+                          12,
+                          14,
+                          12
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "width": "fill",
+                        "align": "start",
+                        "transition": {
+                          "what": "colour",
+                          "ms": 150,
+                          "ease": "out"
+                        }
+                      },
+                      "phone": {
+                        "direction": "row",
+                        "wrap": true
+                      },
+                      "hover": {
+                        "bg": "#1D1D1C"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "box",
+                        "style": {
+                          "base": {
+                            "width": {
+                              "n": 14,
+                              "unit": "px"
+                            },
+                            "height": {
+                              "n": 2,
+                              "unit": "px"
+                            },
+                            "bg": "#FF9400",
+                            "margin": [
+                              11,
+                              0,
+                              0,
+                              0
+                            ]
+                          }
+                        },
+                        "children": [],
+                        "id": "p2n7h"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "grow": 1,
+                          "basis": {
+                            "n": 70,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 4
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Island act"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 17,
+                                "weight": 700,
+                                "lineHeight": 1.3
+                              }
+                            },
+                            "id": "p2n7j"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Whatever the island replies, copied through JSON."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p2n7k"
+                          }
+                        ],
+                        "id": "p2n7i"
+                      }
+                    ],
+                    "id": "p2n7g"
+                  },
+                  {
+                    "kind": "row",
+                    "style": {
+                      "base": {
+                        "gap": 16,
+                        "padding": [
+                          14,
+                          12,
+                          14,
+                          12
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "width": "fill",
+                        "align": "start",
+                        "transition": {
+                          "what": "colour",
+                          "ms": 150,
+                          "ease": "out"
+                        }
+                      },
+                      "phone": {
+                        "direction": "row",
+                        "wrap": true
+                      },
+                      "hover": {
+                        "bg": "#1D1D1C"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "box",
+                        "style": {
+                          "base": {
+                            "width": {
+                              "n": 14,
+                              "unit": "px"
+                            },
+                            "height": {
+                              "n": 2,
+                              "unit": "px"
+                            },
+                            "bg": "#FF9400",
+                            "margin": [
+                              11,
+                              0,
+                              0,
+                              0
+                            ]
+                          }
+                        },
+                        "children": [],
+                        "id": "p2n7m"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "grow": 1,
+                          "basis": {
+                            "n": 70,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 4
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Refusal"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 17,
+                                "weight": 700,
+                                "lineHeight": 1.3
+                              }
+                            },
+                            "id": "p2n7o"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "{ \"ok\": false, \"reason\": … }: invalid, with the field (nothing is sent, and the form is put back), busy, too-long, not-started, not-ready, or timeout after 10 seconds."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p2n7p"
+                          }
+                        ],
+                        "id": "p2n7n"
+                      }
+                    ],
+                    "id": "p2n7l"
+                  }
+                ],
+                "id": "p2n6q"
+              }
+            ],
+            "id": "p2n6k"
+          },
+          {
+            "kind": "column",
+            "props": {
+              "as": "section"
+            },
+            "style": {
+              "base": {
+                "width": "fill",
+                "padding": [
+                  72,
+                  {
+                    "n": 4,
+                    "unit": "%"
+                  },
+                  72,
+                  {
+                    "n": 4,
+                    "unit": "%"
+                  }
+                ],
+                "borderBottom": {
+                  "width": 1,
+                  "color": "#3F3E39"
+                },
+                "gap": 40
+              }
+            },
+            "children": [
+              {
+                "kind": "row",
+                "style": {
+                  "base": {
+                    "width": "fill",
+                    "align": "stretch",
+                    "gap": 40
+                  },
+                  "phone": {
+                    "direction": "column"
+                  }
+                },
+                "children": [
+                  {
+                    "kind": "column",
+                    "slot": {
+                      "grow": 1,
+                      "basis": {
+                        "n": 50,
+                        "unit": "%"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "h2",
+                          "runs": [
+                            {
+                              "text": "A person turns them on."
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 50,
+                            "weight": 800,
+                            "lineHeight": 1.02,
+                            "letterSpacing": -0.03,
+                            "balance": true,
+                            "fluidSize": {
+                              "min": 32,
+                              "max": 50
+                            }
+                          }
+                        },
+                        "id": "p2n7t"
+                      }
+                    ],
+                    "id": "p2n7s"
+                  },
+                  {
+                    "kind": "column",
+                    "slot": {
+                      "grow": 1,
+                      "basis": {
+                        "n": 50,
+                        "unit": "%"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "slot": {
+                          "align": "start"
+                        },
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "Declaring a tool is open to an agent. Turning tools on is the one guarded change."
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 18,
+                            "lineHeight": 1.5,
+                            "color": "#ADA897",
+                            "maxWidth": {
+                              "n": 560,
+                              "unit": "px"
+                            }
+                          }
+                        },
+                        "id": "p2n7v"
+                      }
+                    ],
+                    "id": "p2n7u"
+                  }
+                ],
+                "id": "p2n7r"
+              },
+              {
+                "kind": "column",
+                "motion": {
+                  "trigger": "enter-view",
+                  "steps": [
+                    {
+                      "target": "children",
+                      "from": {
+                        "opacity": 0,
+                        "yPx": 12
+                      },
+                      "to": {
+                        "opacity": 1,
+                        "yPx": 0
+                      },
+                      "durationMs": 250,
+                      "staggerMs": 30,
+                      "ease": "ease-out"
+                    }
+                  ]
+                },
+                "style": {
+                  "base": {
+                    "width": "fill",
+                    "borderBottom": {
+                      "width": 1,
+                      "color": "#3F3E39"
+                    }
+                  }
+                },
+                "children": [
+                  {
+                    "kind": "row",
+                    "style": {
+                      "base": {
+                        "gap": 16,
+                        "padding": [
+                          14,
+                          12,
+                          14,
+                          12
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "width": "fill",
+                        "align": "start",
+                        "transition": {
+                          "what": "colour",
+                          "ms": 150,
+                          "ease": "out"
+                        }
+                      },
+                      "phone": {
+                        "direction": "row",
+                        "wrap": true
+                      },
+                      "hover": {
+                        "bg": "#1D1D1C"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "box",
+                        "style": {
+                          "base": {
+                            "width": {
+                              "n": 14,
+                              "unit": "px"
+                            },
+                            "height": {
+                              "n": 2,
+                              "unit": "px"
+                            },
+                            "bg": "#FF9400",
+                            "margin": [
+                              11,
+                              0,
+                              0,
+                              0
+                            ]
+                          }
+                        },
+                        "children": [],
+                        "id": "p2n7y"
                       },
                       {
                         "kind": "column",
@@ -5768,7 +6500,7 @@
                                 "lineHeight": 1.3
                               }
                             },
-                            "id": "p2n76"
+                            "id": "p2n80"
                           },
                           {
                             "kind": "text",
@@ -5787,13 +6519,13 @@
                                 "color": "#ADA897"
                               }
                             },
-                            "id": "p2n77"
+                            "id": "p2n81"
                           }
                         ],
-                        "id": "p2n75"
+                        "id": "p2n7z"
                       }
                     ],
-                    "id": "p2n73"
+                    "id": "p2n7x"
                   },
                   {
                     "kind": "row",
@@ -5849,7 +6581,7 @@
                           }
                         },
                         "children": [],
-                        "id": "p2n79"
+                        "id": "p2n83"
                       },
                       {
                         "kind": "column",
@@ -5883,7 +6615,7 @@
                                 "lineHeight": 1.3
                               }
                             },
-                            "id": "p2n7b"
+                            "id": "p2n85"
                           },
                           {
                             "kind": "text",
@@ -5902,13 +6634,13 @@
                                 "color": "#ADA897"
                               }
                             },
-                            "id": "p2n7c"
+                            "id": "p2n86"
                           }
                         ],
-                        "id": "p2n7a"
+                        "id": "p2n84"
                       }
                     ],
-                    "id": "p2n78"
+                    "id": "p2n82"
                   },
                   {
                     "kind": "row",
@@ -5964,7 +6696,7 @@
                           }
                         },
                         "children": [],
-                        "id": "p2n7e"
+                        "id": "p2n88"
                       },
                       {
                         "kind": "column",
@@ -5998,7 +6730,7 @@
                                 "lineHeight": 1.3
                               }
                             },
-                            "id": "p2n7g"
+                            "id": "p2n8a"
                           },
                           {
                             "kind": "text",
@@ -6017,13 +6749,13 @@
                                 "color": "#ADA897"
                               }
                             },
-                            "id": "p2n7h"
+                            "id": "p2n8b"
                           }
                         ],
-                        "id": "p2n7f"
+                        "id": "p2n89"
                       }
                     ],
-                    "id": "p2n7d"
+                    "id": "p2n87"
                   },
                   {
                     "kind": "row",
@@ -6079,7 +6811,7 @@
                           }
                         },
                         "children": [],
-                        "id": "p2n7j"
+                        "id": "p2n8d"
                       },
                       {
                         "kind": "column",
@@ -6113,7 +6845,7 @@
                                 "lineHeight": 1.3
                               }
                             },
-                            "id": "p2n7l"
+                            "id": "p2n8f"
                           },
                           {
                             "kind": "text",
@@ -6132,16 +6864,16 @@
                                 "color": "#ADA897"
                               }
                             },
-                            "id": "p2n7m"
+                            "id": "p2n8g"
                           }
                         ],
-                        "id": "p2n7k"
+                        "id": "p2n8e"
                       }
                     ],
-                    "id": "p2n7i"
+                    "id": "p2n8c"
                   }
                 ],
-                "id": "p2n72"
+                "id": "p2n7w"
               },
               {
                 "kind": "column",
@@ -6180,7 +6912,7 @@
                         "color": "#FF9400"
                       }
                     },
-                    "id": "p2n7o"
+                    "id": "p2n8i"
                   },
                   {
                     "kind": "text",
@@ -6198,10 +6930,10 @@
                         "lineHeight": 1.5
                       }
                     },
-                    "id": "p2n7p"
+                    "id": "p2n8j"
                   }
                 ],
-                "id": "p2n7n"
+                "id": "p2n8h"
               },
               {
                 "kind": "row",
@@ -6242,7 +6974,7 @@
                         "bg": "#FFF9DF"
                       }
                     },
-                    "id": "p2n7r"
+                    "id": "p2n8l"
                   },
                   {
                     "kind": "text",
@@ -6265,7 +6997,7 @@
                         "size": 15
                       }
                     },
-                    "id": "p2n7s"
+                    "id": "p2n8m"
                   },
                   {
                     "kind": "text",
@@ -6288,13 +7020,13 @@
                         "size": 15
                       }
                     },
-                    "id": "p2n7t"
+                    "id": "p2n8n"
                   }
                 ],
-                "id": "p2n7q"
+                "id": "p2n8k"
               }
             ],
-            "id": "p2n6w"
+            "id": "p2n7q"
           },
           {
             "kind": "column",
@@ -6342,7 +7074,7 @@
                     "letterSpacing": 0.04
                   }
                 },
-                "id": "p2n7v"
+                "id": "p2n8p"
               },
               {
                 "kind": "row",
@@ -6357,6 +7089,41 @@
                   }
                 },
                 "children": [
+                  {
+                    "kind": "button",
+                    "props": {
+                      "label": "Get started",
+                      "link": {
+                        "page": "/start"
+                      }
+                    },
+                    "style": {
+                      "base": {
+                        "bg": "#262626",
+                        "color": "#FFF9DF",
+                        "radius": 0,
+                        "padding": [
+                          13,
+                          22,
+                          13,
+                          22
+                        ],
+                        "weight": 600,
+                        "size": 16,
+                        "border": {
+                          "width": 1,
+                          "color": "#77746A"
+                        }
+                      },
+                      "hover": {
+                        "border": {
+                          "width": 1,
+                          "color": "#FF9400"
+                        }
+                      }
+                    },
+                    "id": "p2n8r"
+                  },
                   {
                     "kind": "button",
                     "props": {
@@ -6390,7 +7157,7 @@
                         }
                       }
                     },
-                    "id": "p2n7x"
+                    "id": "p2n8s"
                   },
                   {
                     "kind": "button",
@@ -6425,7 +7192,7 @@
                         }
                       }
                     },
-                    "id": "p2n7y"
+                    "id": "p2n8t"
                   },
                   {
                     "kind": "button",
@@ -6460,7 +7227,7 @@
                         }
                       }
                     },
-                    "id": "p2n7z"
+                    "id": "p2n8u"
                   },
                   {
                     "kind": "button",
@@ -6495,7 +7262,7 @@
                         }
                       }
                     },
-                    "id": "p2n80"
+                    "id": "p2n8v"
                   },
                   {
                     "kind": "button",
@@ -6530,7 +7297,7 @@
                         }
                       }
                     },
-                    "id": "p2n81"
+                    "id": "p2n8w"
                   },
                   {
                     "kind": "button",
@@ -6565,7 +7332,7 @@
                         }
                       }
                     },
-                    "id": "p2n82"
+                    "id": "p2n8x"
                   },
                   {
                     "kind": "button",
@@ -6600,7 +7367,7 @@
                         }
                       }
                     },
-                    "id": "p2n83"
+                    "id": "p2n8y"
                   },
                   {
                     "kind": "button",
@@ -6635,13 +7402,13 @@
                         }
                       }
                     },
-                    "id": "p2n84"
+                    "id": "p2n8z"
                   }
                 ],
-                "id": "p2n7w"
+                "id": "p2n8q"
               }
             ],
-            "id": "p2n7u"
+            "id": "p2n8o"
           }
         ],
         "id": "p2n1"

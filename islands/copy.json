@@ -1,0 +1,10 @@
+{
+  "budget": 900,
+  "size": { "h": 48 },
+  "load": "idle",
+  "settings": [
+    { "key": "label", "label": "Button label", "type": "text" },
+    { "key": "text", "label": "Text to copy", "type": "textarea" }
+  ],
+  "guide": "A button that copies its text setting to the clipboard."
+}

@@ -19,7 +19,7 @@ npm run build    # generates the pages, then writes the site to dist/
 | --- | --- |
 | `npm run gen` | Writes `site.json` and `pages/*.json` from `scripts/`. |
 | `npm run dev` | `gen`, then `culm dev`. |
-| `npm run build` | `gen`, then `culm build` into `dist/`. |
+| `npm run build` | `gen`, then `culm build` into `dist/`, then `scripts/seo.mjs`. |
 | `npm run check` | `culm check`: validates and measures every page in Chrome. |
 
 ## Where things live
@@ -27,17 +27,19 @@ npm run build    # generates the pages, then writes the site to dist/
 | Path | What it holds |
 | --- | --- |
 | `scripts/marketing.mjs` | The header, the footer, the home page (`/`) and the comparison page (`/compare`). |
-| `scripts/features.mjs` | One page per large feature: `/agents`, `/webmcp`, `/generative-ui`, `/reading`, `/motion`, `/trust`, and `FACTS`, every feature as concrete facts by area (a big value and a short label each), shown as tabs on the home page. |
+| `scripts/features.mjs` | `/start` (the agent prompt, `AGENT_PROMPT`, also written into `llms.txt`), and one page per large feature: `/agents`, `/webmcp`, `/generative-ui`, `/reading`, `/motion`, `/trust`, and `FACTS`, every feature as concrete facts by area (a big value and a short label each), shown as tabs on the home page. |
 | `scripts/flows.mjs` | The five data flows (authoring, WebMCP, generative UI, reading, hosting the MCP server), as data for `flow()`: each step names its actor and the payload that travels (a declaration, a call, a JSON line, a result). |
+| `scripts/seo.mjs` | After `culm build`: writes `robots.txt`, copies the phone icon to the site root and puts the agent prompt in `llms.txt`. Descriptions, share cards, structured data, `sitemap.xml` and `llms-full.txt` are Culm's own, from the page fields that `scripts/build-site.mjs` writes: a new page needs a line in its `DESCRIPTION` map. |
 | `scripts/check-script-bytes.mjs` | After a build, checks the inline-script bytes the pages state (`SCRIPT_BYTES` in `lib.mjs`) against `dist/`. Run it after any motion change and update `SCRIPT_BYTES` if it fails. |
 | `scripts/build-site.mjs` | `site.json`: look, fonts, page order and the page list. |
 | `scripts/lib.mjs` | The helpers that write Culm nodes as data, the shared text styles (`T`), `flow()` (a data flow as one numbered spine, with actor chips and payloads), and `bars()` / `multiples()` (paired bars on one scale, as small multiples). |
 | `scripts/css-budget.mjs` | Prints each page's CSS, HTML, element count and depth against Culm's ceilings. |
 | `pages/`, `site.json` | Generated. Edit the scripts, then run `npm run gen`. |
-| `assets/`, `fonts/` | Images and the one web font. |
+| `islands/copy.js`, `islands/copy.json` | The copy button on `/start`: an in-page island that puts the prompt on the clipboard. With scripts off, a link to `llms.txt` stays. |
+| `assets/`, `fonts/` | Images and the one web font. `og.png` (1200×630) and `apple-touch-icon.png` are copied from the brand kit. |
 | `.github/actions/culm` | The action that installs Culm, builds the site and uploads it for GitHub Pages. |
 
-Culm's CSS ceiling is 16,000 bytes a page by default. This site sets `"limits": { "css": 21350 }` in `culm.json` for the home page alone (about 21,320 bytes with the `@font-face` rule, since core added a `100dvh` fallback to every page): it carries two tab panels, and each tab button has its own class because its selected style is its own `when` rule. Every other page stays under 16,000. The setting is on the core repository's main branch, committed locally and not pushed yet when this was written; CI builds Culm from that branch. Nodes with the same style share a class, so every page draws from the same few style objects in `lib.mjs` (`T`, `spec`, `bars`, `bounds`, `flow`); bar widths round to steps of 4% for the same reason. Run `node scripts/css-budget.mjs` after a change. Prefer reusing a style over raising the ceiling: a larger ceiling means more blocking CSS and a slower first paint.
+Culm's CSS ceiling is 40,000 bytes a page by default. Every page of this site stays under 16,000 (`node scripts/css-budget.mjs`).
 
 The diagrams are built from nodes, not from a `shape` diagram, so their step names and payloads are real text: they read top to bottom at every width and appear in each page's Markdown twin. In the diagrams the actor is "an agent such as Claude Opus"; every page that has one says once that Culm calls no model and that the flows are exercised by tests with scripted callers, not measured with Claude Opus.
 
@@ -45,7 +47,7 @@ The front page holds no flow: it is the hero with three pillar doors, the three 
 
 Lists of terms use one helper, `spec`/`specs` in `lib.mjs`: one item per row with an amber tick, the term as a bold title, its meaning under it in the muted colour, optional class words as outlined badges, hairlines between items, a hover tint and a quick rise on entering view (`specs(rows, true)` leaves the rise out, as `/motion` does to keep to native CSS motion). The numbered flows live on `/agents`, `/webmcp`, `/generative-ui` and `/reading`.
 
-Motion is Culm's own `motion` field, nothing else. On the home page: the headline's words rise from a mask on load, each pillar heading does the same on entering view, the headline figures rise in turn, and the comparison panel plays when its tab is chosen (a motion whose trigger is the tab state, `{ state: 'bench', is: <tab> }`: the two sides rise and the four bars slide in from their clipped tracks). Buttons have a hover layer. On the pillar pages each flow's steps rise in order, and the generative UI bars slide in; the `/motion` diagram drifts on a native CSS scroll timeline. Every page reads with JavaScript off and with reduced motion on: the compiler writes no hidden start state into the CSS (the host sets it, and only under `prefers-reduced-motion: no-preference`; native timelines sit inside `@supports (animation-timeline: view())` and the same query). Keep `ease: 'ease-out'` or few nodes for CSS-compiled motions: each one writes its own keyframes, and `expo-out` writes a long `linear()` curve.
+Motion is Culm's own `motion` field, nothing else. On the home page: the headline rises on load, each pillar heading's words rise from a mask on entering view, the headline figures rise in turn, and the comparison panel plays when its tab is chosen (a motion whose trigger is the tab state, `{ state: 'bench', is: <tab> }`: the two sides rise and the four bars slide in from their clipped tracks). Buttons have a hover layer. On the pillar pages each flow's steps rise in order, and the generative UI bars slide in; the `/motion` diagram drifts on a native CSS scroll timeline. Every page reads with JavaScript off and with reduced motion on: the compiler writes no hidden start state into the CSS (the host sets it, and only under `prefers-reduced-motion: no-preference`; native timelines sit inside `@supports (animation-timeline: view())` and the same query). Keep `ease: 'ease-out'` or few nodes for CSS-compiled motions: each one writes its own keyframes, and `expo-out` writes a long `linear()` curve.
 
 ## What the site may say
 

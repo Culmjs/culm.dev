@@ -1,8 +1,45 @@
 {
   "$schema": "../culm.schema.json",
   "id": "motion",
-  "title": "Motion, GPU and graphics · Culm",
+  "title": "Motion, GPU and graphics",
   "slug": "/motion",
+  "description": "Motion is a checked field on the node: entrances, scroll tracks, pins, split text and pointer effects. CSS-only effects ship no timeline script.",
+  "image": "og.png",
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://culm.dev/motion",
+        "url": "https://culm.dev/motion",
+        "name": "Motion, GPU and graphics · Culm",
+        "description": "Motion is a checked field on the node: entrances, scroll tracks, pins, split text and pointer effects. CSS-only effects ship no timeline script.",
+        "isPartOf": {
+          "@id": "https://culm.dev/#website"
+        },
+        "about": {
+          "@id": "https://culm.dev/#code"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Culm",
+            "item": "https://culm.dev/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Motion, GPU and graphics",
+            "item": "https://culm.dev/motion"
+          }
+        ]
+      }
+    ]
+  },
   "on": true,
   "inMenu": false,
   "inFooter": false,
@@ -485,7 +522,7 @@
                       "level": "p",
                       "runs": [
                         {
-                          "text": "Raw bytes · a view() opacity scroll"
+                          "text": "Raw bytes, as recorded · a view() opacity scroll"
                         }
                       ]
                     },
@@ -545,7 +582,7 @@
                       "level": "p",
                       "runs": [
                         {
-                          "text": "On the masked-letter scene, the phone sweep script took 20.62 ms in Culm against 6.34 ms in GSAP. Every row, including that one, is on the comparison page."
+                          "text": "On the masked-letter scene, the phone sweep script took 20.62 ms in Culm against 6.34 ms in GSAP. The records are from before 0.0.1-beta.11, which leaves the 304 bytes out too. Every row, including that one, is on the comparison page."
                         }
                       ]
                     },
@@ -728,7 +765,7 @@
                           "level": "p",
                           "runs": [
                             {
-                              "text": "A motion is a trigger and either a registered effect or checked steps with matching from and to values."
+                              "text": "A motion is a trigger and either a registered effect or checked steps with matching from and to values. A node takes up to four, each with its own trigger."
                             }
                           ]
                         },
@@ -859,7 +896,7 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "load, enter-view, hover, press, scroll and pointer-x."
+                                  "text": "load, enter-view, hover, press, scroll, pointer-x, and a state that gets a value."
                                 }
                               ]
                             },
@@ -974,7 +1011,7 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "The node, its children, or its text split into lines, words or letters, with an optional mask. A stroked path can draw."
+                                  "text": "The node, its children, or its text split into lines, words or letters, with an optional mask. A stroked path can draw, and a block can travel along it."
                                 }
                               ]
                             },
@@ -1070,7 +1107,7 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "Pins"
+                                  "text": "Frames"
                                 }
                               ]
                             },
@@ -1089,7 +1126,7 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "A scroll track can pin a container for up to 4,000 px and seek in either direction."
+                                  "text": "Opacity, place, scale, rotation, colour and background, and a clip from any side for a wipe."
                                 }
                               ]
                             },
@@ -1185,7 +1222,7 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "Tiers"
+                                  "text": "Pins"
                                 }
                               ]
                             },
@@ -1204,7 +1241,7 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "Native CSS where the browser can do it; a small host script, held to its byte ceiling, where it cannot."
+                                  "text": "A scroll track can pin a container for up to 4,000 px and seek in either direction."
                                 }
                               ]
                             },
@@ -1300,7 +1337,7 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "Fallbacks"
+                                  "text": "Tiers"
                                 }
                               ]
                             },
@@ -1319,7 +1356,7 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "A page is built to read with JavaScript off and with reduced motion on. The trial gate checked both."
+                                  "text": "Native CSS where the browser can do it; a small host script, held to its byte ceiling, where it cannot."
                                 }
                               ]
                             },
@@ -1337,6 +1374,121 @@
                       }
                     ],
                     "id": "p5n1m"
+                  },
+                  {
+                    "kind": "row",
+                    "style": {
+                      "base": {
+                        "gap": 16,
+                        "padding": [
+                          14,
+                          12,
+                          14,
+                          12
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "width": "fill",
+                        "align": "start",
+                        "transition": {
+                          "what": "colour",
+                          "ms": 150,
+                          "ease": "out"
+                        }
+                      },
+                      "phone": {
+                        "direction": "row",
+                        "wrap": true
+                      },
+                      "hover": {
+                        "bg": "#1D1D1C"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "box",
+                        "style": {
+                          "base": {
+                            "width": {
+                              "n": 14,
+                              "unit": "px"
+                            },
+                            "height": {
+                              "n": 2,
+                              "unit": "px"
+                            },
+                            "bg": "#FF9400",
+                            "margin": [
+                              11,
+                              0,
+                              0,
+                              0
+                            ]
+                          }
+                        },
+                        "children": [],
+                        "id": "p5n1s"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "grow": 1,
+                          "basis": {
+                            "n": 70,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 4
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Fallbacks"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 17,
+                                "weight": 700,
+                                "lineHeight": 1.3
+                              }
+                            },
+                            "id": "p5n1u"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "A page is built to read with JavaScript off and with reduced motion on. The trial gate checked both."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p5n1v"
+                          }
+                        ],
+                        "id": "p5n1t"
+                      }
+                    ],
+                    "id": "p5n1r"
                   }
                 ],
                 "id": "p5n11"
@@ -1418,10 +1570,10 @@
                             }
                           }
                         },
-                        "id": "p5n1u"
+                        "id": "p5n1z"
                       }
                     ],
-                    "id": "p5n1t"
+                    "id": "p5n1y"
                   },
                   {
                     "kind": "column",
@@ -1457,13 +1609,13 @@
                             }
                           }
                         },
-                        "id": "p5n1w"
+                        "id": "p5n21"
                       }
                     ],
-                    "id": "p5n1v"
+                    "id": "p5n20"
                   }
                 ],
-                "id": "p5n1s"
+                "id": "p5n1x"
               },
               {
                 "kind": "column",
@@ -1477,121 +1629,6 @@
                   }
                 },
                 "children": [
-                  {
-                    "kind": "row",
-                    "style": {
-                      "base": {
-                        "gap": 16,
-                        "padding": [
-                          14,
-                          12,
-                          14,
-                          12
-                        ],
-                        "borderTop": {
-                          "width": 1,
-                          "color": "#3F3E39"
-                        },
-                        "width": "fill",
-                        "align": "start",
-                        "transition": {
-                          "what": "colour",
-                          "ms": 150,
-                          "ease": "out"
-                        }
-                      },
-                      "phone": {
-                        "direction": "row",
-                        "wrap": true
-                      },
-                      "hover": {
-                        "bg": "#1D1D1C"
-                      }
-                    },
-                    "children": [
-                      {
-                        "kind": "box",
-                        "style": {
-                          "base": {
-                            "width": {
-                              "n": 14,
-                              "unit": "px"
-                            },
-                            "height": {
-                              "n": 2,
-                              "unit": "px"
-                            },
-                            "bg": "#FF9400",
-                            "margin": [
-                              11,
-                              0,
-                              0,
-                              0
-                            ]
-                          }
-                        },
-                        "children": [],
-                        "id": "p5n1z"
-                      },
-                      {
-                        "kind": "column",
-                        "slot": {
-                          "grow": 1,
-                          "basis": {
-                            "n": 70,
-                            "unit": "%"
-                          }
-                        },
-                        "style": {
-                          "base": {
-                            "gap": 4
-                          }
-                        },
-                        "children": [
-                          {
-                            "kind": "text",
-                            "props": {
-                              "level": "p",
-                              "runs": [
-                                {
-                                  "text": "Opt in"
-                                }
-                              ]
-                            },
-                            "style": {
-                              "base": {
-                                "size": 17,
-                                "weight": 700,
-                                "lineHeight": 1.3
-                              }
-                            },
-                            "id": "p5n21"
-                          },
-                          {
-                            "kind": "text",
-                            "props": {
-                              "level": "p",
-                              "runs": [
-                                {
-                                  "text": "\"features\": { \"gpu\": true } in culm.json. A site without it keeps identical HTML, scripts and build identity."
-                                }
-                              ]
-                            },
-                            "style": {
-                              "base": {
-                                "size": 15,
-                                "lineHeight": 1.5,
-                                "color": "#ADA897"
-                              }
-                            },
-                            "id": "p5n22"
-                          }
-                        ],
-                        "id": "p5n20"
-                      }
-                    ],
-                    "id": "p5n1y"
-                  },
                   {
                     "kind": "row",
                     "style": {
@@ -1669,7 +1706,7 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "Custom GLSL"
+                                  "text": "Opt in"
                                 }
                               ]
                             },
@@ -1688,7 +1725,7 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "A static checker: read-only inputs, 4,096 bytes of source, 64 loop passes, 16 texture reads and an operation budget per pixel."
+                                  "text": "\"features\": { \"gpu\": true } in culm.json. A site without it keeps identical HTML, scripts and build identity."
                                 }
                               ]
                             },
@@ -1784,7 +1821,7 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "WebAssembly"
+                                  "text": "Its own canvas"
                                 }
                               ]
                             },
@@ -1803,7 +1840,7 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "One fixed page of memory and no imports, at most 512 bytes. A failing region falls back to its poster while the others paint."
+                                  "text": "A shader draws inside its region, so it scrolls with the page and takes a border, round corners and blocks that lie over it."
                                 }
                               ]
                             },
@@ -1899,7 +1936,7 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "Policy"
+                                  "text": "Custom GLSL"
                                 }
                               ]
                             },
@@ -1918,7 +1955,7 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "'wasm-unsafe-eval' only on a page that runs a WebAssembly region. The GPU host loads lazily and is skipped under reduced motion or Save-Data."
+                                  "text": "A static checker: read-only inputs, 4,096 bytes of source, 64 loop passes, 16 texture reads and an operation budget per pixel."
                                 }
                               ]
                             },
@@ -2014,7 +2051,7 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "Flash limits"
+                                  "text": "WebAssembly"
                                 }
                               ]
                             },
@@ -2033,7 +2070,7 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "A last-pass limiter bounds how fast light can change, and slow frames lower the scale."
+                                  "text": "One fixed page of memory and no imports, at most 512 bytes. A failing region falls back to its poster while the others paint."
                                 }
                               ]
                             },
@@ -2051,9 +2088,239 @@
                       }
                     ],
                     "id": "p5n2i"
+                  },
+                  {
+                    "kind": "row",
+                    "style": {
+                      "base": {
+                        "gap": 16,
+                        "padding": [
+                          14,
+                          12,
+                          14,
+                          12
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "width": "fill",
+                        "align": "start",
+                        "transition": {
+                          "what": "colour",
+                          "ms": 150,
+                          "ease": "out"
+                        }
+                      },
+                      "phone": {
+                        "direction": "row",
+                        "wrap": true
+                      },
+                      "hover": {
+                        "bg": "#1D1D1C"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "box",
+                        "style": {
+                          "base": {
+                            "width": {
+                              "n": 14,
+                              "unit": "px"
+                            },
+                            "height": {
+                              "n": 2,
+                              "unit": "px"
+                            },
+                            "bg": "#FF9400",
+                            "margin": [
+                              11,
+                              0,
+                              0,
+                              0
+                            ]
+                          }
+                        },
+                        "children": [],
+                        "id": "p5n2o"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "grow": 1,
+                          "basis": {
+                            "n": 70,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 4
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Policy"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 17,
+                                "weight": 700,
+                                "lineHeight": 1.3
+                              }
+                            },
+                            "id": "p5n2q"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "'wasm-unsafe-eval' only on a page that runs a WebAssembly region. The GPU host loads lazily and is skipped under reduced motion or Save-Data."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p5n2r"
+                          }
+                        ],
+                        "id": "p5n2p"
+                      }
+                    ],
+                    "id": "p5n2n"
+                  },
+                  {
+                    "kind": "row",
+                    "style": {
+                      "base": {
+                        "gap": 16,
+                        "padding": [
+                          14,
+                          12,
+                          14,
+                          12
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "width": "fill",
+                        "align": "start",
+                        "transition": {
+                          "what": "colour",
+                          "ms": 150,
+                          "ease": "out"
+                        }
+                      },
+                      "phone": {
+                        "direction": "row",
+                        "wrap": true
+                      },
+                      "hover": {
+                        "bg": "#1D1D1C"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "box",
+                        "style": {
+                          "base": {
+                            "width": {
+                              "n": 14,
+                              "unit": "px"
+                            },
+                            "height": {
+                              "n": 2,
+                              "unit": "px"
+                            },
+                            "bg": "#FF9400",
+                            "margin": [
+                              11,
+                              0,
+                              0,
+                              0
+                            ]
+                          }
+                        },
+                        "children": [],
+                        "id": "p5n2t"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "grow": 1,
+                          "basis": {
+                            "n": 70,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 4
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Flash limits"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 17,
+                                "weight": 700,
+                                "lineHeight": 1.3
+                              }
+                            },
+                            "id": "p5n2v"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "A last-pass limiter bounds how fast light can change, and slow frames lower the scale."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p5n2w"
+                          }
+                        ],
+                        "id": "p5n2u"
+                      }
+                    ],
+                    "id": "p5n2s"
                   }
                 ],
-                "id": "p5n1x"
+                "id": "p5n22"
               },
               {
                 "kind": "row",
@@ -2094,13 +2361,13 @@
                         "bg": "#FFF9DF"
                       }
                     },
-                    "id": "p5n2o"
+                    "id": "p5n2y"
                   }
                 ],
-                "id": "p5n2n"
+                "id": "p5n2x"
               }
             ],
-            "id": "p5n1r"
+            "id": "p5n1w"
           },
           {
             "kind": "column",
@@ -2176,10 +2443,10 @@
                             }
                           }
                         },
-                        "id": "p5n2s"
+                        "id": "p5n32"
                       }
                     ],
-                    "id": "p5n2r"
+                    "id": "p5n31"
                   },
                   {
                     "kind": "column",
@@ -2215,13 +2482,13 @@
                             }
                           }
                         },
-                        "id": "p5n2u"
+                        "id": "p5n34"
                       }
                     ],
-                    "id": "p5n2t"
+                    "id": "p5n33"
                   }
                 ],
-                "id": "p5n2q"
+                "id": "p5n30"
               },
               {
                 "kind": "text",
@@ -2229,7 +2496,7 @@
                   "level": "p",
                   "runs": [
                     {
-                      "text": "Native CSS first: the diagram drifts as you scroll on a CSS view() timeline, with no motion script. This page ships 304 bytes of inline script in this build, Culm's base script alone. With reduced motion on, or in a browser without scroll timelines, it stands still."
+                      "text": "Native CSS first: the diagram drifts as you scroll on a CSS view() timeline, with no motion script. Culm writes 0 bytes of inline script on this page; the one script it loads asks about cookies. With reduced motion on, or in a browser without scroll timelines, it stands still."
                     }
                   ]
                 },
@@ -2239,7 +2506,7 @@
                     "color": "#ADA897"
                   }
                 },
-                "id": "p5n2v"
+                "id": "p5n35"
               },
               {
                 "kind": "shape",
@@ -2315,7 +2582,7 @@
                     }
                   ]
                 },
-                "id": "p5n2w"
+                "id": "p5n36"
               },
               {
                 "kind": "column",
@@ -2383,7 +2650,7 @@
                           }
                         },
                         "children": [],
-                        "id": "p5n2z"
+                        "id": "p5n39"
                       },
                       {
                         "kind": "column",
@@ -2417,7 +2684,7 @@
                                 "lineHeight": 1.3
                               }
                             },
-                            "id": "p5n31"
+                            "id": "p5n3b"
                           },
                           {
                             "kind": "text",
@@ -2436,13 +2703,13 @@
                                 "color": "#ADA897"
                               }
                             },
-                            "id": "p5n32"
+                            "id": "p5n3c"
                           }
                         ],
-                        "id": "p5n30"
+                        "id": "p5n3a"
                       }
                     ],
-                    "id": "p5n2y"
+                    "id": "p5n38"
                   },
                   {
                     "kind": "row",
@@ -2498,7 +2765,122 @@
                           }
                         },
                         "children": [],
-                        "id": "p5n34"
+                        "id": "p5n3e"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "grow": 1,
+                          "basis": {
+                            "n": 70,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 4
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Charts"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 17,
+                                "weight": 700,
+                                "lineHeight": 1.3
+                              }
+                            },
+                            "id": "p5n3g"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Round steps on the axis, numbers and money written as the page's language writes them, and a drawing of its own for the phone."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p5n3h"
+                          }
+                        ],
+                        "id": "p5n3f"
+                      }
+                    ],
+                    "id": "p5n3d"
+                  },
+                  {
+                    "kind": "row",
+                    "style": {
+                      "base": {
+                        "gap": 16,
+                        "padding": [
+                          14,
+                          12,
+                          14,
+                          12
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "width": "fill",
+                        "align": "start",
+                        "transition": {
+                          "what": "colour",
+                          "ms": 150,
+                          "ease": "out"
+                        }
+                      },
+                      "phone": {
+                        "direction": "row",
+                        "wrap": true
+                      },
+                      "hover": {
+                        "bg": "#1D1D1C"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "box",
+                        "style": {
+                          "base": {
+                            "width": {
+                              "n": 14,
+                              "unit": "px"
+                            },
+                            "height": {
+                              "n": 2,
+                              "unit": "px"
+                            },
+                            "bg": "#FF9400",
+                            "margin": [
+                              11,
+                              0,
+                              0,
+                              0
+                            ]
+                          }
+                        },
+                        "children": [],
+                        "id": "p5n3j"
                       },
                       {
                         "kind": "column",
@@ -2532,7 +2914,7 @@
                                 "lineHeight": 1.3
                               }
                             },
-                            "id": "p5n36"
+                            "id": "p5n3l"
                           },
                           {
                             "kind": "text",
@@ -2551,19 +2933,19 @@
                                 "color": "#ADA897"
                               }
                             },
-                            "id": "p5n37"
+                            "id": "p5n3m"
                           }
                         ],
-                        "id": "p5n35"
+                        "id": "p5n3k"
                       }
                     ],
-                    "id": "p5n33"
+                    "id": "p5n3i"
                   }
                 ],
-                "id": "p5n2x"
+                "id": "p5n37"
               }
             ],
-            "id": "p5n2p"
+            "id": "p5n2z"
           },
           {
             "kind": "column",
@@ -2611,7 +2993,7 @@
                     "letterSpacing": 0.04
                   }
                 },
-                "id": "p5n39"
+                "id": "p5n3o"
               },
               {
                 "kind": "row",
@@ -2626,6 +3008,41 @@
                   }
                 },
                 "children": [
+                  {
+                    "kind": "button",
+                    "props": {
+                      "label": "Get started",
+                      "link": {
+                        "page": "/start"
+                      }
+                    },
+                    "style": {
+                      "base": {
+                        "bg": "#262626",
+                        "color": "#FFF9DF",
+                        "radius": 0,
+                        "padding": [
+                          13,
+                          22,
+                          13,
+                          22
+                        ],
+                        "weight": 600,
+                        "size": 16,
+                        "border": {
+                          "width": 1,
+                          "color": "#77746A"
+                        }
+                      },
+                      "hover": {
+                        "border": {
+                          "width": 1,
+                          "color": "#FF9400"
+                        }
+                      }
+                    },
+                    "id": "p5n3q"
+                  },
                   {
                     "kind": "button",
                     "props": {
@@ -2659,7 +3076,7 @@
                         }
                       }
                     },
-                    "id": "p5n3b"
+                    "id": "p5n3r"
                   },
                   {
                     "kind": "button",
@@ -2694,7 +3111,7 @@
                         }
                       }
                     },
-                    "id": "p5n3c"
+                    "id": "p5n3s"
                   },
                   {
                     "kind": "button",
@@ -2729,7 +3146,7 @@
                         }
                       }
                     },
-                    "id": "p5n3d"
+                    "id": "p5n3t"
                   },
                   {
                     "kind": "button",
@@ -2764,7 +3181,7 @@
                         }
                       }
                     },
-                    "id": "p5n3e"
+                    "id": "p5n3u"
                   },
                   {
                     "kind": "button",
@@ -2799,7 +3216,7 @@
                         }
                       }
                     },
-                    "id": "p5n3f"
+                    "id": "p5n3v"
                   },
                   {
                     "kind": "button",
@@ -2834,7 +3251,7 @@
                         }
                       }
                     },
-                    "id": "p5n3g"
+                    "id": "p5n3w"
                   },
                   {
                     "kind": "button",
@@ -2869,7 +3286,7 @@
                         }
                       }
                     },
-                    "id": "p5n3h"
+                    "id": "p5n3x"
                   },
                   {
                     "kind": "button",
@@ -2904,13 +3321,13 @@
                         }
                       }
                     },
-                    "id": "p5n3i"
+                    "id": "p5n3y"
                   }
                 ],
-                "id": "p5n3a"
+                "id": "p5n3p"
               }
             ],
-            "id": "p5n38"
+            "id": "p5n3n"
           }
         ],
         "id": "p5n1"

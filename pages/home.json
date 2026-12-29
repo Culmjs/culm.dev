@@ -1,8 +1,52 @@
 {
   "$schema": "../culm.schema.json",
   "id": "home",
-  "title": "Culm · The modern JS framework for the AI era",
+  "title": "The modern JS framework for the AI era",
   "slug": "/",
+  "description": "Open-source JavaScript framework for websites an agent builds. Your agent edits one JSON document; Culm checks every change and compiles static HTML and CSS.",
+  "image": "og.png",
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://culm.dev/#org",
+        "name": "Culm",
+        "url": "https://culm.dev/",
+        "logo": "https://culm.dev/assets/apple-touch-icon.png",
+        "sameAs": [
+          "https://github.com/Culmjs/core",
+          "https://www.npmjs.com/package/@culmjs/core"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://culm.dev/#website",
+        "name": "Culm",
+        "url": "https://culm.dev/",
+        "publisher": {
+          "@id": "https://culm.dev/#org"
+        }
+      },
+      {
+        "@type": "SoftwareSourceCode",
+        "@id": "https://culm.dev/#code",
+        "name": "Culm",
+        "description": "Open-source JavaScript framework for websites an agent builds. Your agent edits one JSON document; Culm checks every change and compiles static HTML and CSS.",
+        "url": "https://culm.dev/",
+        "codeRepository": "https://github.com/Culmjs/core",
+        "programmingLanguage": [
+          "TypeScript",
+          "JavaScript"
+        ],
+        "runtimePlatform": "Node.js 22.18 or later",
+        "license": "https://opensource.org/licenses/MIT",
+        "author": {
+          "@id": "https://culm.dev/#org"
+        }
+      }
+    ]
+  },
   "on": true,
   "inMenu": false,
   "inFooter": false,
@@ -109,17 +153,17 @@
                   "trigger": "load",
                   "steps": [
                     {
-                      "target": "words",
+                      "target": "self",
                       "from": {
-                        "yPx": 80
+                        "yPx": 48,
+                        "opacity": 0
                       },
                       "to": {
-                        "yPx": 0
+                        "yPx": 0,
+                        "opacity": 1
                       },
                       "durationMs": 350,
-                      "staggerMs": 20,
-                      "ease": "ease-out",
-                      "mask": true
+                      "ease": "ease-out"
                     }
                   ]
                 },
@@ -346,7 +390,7 @@
                                 "props": {
                                   "label": "Get started",
                                   "link": {
-                                    "url": "https://docs.culm.dev"
+                                    "page": "/start"
                                   }
                                 },
                                 "style": {
@@ -1024,7 +1068,7 @@
               "level": "p",
               "runs": [
                 {
-                  "text": "Moving on this page: the headline, the three doors, the pillar headings, the figures and both tab panels, each a motion field on its node; choosing a tab plays its panel, and no single animation runs longer than 350 ms. The page's inline script, motion host included, is 9,198 bytes in this build. With JavaScript off or reduced motion on, nothing moves and everything is in place."
+                  "text": "Moving on this page: the headline, the three doors, the pillar headings, the figures and both tab panels, each a motion field on its node; choosing a tab plays its panel, and no single animation runs longer than 350 ms. The page's inline script, motion host included, is 12,363 bytes in this build. With JavaScript off or reduced motion on, nothing moves and everything is in place."
                 }
               ]
             },
@@ -1135,7 +1179,6 @@
                     "weight": 800,
                     "lineHeight": 0.92,
                     "letterSpacing": -0.045,
-                    "balance": true,
                     "fluidSize": {
                       "min": 44,
                       "max": 112
@@ -6095,7 +6138,6 @@
                     "weight": 800,
                     "lineHeight": 0.92,
                     "letterSpacing": -0.045,
-                    "balance": true,
                     "fluidSize": {
                       "min": 44,
                       "max": 112
@@ -6235,7 +6277,7 @@
                           "level": "p",
                           "runs": [
                             {
-                              "text": "tool classes: read, send and page. A form, a live load, a click or an island act can be one"
+                              "text": "tool classes: read, send and page. A form, a live load, a click, a link or an island act can be one"
                             }
                           ]
                         },
@@ -6347,7 +6389,7 @@
                           "level": "p",
                           "runs": [
                             {
-                              "text": "only, launched with the WebMCP testing flag (HeadlessChrome 156). Safari and Firefox not run"
+                              "text": "only, launched with the WebMCP testing flags (HeadlessChrome 156, Chrome 158). Safari and Firefox not run"
                             }
                           ]
                         },
@@ -6556,7 +6598,6 @@
                     "weight": 800,
                     "lineHeight": 0.92,
                     "letterSpacing": -0.045,
-                    "balance": true,
                     "fluidSize": {
                       "min": 44,
                       "max": 112
@@ -6992,7 +7033,7 @@
                           "level": "h2",
                           "runs": [
                             {
-                              "text": "Every feature, in facts."
+                              "text": "New in 0.0.1-beta.11."
                             }
                           ]
                         },
@@ -7033,7 +7074,7 @@
                           "level": "p",
                           "runs": [
                             {
-                              "text": "A count, a limit, a file or a command for each area. Choose an area."
+                              "text": "What a site can do now that it could not before. The changelog has every change, and what to look at before you upgrade."
                             }
                           ]
                         },
@@ -7055,6 +7096,933 @@
                   }
                 ],
                 "id": "p0n7x"
+              },
+              {
+                "kind": "column",
+                "motion": {
+                  "trigger": "enter-view",
+                  "steps": [
+                    {
+                      "target": "children",
+                      "from": {
+                        "opacity": 0,
+                        "yPx": 12
+                      },
+                      "to": {
+                        "opacity": 1,
+                        "yPx": 0
+                      },
+                      "durationMs": 250,
+                      "staggerMs": 30,
+                      "ease": "ease-out"
+                    }
+                  ]
+                },
+                "style": {
+                  "base": {
+                    "width": "fill",
+                    "borderBottom": {
+                      "width": 1,
+                      "color": "#3F3E39"
+                    }
+                  }
+                },
+                "children": [
+                  {
+                    "kind": "row",
+                    "style": {
+                      "base": {
+                        "gap": 16,
+                        "padding": [
+                          14,
+                          12,
+                          14,
+                          12
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "width": "fill",
+                        "align": "start",
+                        "transition": {
+                          "what": "colour",
+                          "ms": 150,
+                          "ease": "out"
+                        }
+                      },
+                      "phone": {
+                        "direction": "row",
+                        "wrap": true
+                      },
+                      "hover": {
+                        "bg": "#1D1D1C"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "box",
+                        "style": {
+                          "base": {
+                            "width": {
+                              "n": 14,
+                              "unit": "px"
+                            },
+                            "height": {
+                              "n": 2,
+                              "unit": "px"
+                            },
+                            "bg": "#FF9400",
+                            "margin": [
+                              11,
+                              0,
+                              0,
+                              0
+                            ]
+                          }
+                        },
+                        "children": [],
+                        "id": "p0n84"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "grow": 1,
+                          "basis": {
+                            "n": 70,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 4
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Lists a visitor can work"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 17,
+                                "weight": 700,
+                                "lineHeight": 1.3
+                              }
+                            },
+                            "id": "p0n86"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Filter, search and sort the rows of a list, a table or a grid, with a count of what shows, and a menu or a dialog in each row."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p0n87"
+                          }
+                        ],
+                        "id": "p0n85"
+                      }
+                    ],
+                    "id": "p0n83"
+                  },
+                  {
+                    "kind": "row",
+                    "style": {
+                      "base": {
+                        "gap": 16,
+                        "padding": [
+                          14,
+                          12,
+                          14,
+                          12
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "width": "fill",
+                        "align": "start",
+                        "transition": {
+                          "what": "colour",
+                          "ms": 150,
+                          "ease": "out"
+                        }
+                      },
+                      "phone": {
+                        "direction": "row",
+                        "wrap": true
+                      },
+                      "hover": {
+                        "bg": "#1D1D1C"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "box",
+                        "style": {
+                          "base": {
+                            "width": {
+                              "n": 14,
+                              "unit": "px"
+                            },
+                            "height": {
+                              "n": 2,
+                              "unit": "px"
+                            },
+                            "bg": "#FF9400",
+                            "margin": [
+                              11,
+                              0,
+                              0,
+                              0
+                            ]
+                          }
+                        },
+                        "children": [],
+                        "id": "p0n89"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "grow": 1,
+                          "basis": {
+                            "n": 70,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 4
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "A page for each row"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 17,
+                                "weight": 700,
+                                "lineHeight": 1.3
+                              }
+                            },
+                            "id": "p0n8b"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "One page file builds an article, a product or a person for every row of your data."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p0n8c"
+                          }
+                        ],
+                        "id": "p0n8a"
+                      }
+                    ],
+                    "id": "p0n88"
+                  },
+                  {
+                    "kind": "row",
+                    "style": {
+                      "base": {
+                        "gap": 16,
+                        "padding": [
+                          14,
+                          12,
+                          14,
+                          12
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "width": "fill",
+                        "align": "start",
+                        "transition": {
+                          "what": "colour",
+                          "ms": 150,
+                          "ease": "out"
+                        }
+                      },
+                      "phone": {
+                        "direction": "row",
+                        "wrap": true
+                      },
+                      "hover": {
+                        "bg": "#1D1D1C"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "box",
+                        "style": {
+                          "base": {
+                            "width": {
+                              "n": 14,
+                              "unit": "px"
+                            },
+                            "height": {
+                              "n": 2,
+                              "unit": "px"
+                            },
+                            "bg": "#FF9400",
+                            "margin": [
+                              11,
+                              0,
+                              0,
+                              0
+                            ]
+                          }
+                        },
+                        "children": [],
+                        "id": "p0n8e"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "grow": 1,
+                          "basis": {
+                            "n": 70,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 4
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Forms that follow the answers"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 17,
+                                "weight": 700,
+                                "lineHeight": 1.3
+                              }
+                            },
+                            "id": "p0n8g"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Questions that depend on others, steps that check themselves, hints and errors on the field, and dates that know today."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p0n8h"
+                          }
+                        ],
+                        "id": "p0n8f"
+                      }
+                    ],
+                    "id": "p0n8d"
+                  },
+                  {
+                    "kind": "row",
+                    "style": {
+                      "base": {
+                        "gap": 16,
+                        "padding": [
+                          14,
+                          12,
+                          14,
+                          12
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "width": "fill",
+                        "align": "start",
+                        "transition": {
+                          "what": "colour",
+                          "ms": 150,
+                          "ease": "out"
+                        }
+                      },
+                      "phone": {
+                        "direction": "row",
+                        "wrap": true
+                      },
+                      "hover": {
+                        "bg": "#1D1D1C"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "box",
+                        "style": {
+                          "base": {
+                            "width": {
+                              "n": 14,
+                              "unit": "px"
+                            },
+                            "height": {
+                              "n": 2,
+                              "unit": "px"
+                            },
+                            "bg": "#FF9400",
+                            "margin": [
+                              11,
+                              0,
+                              0,
+                              0
+                            ]
+                          }
+                        },
+                        "children": [],
+                        "id": "p0n8j"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "grow": 1,
+                          "basis": {
+                            "n": 70,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 4
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "One folder, several languages"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 17,
+                                "weight": 700,
+                                "lineHeight": 1.3
+                              }
+                            },
+                            "id": "p0n8l"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Each page in its language and direction, with a sitemap, share cards and structured data for search engines."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p0n8m"
+                          }
+                        ],
+                        "id": "p0n8k"
+                      }
+                    ],
+                    "id": "p0n8i"
+                  },
+                  {
+                    "kind": "row",
+                    "style": {
+                      "base": {
+                        "gap": 16,
+                        "padding": [
+                          14,
+                          12,
+                          14,
+                          12
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "width": "fill",
+                        "align": "start",
+                        "transition": {
+                          "what": "colour",
+                          "ms": 150,
+                          "ease": "out"
+                        }
+                      },
+                      "phone": {
+                        "direction": "row",
+                        "wrap": true
+                      },
+                      "hover": {
+                        "bg": "#1D1D1C"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "box",
+                        "style": {
+                          "base": {
+                            "width": {
+                              "n": 14,
+                              "unit": "px"
+                            },
+                            "height": {
+                              "n": 2,
+                              "unit": "px"
+                            },
+                            "bg": "#FF9400",
+                            "margin": [
+                              11,
+                              0,
+                              0,
+                              0
+                            ]
+                          }
+                        },
+                        "children": [],
+                        "id": "p0n8o"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "grow": 1,
+                          "basis": {
+                            "n": 70,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 4
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Tools that answer"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 17,
+                                "weight": 700,
+                                "lineHeight": 1.3
+                              }
+                            },
+                            "id": "p0n8q"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "A declared tool brings back what the server said, asks a list its own questions, follows links and works in a list's row."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p0n8r"
+                          }
+                        ],
+                        "id": "p0n8p"
+                      }
+                    ],
+                    "id": "p0n8n"
+                  },
+                  {
+                    "kind": "row",
+                    "style": {
+                      "base": {
+                        "gap": 16,
+                        "padding": [
+                          14,
+                          12,
+                          14,
+                          12
+                        ],
+                        "borderTop": {
+                          "width": 1,
+                          "color": "#3F3E39"
+                        },
+                        "width": "fill",
+                        "align": "start",
+                        "transition": {
+                          "what": "colour",
+                          "ms": 150,
+                          "ease": "out"
+                        }
+                      },
+                      "phone": {
+                        "direction": "row",
+                        "wrap": true
+                      },
+                      "hover": {
+                        "bg": "#1D1D1C"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "box",
+                        "style": {
+                          "base": {
+                            "width": {
+                              "n": 14,
+                              "unit": "px"
+                            },
+                            "height": {
+                              "n": 2,
+                              "unit": "px"
+                            },
+                            "bg": "#FF9400",
+                            "margin": [
+                              11,
+                              0,
+                              0,
+                              0
+                            ]
+                          }
+                        },
+                        "children": [],
+                        "id": "p0n8t"
+                      },
+                      {
+                        "kind": "column",
+                        "slot": {
+                          "grow": 1,
+                          "basis": {
+                            "n": 70,
+                            "unit": "%"
+                          }
+                        },
+                        "style": {
+                          "base": {
+                            "gap": 4
+                          }
+                        },
+                        "children": [
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Surfaces that live on"
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 17,
+                                "weight": 700,
+                                "lineHeight": 1.3
+                              }
+                            },
+                            "id": "p0n8v"
+                          },
+                          {
+                            "kind": "text",
+                            "props": {
+                              "level": "p",
+                              "runs": [
+                                {
+                                  "text": "Replace a whole tree in one operation, refuse answers that came too late, and let people move rows."
+                                }
+                              ]
+                            },
+                            "style": {
+                              "base": {
+                                "size": 15,
+                                "lineHeight": 1.5,
+                                "color": "#ADA897"
+                              }
+                            },
+                            "id": "p0n8w"
+                          }
+                        ],
+                        "id": "p0n8u"
+                      }
+                    ],
+                    "id": "p0n8s"
+                  }
+                ],
+                "id": "p0n82"
+              },
+              {
+                "kind": "row",
+                "style": {
+                  "base": {
+                    "gap": 16,
+                    "wrap": true,
+                    "align": "center"
+                  },
+                  "phone": {
+                    "direction": "row"
+                  }
+                },
+                "children": [
+                  {
+                    "kind": "button",
+                    "props": {
+                      "label": "The changelog",
+                      "link": {
+                        "url": "https://github.com/Culmjs/core/blob/main/CHANGELOG.md"
+                      }
+                    },
+                    "style": {
+                      "base": {
+                        "bg": "#FF9400",
+                        "color": "#262626",
+                        "radius": 0,
+                        "padding": [
+                          14,
+                          22,
+                          14,
+                          22
+                        ],
+                        "weight": 700,
+                        "size": 16
+                      },
+                      "hover": {
+                        "bg": "#FFF9DF"
+                      }
+                    },
+                    "id": "p0n8y"
+                  },
+                  {
+                    "kind": "button",
+                    "props": {
+                      "label": "Read the docs",
+                      "link": {
+                        "url": "https://docs.culm.dev"
+                      }
+                    },
+                    "style": {
+                      "base": {
+                        "bg": "#262626",
+                        "color": "#FFF9DF",
+                        "radius": 0,
+                        "padding": [
+                          13,
+                          22,
+                          13,
+                          22
+                        ],
+                        "weight": 600,
+                        "size": 16,
+                        "border": {
+                          "width": 1,
+                          "color": "#77746A"
+                        }
+                      },
+                      "hover": {
+                        "border": {
+                          "width": 1,
+                          "color": "#FF9400"
+                        }
+                      }
+                    },
+                    "id": "p0n8z"
+                  }
+                ],
+                "id": "p0n8x"
+              }
+            ],
+            "id": "p0n7w"
+          },
+          {
+            "kind": "column",
+            "props": {
+              "as": "section"
+            },
+            "style": {
+              "base": {
+                "width": "fill",
+                "padding": [
+                  72,
+                  {
+                    "n": 4,
+                    "unit": "%"
+                  },
+                  72,
+                  {
+                    "n": 4,
+                    "unit": "%"
+                  }
+                ],
+                "borderBottom": {
+                  "width": 1,
+                  "color": "#3F3E39"
+                },
+                "gap": 40
+              }
+            },
+            "children": [
+              {
+                "kind": "row",
+                "style": {
+                  "base": {
+                    "width": "fill",
+                    "align": "stretch",
+                    "gap": 40
+                  },
+                  "phone": {
+                    "direction": "column"
+                  }
+                },
+                "children": [
+                  {
+                    "kind": "column",
+                    "slot": {
+                      "grow": 1,
+                      "basis": {
+                        "n": 50,
+                        "unit": "%"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "props": {
+                          "level": "h2",
+                          "runs": [
+                            {
+                              "text": "Every feature, in facts."
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 50,
+                            "weight": 800,
+                            "lineHeight": 1.02,
+                            "letterSpacing": -0.03,
+                            "balance": true,
+                            "fluidSize": {
+                              "min": 32,
+                              "max": 50
+                            }
+                          }
+                        },
+                        "id": "p0n93"
+                      }
+                    ],
+                    "id": "p0n92"
+                  },
+                  {
+                    "kind": "column",
+                    "slot": {
+                      "grow": 1,
+                      "basis": {
+                        "n": 50,
+                        "unit": "%"
+                      }
+                    },
+                    "children": [
+                      {
+                        "kind": "text",
+                        "slot": {
+                          "align": "start"
+                        },
+                        "props": {
+                          "level": "p",
+                          "runs": [
+                            {
+                              "text": "A count, a limit, a file or a command for each area. Choose an area."
+                            }
+                          ]
+                        },
+                        "style": {
+                          "base": {
+                            "size": 18,
+                            "lineHeight": 1.5,
+                            "color": "#ADA897",
+                            "maxWidth": {
+                              "n": 560,
+                              "unit": "px"
+                            }
+                          }
+                        },
+                        "id": "p0n95"
+                      }
+                    ],
+                    "id": "p0n94"
+                  }
+                ],
+                "id": "p0n91"
               },
               {
                 "kind": "column",
@@ -7137,7 +8105,7 @@
                             }
                           ]
                         },
-                        "id": "p0n84"
+                        "id": "p0n98"
                       },
                       {
                         "kind": "button",
@@ -7172,7 +8140,7 @@
                             }
                           ]
                         },
-                        "id": "p0n85"
+                        "id": "p0n99"
                       },
                       {
                         "kind": "button",
@@ -7207,7 +8175,7 @@
                             }
                           ]
                         },
-                        "id": "p0n86"
+                        "id": "p0n9a"
                       },
                       {
                         "kind": "button",
@@ -7242,7 +8210,7 @@
                             }
                           ]
                         },
-                        "id": "p0n87"
+                        "id": "p0n9b"
                       },
                       {
                         "kind": "button",
@@ -7277,7 +8245,7 @@
                             }
                           ]
                         },
-                        "id": "p0n88"
+                        "id": "p0n9c"
                       },
                       {
                         "kind": "button",
@@ -7312,7 +8280,7 @@
                             }
                           ]
                         },
-                        "id": "p0n89"
+                        "id": "p0n9d"
                       },
                       {
                         "kind": "button",
@@ -7347,7 +8315,7 @@
                             }
                           ]
                         },
-                        "id": "p0n8a"
+                        "id": "p0n9e"
                       },
                       {
                         "kind": "button",
@@ -7382,10 +8350,10 @@
                             }
                           ]
                         },
-                        "id": "p0n8b"
+                        "id": "p0n9f"
                       }
                     ],
-                    "id": "p0n83"
+                    "id": "p0n97"
                   },
                   {
                     "kind": "column",
@@ -7449,7 +8417,7 @@
                                 "size": 22
                               }
                             },
-                            "id": "p0n8e"
+                            "id": "p0n9i"
                           },
                           {
                             "kind": "row",
@@ -7515,7 +8483,7 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0n8h"
+                                    "id": "p0n9l"
                                   },
                                   {
                                     "kind": "text",
@@ -7538,10 +8506,10 @@
                                         }
                                       }
                                     },
-                                    "id": "p0n8i"
+                                    "id": "p0n9m"
                                   }
                                 ],
-                                "id": "p0n8g"
+                                "id": "p0n9k"
                               },
                               {
                                 "kind": "column",
@@ -7571,7 +8539,7 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0n8k"
+                                    "id": "p0n9o"
                                   },
                                   {
                                     "kind": "text",
@@ -7594,10 +8562,10 @@
                                         }
                                       }
                                     },
-                                    "id": "p0n8l"
+                                    "id": "p0n9p"
                                   }
                                 ],
-                                "id": "p0n8j"
+                                "id": "p0n9n"
                               },
                               {
                                 "kind": "column",
@@ -7613,7 +8581,7 @@
                                       "level": "p",
                                       "runs": [
                                         {
-                                          "text": "31"
+                                          "text": "42"
                                         }
                                       ]
                                     },
@@ -7627,7 +8595,7 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0n8n"
+                                    "id": "p0n9r"
                                   },
                                   {
                                     "kind": "text",
@@ -7650,10 +8618,10 @@
                                         }
                                       }
                                     },
-                                    "id": "p0n8o"
+                                    "id": "p0n9s"
                                   }
                                 ],
-                                "id": "p0n8m"
+                                "id": "p0n9q"
                               },
                               {
                                 "kind": "column",
@@ -7683,7 +8651,7 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0n8q"
+                                    "id": "p0n9u"
                                   },
                                   {
                                     "kind": "text",
@@ -7706,10 +8674,10 @@
                                         }
                                       }
                                     },
-                                    "id": "p0n8r"
+                                    "id": "p0n9v"
                                   }
                                 ],
-                                "id": "p0n8p"
+                                "id": "p0n9t"
                               },
                               {
                                 "kind": "column",
@@ -7739,7 +8707,7 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0n8t"
+                                    "id": "p0n9x"
                                   },
                                   {
                                     "kind": "text",
@@ -7762,10 +8730,10 @@
                                         }
                                       }
                                     },
-                                    "id": "p0n8u"
+                                    "id": "p0n9y"
                                   }
                                 ],
-                                "id": "p0n8s"
+                                "id": "p0n9w"
                               },
                               {
                                 "kind": "column",
@@ -7795,7 +8763,7 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0n8w"
+                                    "id": "p0na0"
                                   },
                                   {
                                     "kind": "text",
@@ -7818,10 +8786,10 @@
                                         }
                                       }
                                     },
-                                    "id": "p0n8x"
+                                    "id": "p0na1"
                                   }
                                 ],
-                                "id": "p0n8v"
+                                "id": "p0n9z"
                               },
                               {
                                 "kind": "column",
@@ -7851,7 +8819,7 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0n8z"
+                                    "id": "p0na3"
                                   },
                                   {
                                     "kind": "text",
@@ -7874,13 +8842,13 @@
                                         }
                                       }
                                     },
-                                    "id": "p0n90"
+                                    "id": "p0na4"
                                   }
                                 ],
-                                "id": "p0n8y"
+                                "id": "p0na2"
                               }
                             ],
-                            "id": "p0n8f"
+                            "id": "p0n9j"
                           },
                           {
                             "kind": "button",
@@ -7915,10 +8883,10 @@
                                 }
                               }
                             },
-                            "id": "p0n91"
+                            "id": "p0na5"
                           }
                         ],
-                        "id": "p0n8d"
+                        "id": "p0n9h"
                       },
                       {
                         "kind": "column",
@@ -7962,7 +8930,7 @@
                                 "size": 22
                               }
                             },
-                            "id": "p0n93"
+                            "id": "p0na7"
                           },
                           {
                             "kind": "row",
@@ -8028,7 +8996,7 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0n96"
+                                    "id": "p0naa"
                                   },
                                   {
                                     "kind": "text",
@@ -8036,7 +9004,7 @@
                                       "level": "p",
                                       "runs": [
                                         {
-                                          "text": "for tablet, phone, dark mode, hover, focus and declared states on every node"
+                                          "text": "for tablet, phone, print, dark mode, hover, focus and declared states on every node"
                                         }
                                       ]
                                     },
@@ -8051,10 +9019,10 @@
                                         }
                                       }
                                     },
-                                    "id": "p0n97"
+                                    "id": "p0nab"
                                   }
                                 ],
-                                "id": "p0n95"
+                                "id": "p0na9"
                               },
                               {
                                 "kind": "column",
@@ -8070,7 +9038,7 @@
                                       "level": "p",
                                       "runs": [
                                         {
-                                          "text": "rows"
+                                          "text": "each"
                                         }
                                       ]
                                     },
@@ -8084,7 +9052,7 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0n99"
+                                    "id": "p0nad"
                                   },
                                   {
                                     "kind": "text",
@@ -8092,7 +9060,7 @@
                                       "level": "p",
                                       "runs": [
                                         {
-                                          "text": "checked against declared fields before anything compiles"
+                                          "text": "one page for every row of a data source"
                                         }
                                       ]
                                     },
@@ -8107,10 +9075,66 @@
                                         }
                                       }
                                     },
-                                    "id": "p0n9a"
+                                    "id": "p0nae"
                                   }
                                 ],
-                                "id": "p0n98"
+                                "id": "p0nac"
+                              },
+                              {
+                                "kind": "column",
+                                "style": {
+                                  "base": {
+                                    "gap": 6
+                                  }
+                                },
+                                "children": [
+                                  {
+                                    "kind": "text",
+                                    "props": {
+                                      "level": "p",
+                                      "runs": [
+                                        {
+                                          "text": "filter, sort"
+                                        }
+                                      ]
+                                    },
+                                    "style": {
+                                      "base": {
+                                        "size": 40,
+                                        "weight": 800,
+                                        "letterSpacing": -0.03,
+                                        "lineHeight": 1,
+                                        "color": "#FF9400",
+                                        "nowrap": true
+                                      }
+                                    },
+                                    "id": "p0nag"
+                                  },
+                                  {
+                                    "kind": "text",
+                                    "props": {
+                                      "level": "p",
+                                      "runs": [
+                                        {
+                                          "text": "the rows of a list, a table or a grid, with no server"
+                                        }
+                                      ]
+                                    },
+                                    "style": {
+                                      "base": {
+                                        "size": 15,
+                                        "lineHeight": 1.45,
+                                        "color": "#ADA897",
+                                        "maxWidth": {
+                                          "n": 230,
+                                          "unit": "px"
+                                        }
+                                      }
+                                    },
+                                    "id": "p0nah"
+                                  }
+                                ],
+                                "id": "p0naf"
                               },
                               {
                                 "kind": "column",
@@ -8140,7 +9164,7 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0n9c"
+                                    "id": "p0naj"
                                   },
                                   {
                                     "kind": "text",
@@ -8163,10 +9187,10 @@
                                         }
                                       }
                                     },
-                                    "id": "p0n9d"
+                                    "id": "p0nak"
                                   }
                                 ],
-                                "id": "p0n9b"
+                                "id": "p0nai"
                               },
                               {
                                 "kind": "column",
@@ -8182,7 +9206,7 @@
                                       "level": "p",
                                       "runs": [
                                         {
-                                          "text": "16,000 B"
+                                          "text": "languages"
                                         }
                                       ]
                                     },
@@ -8196,7 +9220,63 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0n9f"
+                                    "id": "p0nam"
+                                  },
+                                  {
+                                    "kind": "text",
+                                    "props": {
+                                      "level": "p",
+                                      "runs": [
+                                        {
+                                          "text": "in one folder, each page naming its translations"
+                                        }
+                                      ]
+                                    },
+                                    "style": {
+                                      "base": {
+                                        "size": 15,
+                                        "lineHeight": 1.45,
+                                        "color": "#ADA897",
+                                        "maxWidth": {
+                                          "n": 230,
+                                          "unit": "px"
+                                        }
+                                      }
+                                    },
+                                    "id": "p0nan"
+                                  }
+                                ],
+                                "id": "p0nal"
+                              },
+                              {
+                                "kind": "column",
+                                "style": {
+                                  "base": {
+                                    "gap": 6
+                                  }
+                                },
+                                "children": [
+                                  {
+                                    "kind": "text",
+                                    "props": {
+                                      "level": "p",
+                                      "runs": [
+                                        {
+                                          "text": "40,000 B"
+                                        }
+                                      ]
+                                    },
+                                    "style": {
+                                      "base": {
+                                        "size": 40,
+                                        "weight": 800,
+                                        "letterSpacing": -0.03,
+                                        "lineHeight": 1,
+                                        "color": "#FF9400",
+                                        "nowrap": true
+                                      }
+                                    },
+                                    "id": "p0nap"
                                   },
                                   {
                                     "kind": "text",
@@ -8219,13 +9299,13 @@
                                         }
                                       }
                                     },
-                                    "id": "p0n9g"
+                                    "id": "p0naq"
                                   }
                                 ],
-                                "id": "p0n9e"
+                                "id": "p0nao"
                               }
                             ],
-                            "id": "p0n94"
+                            "id": "p0na8"
                           },
                           {
                             "kind": "button",
@@ -8260,10 +9340,10 @@
                                 }
                               }
                             },
-                            "id": "p0n9h"
+                            "id": "p0nar"
                           }
                         ],
-                        "id": "p0n92"
+                        "id": "p0na6"
                       },
                       {
                         "kind": "column",
@@ -8307,7 +9387,7 @@
                                 "size": 22
                               }
                             },
-                            "id": "p0n9j"
+                            "id": "p0nat"
                           },
                           {
                             "kind": "row",
@@ -8373,7 +9453,7 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0n9m"
+                                    "id": "p0naw"
                                   },
                                   {
                                     "kind": "text",
@@ -8396,10 +9476,10 @@
                                         }
                                       }
                                     },
-                                    "id": "p0n9n"
+                                    "id": "p0nax"
                                   }
                                 ],
-                                "id": "p0n9l"
+                                "id": "p0nav"
                               },
                               {
                                 "kind": "column",
@@ -8415,7 +9495,7 @@
                                       "level": "p",
                                       "runs": [
                                         {
-                                          "text": "7"
+                                          "text": "8"
                                         }
                                       ]
                                     },
@@ -8429,7 +9509,7 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0n9p"
+                                    "id": "p0naz"
                                   },
                                   {
                                     "kind": "text",
@@ -8437,7 +9517,7 @@
                                       "level": "p",
                                       "runs": [
                                         {
-                                          "text": "rules refused for every remote caller"
+                                          "text": "person-only changes refused for every remote caller"
                                         }
                                       ]
                                     },
@@ -8452,10 +9532,10 @@
                                         }
                                       }
                                     },
-                                    "id": "p0n9q"
+                                    "id": "p0nb0"
                                   }
                                 ],
-                                "id": "p0n9o"
+                                "id": "p0nay"
                               },
                               {
                                 "kind": "column",
@@ -8485,7 +9565,7 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0n9s"
+                                    "id": "p0nb2"
                                   },
                                   {
                                     "kind": "text",
@@ -8508,13 +9588,13 @@
                                         }
                                       }
                                     },
-                                    "id": "p0n9t"
+                                    "id": "p0nb3"
                                   }
                                 ],
-                                "id": "p0n9r"
+                                "id": "p0nb1"
                               }
                             ],
-                            "id": "p0n9k"
+                            "id": "p0nau"
                           },
                           {
                             "kind": "button",
@@ -8549,10 +9629,10 @@
                                 }
                               }
                             },
-                            "id": "p0n9u"
+                            "id": "p0nb4"
                           }
                         ],
-                        "id": "p0n9i"
+                        "id": "p0nas"
                       },
                       {
                         "kind": "column",
@@ -8582,7 +9662,7 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "Forms, loads, clicks and island acts declared as tools for a visiting agent. Experimental."
+                                  "text": "Forms, loads, clicks, links and island acts declared as tools for a visiting agent. Experimental."
                                 }
                               ]
                             },
@@ -8596,7 +9676,7 @@
                                 "size": 22
                               }
                             },
-                            "id": "p0n9w"
+                            "id": "p0nb6"
                           },
                           {
                             "kind": "row",
@@ -8648,7 +9728,7 @@
                                       "level": "p",
                                       "runs": [
                                         {
-                                          "text": "6"
+                                          "text": "9"
                                         }
                                       ]
                                     },
@@ -8662,7 +9742,7 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0n9z"
+                                    "id": "p0nb9"
                                   },
                                   {
                                     "kind": "text",
@@ -8670,7 +9750,7 @@
                                       "level": "p",
                                       "runs": [
                                         {
-                                          "text": "origins: live form, static form, live load, click, layer, island act"
+                                          "text": "origins, from a form to a link and a button in a list's row"
                                         }
                                       ]
                                     },
@@ -8685,10 +9765,10 @@
                                         }
                                       }
                                     },
-                                    "id": "p0na0"
+                                    "id": "p0nba"
                                   }
                                 ],
-                                "id": "p0n9y"
+                                "id": "p0nb8"
                               },
                               {
                                 "kind": "column",
@@ -8718,7 +9798,7 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0na2"
+                                    "id": "p0nbc"
                                   },
                                   {
                                     "kind": "text",
@@ -8741,10 +9821,10 @@
                                         }
                                       }
                                     },
-                                    "id": "p0na3"
+                                    "id": "p0nbd"
                                   }
                                 ],
-                                "id": "p0na1"
+                                "id": "p0nbb"
                               },
                               {
                                 "kind": "column",
@@ -8760,7 +9840,7 @@
                                       "level": "p",
                                       "runs": [
                                         {
-                                          "text": "3,000 B"
+                                          "text": "3,456 B"
                                         }
                                       ]
                                     },
@@ -8774,7 +9854,7 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0na5"
+                                    "id": "p0nbf"
                                   },
                                   {
                                     "kind": "text",
@@ -8797,10 +9877,10 @@
                                         }
                                       }
                                     },
-                                    "id": "p0na6"
+                                    "id": "p0nbg"
                                   }
                                 ],
-                                "id": "p0na4"
+                                "id": "p0nbe"
                               },
                               {
                                 "kind": "column",
@@ -8830,7 +9910,7 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0na8"
+                                    "id": "p0nbi"
                                   },
                                   {
                                     "kind": "text",
@@ -8853,13 +9933,13 @@
                                         }
                                       }
                                     },
-                                    "id": "p0na9"
+                                    "id": "p0nbj"
                                   }
                                 ],
-                                "id": "p0na7"
+                                "id": "p0nbh"
                               }
                             ],
-                            "id": "p0n9x"
+                            "id": "p0nb7"
                           },
                           {
                             "kind": "button",
@@ -8894,10 +9974,10 @@
                                 }
                               }
                             },
-                            "id": "p0naa"
+                            "id": "p0nbk"
                           }
                         ],
-                        "id": "p0n9v"
+                        "id": "p0nb5"
                       },
                       {
                         "kind": "column",
@@ -8941,7 +10021,7 @@
                                 "size": 22
                               }
                             },
-                            "id": "p0nac"
+                            "id": "p0nbm"
                           },
                           {
                             "kind": "row",
@@ -9007,7 +10087,7 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0naf"
+                                    "id": "p0nbp"
                                   },
                                   {
                                     "kind": "text",
@@ -9030,10 +10110,66 @@
                                         }
                                       }
                                     },
-                                    "id": "p0nag"
+                                    "id": "p0nbq"
                                   }
                                 ],
-                                "id": "p0nae"
+                                "id": "p0nbo"
+                              },
+                              {
+                                "kind": "column",
+                                "style": {
+                                  "base": {
+                                    "gap": 6
+                                  }
+                                },
+                                "children": [
+                                  {
+                                    "kind": "text",
+                                    "props": {
+                                      "level": "p",
+                                      "runs": [
+                                        {
+                                          "text": "1,500"
+                                        }
+                                      ]
+                                    },
+                                    "style": {
+                                      "base": {
+                                        "size": 40,
+                                        "weight": 800,
+                                        "letterSpacing": -0.03,
+                                        "lineHeight": 1,
+                                        "color": "#FF9400",
+                                        "nowrap": true
+                                      }
+                                    },
+                                    "id": "p0nbs"
+                                  },
+                                  {
+                                    "kind": "text",
+                                    "props": {
+                                      "level": "p",
+                                      "runs": [
+                                        {
+                                          "text": "elements a surface may hold"
+                                        }
+                                      ]
+                                    },
+                                    "style": {
+                                      "base": {
+                                        "size": 15,
+                                        "lineHeight": 1.45,
+                                        "color": "#ADA897",
+                                        "maxWidth": {
+                                          "n": 230,
+                                          "unit": "px"
+                                        }
+                                      }
+                                    },
+                                    "id": "p0nbt"
+                                  }
+                                ],
+                                "id": "p0nbr"
                               },
                               {
                                 "kind": "column",
@@ -9063,7 +10199,7 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0nai"
+                                    "id": "p0nbv"
                                   },
                                   {
                                     "kind": "text",
@@ -9086,10 +10222,10 @@
                                         }
                                       }
                                     },
-                                    "id": "p0naj"
+                                    "id": "p0nbw"
                                   }
                                 ],
-                                "id": "p0nah"
+                                "id": "p0nbu"
                               },
                               {
                                 "kind": "column",
@@ -9119,7 +10255,7 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0nal"
+                                    "id": "p0nby"
                                   },
                                   {
                                     "kind": "text",
@@ -9142,13 +10278,13 @@
                                         }
                                       }
                                     },
-                                    "id": "p0nam"
+                                    "id": "p0nbz"
                                   }
                                 ],
-                                "id": "p0nak"
+                                "id": "p0nbx"
                               }
                             ],
-                            "id": "p0nad"
+                            "id": "p0nbn"
                           },
                           {
                             "kind": "button",
@@ -9183,10 +10319,10 @@
                                 }
                               }
                             },
-                            "id": "p0nan"
+                            "id": "p0nc0"
                           }
                         ],
-                        "id": "p0nab"
+                        "id": "p0nbl"
                       },
                       {
                         "kind": "column",
@@ -9230,7 +10366,7 @@
                                 "size": 22
                               }
                             },
-                            "id": "p0nap"
+                            "id": "p0nc2"
                           },
                           {
                             "kind": "row",
@@ -9296,7 +10432,7 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0nas"
+                                    "id": "p0nc5"
                                   },
                                   {
                                     "kind": "text",
@@ -9319,10 +10455,10 @@
                                         }
                                       }
                                     },
-                                    "id": "p0nat"
+                                    "id": "p0nc6"
                                   }
                                 ],
-                                "id": "p0nar"
+                                "id": "p0nc4"
                               },
                               {
                                 "kind": "column",
@@ -9352,7 +10488,7 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0nav"
+                                    "id": "p0nc8"
                                   },
                                   {
                                     "kind": "text",
@@ -9375,10 +10511,66 @@
                                         }
                                       }
                                     },
-                                    "id": "p0naw"
+                                    "id": "p0nc9"
                                   }
                                 ],
-                                "id": "p0nau"
+                                "id": "p0nc7"
+                              },
+                              {
+                                "kind": "column",
+                                "style": {
+                                  "base": {
+                                    "gap": 6
+                                  }
+                                },
+                                "children": [
+                                  {
+                                    "kind": "text",
+                                    "props": {
+                                      "level": "p",
+                                      "runs": [
+                                        {
+                                          "text": "llms-full.txt"
+                                        }
+                                      ]
+                                    },
+                                    "style": {
+                                      "base": {
+                                        "size": 40,
+                                        "weight": 800,
+                                        "letterSpacing": -0.03,
+                                        "lineHeight": 1,
+                                        "color": "#FF9400",
+                                        "nowrap": true
+                                      }
+                                    },
+                                    "id": "p0ncb"
+                                  },
+                                  {
+                                    "kind": "text",
+                                    "props": {
+                                      "level": "p",
+                                      "runs": [
+                                        {
+                                          "text": "every page in one file"
+                                        }
+                                      ]
+                                    },
+                                    "style": {
+                                      "base": {
+                                        "size": 15,
+                                        "lineHeight": 1.45,
+                                        "color": "#ADA897",
+                                        "maxWidth": {
+                                          "n": 230,
+                                          "unit": "px"
+                                        }
+                                      }
+                                    },
+                                    "id": "p0ncc"
+                                  }
+                                ],
+                                "id": "p0nca"
                               },
                               {
                                 "kind": "column",
@@ -9408,7 +10600,7 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0nay"
+                                    "id": "p0nce"
                                   },
                                   {
                                     "kind": "text",
@@ -9431,13 +10623,13 @@
                                         }
                                       }
                                     },
-                                    "id": "p0naz"
+                                    "id": "p0ncf"
                                   }
                                 ],
-                                "id": "p0nax"
+                                "id": "p0ncd"
                               }
                             ],
-                            "id": "p0naq"
+                            "id": "p0nc3"
                           },
                           {
                             "kind": "button",
@@ -9472,10 +10664,10 @@
                                 }
                               }
                             },
-                            "id": "p0nb0"
+                            "id": "p0ncg"
                           }
                         ],
-                        "id": "p0nao"
+                        "id": "p0nc1"
                       },
                       {
                         "kind": "column",
@@ -9519,7 +10711,7 @@
                                 "size": 22
                               }
                             },
-                            "id": "p0nb2"
+                            "id": "p0nci"
                           },
                           {
                             "kind": "row",
@@ -9571,7 +10763,7 @@
                                       "level": "p",
                                       "runs": [
                                         {
-                                          "text": "6"
+                                          "text": "7"
                                         }
                                       ]
                                     },
@@ -9585,7 +10777,7 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0nb5"
+                                    "id": "p0ncl"
                                   },
                                   {
                                     "kind": "text",
@@ -9593,7 +10785,7 @@
                                       "level": "p",
                                       "runs": [
                                         {
-                                          "text": "triggers: load, enter-view, hover, press, scroll, pointer-x"
+                                          "text": "triggers: load, enter-view, hover, press, scroll, pointer-x and a state"
                                         }
                                       ]
                                     },
@@ -9608,10 +10800,10 @@
                                         }
                                       }
                                     },
-                                    "id": "p0nb6"
+                                    "id": "p0ncm"
                                   }
                                 ],
-                                "id": "p0nb4"
+                                "id": "p0nck"
                               },
                               {
                                 "kind": "column",
@@ -9627,7 +10819,7 @@
                                       "level": "p",
                                       "runs": [
                                         {
-                                          "text": "304 B"
+                                          "text": "1 to 4"
                                         }
                                       ]
                                     },
@@ -9641,7 +10833,7 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0nb8"
+                                    "id": "p0nco"
                                   },
                                   {
                                     "kind": "text",
@@ -9649,7 +10841,7 @@
                                       "level": "p",
                                       "runs": [
                                         {
-                                          "text": "of script for a native scroll effect"
+                                          "text": "motions on one node, each with its own trigger"
                                         }
                                       ]
                                     },
@@ -9664,10 +10856,66 @@
                                         }
                                       }
                                     },
-                                    "id": "p0nb9"
+                                    "id": "p0ncp"
                                   }
                                 ],
-                                "id": "p0nb7"
+                                "id": "p0ncn"
+                              },
+                              {
+                                "kind": "column",
+                                "style": {
+                                  "base": {
+                                    "gap": 6
+                                  }
+                                },
+                                "children": [
+                                  {
+                                    "kind": "text",
+                                    "props": {
+                                      "level": "p",
+                                      "runs": [
+                                        {
+                                          "text": "0 B"
+                                        }
+                                      ]
+                                    },
+                                    "style": {
+                                      "base": {
+                                        "size": 40,
+                                        "weight": 800,
+                                        "letterSpacing": -0.03,
+                                        "lineHeight": 1,
+                                        "color": "#FF9400",
+                                        "nowrap": true
+                                      }
+                                    },
+                                    "id": "p0ncr"
+                                  },
+                                  {
+                                    "kind": "text",
+                                    "props": {
+                                      "level": "p",
+                                      "runs": [
+                                        {
+                                          "text": "of motion script for a native scroll effect"
+                                        }
+                                      ]
+                                    },
+                                    "style": {
+                                      "base": {
+                                        "size": 15,
+                                        "lineHeight": 1.45,
+                                        "color": "#ADA897",
+                                        "maxWidth": {
+                                          "n": 230,
+                                          "unit": "px"
+                                        }
+                                      }
+                                    },
+                                    "id": "p0ncs"
+                                  }
+                                ],
+                                "id": "p0ncq"
                               },
                               {
                                 "kind": "column",
@@ -9697,7 +10945,7 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0nbb"
+                                    "id": "p0ncu"
                                   },
                                   {
                                     "kind": "text",
@@ -9720,10 +10968,10 @@
                                         }
                                       }
                                     },
-                                    "id": "p0nbc"
+                                    "id": "p0ncv"
                                   }
                                 ],
-                                "id": "p0nba"
+                                "id": "p0nct"
                               },
                               {
                                 "kind": "column",
@@ -9753,7 +11001,7 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0nbe"
+                                    "id": "p0ncx"
                                   },
                                   {
                                     "kind": "text",
@@ -9776,10 +11024,10 @@
                                         }
                                       }
                                     },
-                                    "id": "p0nbf"
+                                    "id": "p0ncy"
                                   }
                                 ],
-                                "id": "p0nbd"
+                                "id": "p0ncw"
                               },
                               {
                                 "kind": "column",
@@ -9809,7 +11057,7 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0nbh"
+                                    "id": "p0nd0"
                                   },
                                   {
                                     "kind": "text",
@@ -9832,13 +11080,13 @@
                                         }
                                       }
                                     },
-                                    "id": "p0nbi"
+                                    "id": "p0nd1"
                                   }
                                 ],
-                                "id": "p0nbg"
+                                "id": "p0ncz"
                               }
                             ],
-                            "id": "p0nb3"
+                            "id": "p0ncj"
                           },
                           {
                             "kind": "button",
@@ -9873,10 +11121,10 @@
                                 }
                               }
                             },
-                            "id": "p0nbj"
+                            "id": "p0nd2"
                           }
                         ],
-                        "id": "p0nb1"
+                        "id": "p0nch"
                       },
                       {
                         "kind": "column",
@@ -9920,7 +11168,7 @@
                                 "size": 22
                               }
                             },
-                            "id": "p0nbl"
+                            "id": "p0nd4"
                           },
                           {
                             "kind": "row",
@@ -9986,7 +11234,7 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0nbo"
+                                    "id": "p0nd7"
                                   },
                                   {
                                     "kind": "text",
@@ -10009,10 +11257,10 @@
                                         }
                                       }
                                     },
-                                    "id": "p0nbp"
+                                    "id": "p0nd8"
                                   }
                                 ],
-                                "id": "p0nbn"
+                                "id": "p0nd6"
                               },
                               {
                                 "kind": "column",
@@ -10042,7 +11290,7 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0nbr"
+                                    "id": "p0nda"
                                   },
                                   {
                                     "kind": "text",
@@ -10065,10 +11313,10 @@
                                         }
                                       }
                                     },
-                                    "id": "p0nbs"
+                                    "id": "p0ndb"
                                   }
                                 ],
-                                "id": "p0nbq"
+                                "id": "p0nd9"
                               },
                               {
                                 "kind": "column",
@@ -10098,7 +11346,7 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0nbu"
+                                    "id": "p0ndd"
                                   },
                                   {
                                     "kind": "text",
@@ -10121,10 +11369,10 @@
                                         }
                                       }
                                     },
-                                    "id": "p0nbv"
+                                    "id": "p0nde"
                                   }
                                 ],
-                                "id": "p0nbt"
+                                "id": "p0ndc"
                               },
                               {
                                 "kind": "column",
@@ -10154,7 +11402,7 @@
                                         "nowrap": true
                                       }
                                     },
-                                    "id": "p0nbx"
+                                    "id": "p0ndg"
                                   },
                                   {
                                     "kind": "text",
@@ -10177,13 +11425,13 @@
                                         }
                                       }
                                     },
-                                    "id": "p0nby"
+                                    "id": "p0ndh"
                                   }
                                 ],
-                                "id": "p0nbw"
+                                "id": "p0ndf"
                               }
                             ],
-                            "id": "p0nbm"
+                            "id": "p0nd5"
                           },
                           {
                             "kind": "button",
@@ -10218,19 +11466,19 @@
                                 }
                               }
                             },
-                            "id": "p0nbz"
+                            "id": "p0ndi"
                           }
                         ],
-                        "id": "p0nbk"
+                        "id": "p0nd3"
                       }
                     ],
-                    "id": "p0n8c"
+                    "id": "p0n9g"
                   }
                 ],
-                "id": "p0n82"
+                "id": "p0n96"
               }
             ],
-            "id": "p0n7w"
+            "id": "p0n90"
           },
           {
             "kind": "row",
@@ -10296,7 +11544,7 @@
                         }
                       }
                     },
-                    "id": "p0nc2"
+                    "id": "p0ndl"
                   },
                   {
                     "kind": "text",
@@ -10322,7 +11570,7 @@
                         }
                       }
                     },
-                    "id": "p0nc3"
+                    "id": "p0ndm"
                   },
                   {
                     "kind": "row",
@@ -10363,7 +11611,7 @@
                             "bg": "#FFF9DF"
                           }
                         },
-                        "id": "p0nc5"
+                        "id": "p0ndo"
                       },
                       {
                         "kind": "button",
@@ -10398,13 +11646,13 @@
                             }
                           }
                         },
-                        "id": "p0nc6"
+                        "id": "p0ndp"
                       }
                     ],
-                    "id": "p0nc4"
+                    "id": "p0ndn"
                   }
                 ],
-                "id": "p0nc1"
+                "id": "p0ndk"
               },
               {
                 "kind": "column",
@@ -10512,19 +11760,19 @@
                                 ]
                               }
                             },
-                            "id": "p0nca"
+                            "id": "p0ndt"
                           }
                         ],
-                        "id": "p0nc9"
+                        "id": "p0nds"
                       }
                     ],
-                    "id": "p0nc8"
+                    "id": "p0ndr"
                   }
                 ],
-                "id": "p0nc7"
+                "id": "p0ndq"
               }
             ],
-            "id": "p0nc0"
+            "id": "p0ndj"
           }
         ],
         "id": "p0n1"

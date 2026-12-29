@@ -18,7 +18,7 @@ export const header = (max = 1200) =>
 
 export const footer = (max = 1200) =>
   col(
-    [barRow(tx('p', 'Culm · MIT licence', T.small), [navLink('Authoring', '/agents'), navLink('WebMCP', '/webmcp'), navLink('Generative UI', '/generative-ui'), navLink('Reading', '/reading'), navLink('Motion', '/motion'), navLink('Trust', '/trust'), navLink('Benchmarks', '/compare'), navLink('Docs', DOCS), navLink('Brand assets', GH + '/tree/main/docs/brand'), navLink('Cookie choice', '#culm-consent')], max)],
+    [barRow(tx('p', 'Culm · MIT licence', T.small), [navLink('Get started', '/start'), navLink('Authoring', '/agents'), navLink('WebMCP', '/webmcp'), navLink('Generative UI', '/generative-ui'), navLink('Reading', '/reading'), navLink('Motion', '/motion'), navLink('Trust', '/trust'), navLink('Benchmarks', '/compare'), navLink('Docs', DOCS), navLink('Brand assets', GH + '/tree/main/docs/brand'), navLink('Cookie choice', '#culm-consent')], max)],
     { width: 'fill', bg: C.bg, color: C.text, align: 'center', borderTop: LINE },
     { id: 'footer', name: 'Footer' },
   )
@@ -65,8 +65,8 @@ const benchPanel = (s) =>
     row([side(s.key, 0, s.static), side(s.key, 1, s.motion)], { gap: 48, width: 'fill', align: 'start' }, { phone: { direction: 'column', gap: 32 }, motion: onTab(s.key) }),
   ], { gap: 24 })
 
-// The headline's words rise out of a mask when the page loads; each pillar heading does the same when it enters view.
-const HEADLINE = { trigger: 'load', steps: [{ target: 'words', from: { yPx: 80 }, to: { yPx: 0 }, durationMs: 350, staggerMs: 20, ease: 'ease-out', mask: true }] }
+// The headline rises as one block: its amber full stop is a run of its own, and Culm does not split a word made of two runs. A pillar heading's words rise out of a mask when it enters view.
+const HEADLINE = { trigger: 'load', steps: [{ target: 'self', from: { yPx: 48, opacity: 0 }, to: { yPx: 0, opacity: 1 }, durationMs: 350, ease: 'ease-out' }] }
 const PILLAR = { trigger: 'enter-view', steps: [{ target: 'words', from: { yPx: 60 }, to: { yPx: 0 }, durationMs: 350, staggerMs: 30, ease: 'ease-out', mask: true }] }
 // Headline figures rise and settle in turn when they enter view. Culm has no counting effect, so nothing pretends to count.
 const FIGURES = { trigger: 'enter-view', steps: [{ target: 'children', from: { opacity: 0, yPx: 16, scale: 0.94 }, to: { opacity: 1, yPx: 0, scale: 1 }, durationMs: 350, staggerMs: 50, ease: 'ease-out' }] }
@@ -79,7 +79,8 @@ const figures = (items, cols = 2) =>
     { width: 'fill', gap: 32 },
     { tabletCols: 2, phoneCols: 1, motion: FIGURES },
   )
-const pillar = (num, title, children) => section([kicker(num), h2big(title, { motion: PILLAR }), ...children], { gap: 36 })
+// No `balance` here: a balanced text can wrap in another way once it is split, and Culm then leaves it still.
+const pillar = (num, title, children) => section([kicker(num), h2big(title, { motion: PILLAR, balance: false }), ...children], { gap: 36 })
 const ctas = (items) => hrow(items.map(([l, to], i) => (i === 0 ? btn(l, to, true) : btn(l, to))), { gap: 16, wrap: true, align: 'center' })
 
 // The three pillars as doors: a number, a short title that links to the pillar's page, one line, one dated figure.
@@ -115,7 +116,7 @@ export const home = () =>
         kicker('Open source · MIT · Node.js 22.18+ · beta on npm'),
         display([{ text: 'The modern JS framework for the AI era' }, { text: '.', style: { color: C.amber } }], { motion: HEADLINE }),
         twoUp(
-          half([lead('Your agent edits one JSON document. Culm checks every change and compiles static HTML and CSS. No runtime, no hydration.', 560), col([install(), ctas([['Get started', DOCS], ['Read the docs', DOCS]])], { gap: 24, width: 'fill' })], { gap: 24, justify: 'between' }),
+          half([lead('Your agent edits one JSON document. Culm checks every change and compiles static HTML and CSS. No runtime, no hydration.', 560), col([install(), ctas([['Get started', '/start'], ['Read the docs', DOCS]])], { gap: 24, width: 'fill' })], { gap: 24, justify: 'between' }),
           col(DOORS.map(door), { gap: 12, justify: 'between' }, { slot: { grow: 1, basis: pct(50) }, motion: DOORS_IN }),
           { gap: 40 },
         ),
@@ -137,9 +138,9 @@ export const home = () =>
     pillar('02 · WebMCP · experimental', 'Your forms and buttons, as tools.', [
       figures([
         ['0 B', 'changed on any built page while tools are off: pages and scripts are byte-identical with and without declarations'],
-        ['3', 'tool classes: read, send and page. A form, a live load, a click or an island act can be one'],
+        ['3', 'tool classes: read, send and page. A form, a live load, a click, a link or an island act can be one'],
         ['1 person', 'turns tools on, typing the site\'s name at culm agents on. A remote caller never can'],
-        ['Chromium', 'only, launched with the WebMCP testing flag (HeadlessChrome 156). Safari and Firefox not run'],
+        ['Chromium', 'only, launched with the WebMCP testing flags (HeadlessChrome 156, Chrome 158). Safari and Firefox not run'],
       ]),
       tx('p', 'Experimental, and it needs the @culmjs/webmcp plug-in. A browser without document.modelContext gets an ordinary page. Nothing measures whether the tools help a visiting agent.', { ...T.note, maxWidth: px(820) }, { slot: { align: 'start' } }),
       ctas([['WebMCP, step by step', '/webmcp'], ['Declared tools in the docs', DOCS + '/actions']]),
@@ -154,6 +155,19 @@ export const home = () =>
       ]),
       tx('p', 'Render comparison: 270 runs, gpt-6.1-terra. The protocol\'s verdict is "advantage not shown", because the defect half could not be measured; the project owner counts the result as favourable, a ruling made after the results were known.', { ...T.note, maxWidth: px(820) }, { slot: { align: 'start' } }),
       ctas([['Generative UI, step by step', '/generative-ui'], ['The record', GH + '/blob/main/docs/comparison/stage-10d-render.md']]),
+    ]),
+
+    section([
+      headPair('New in 0.0.1-beta.11.', 'What a site can do now that it could not before. The changelog has every change, and what to look at before you upgrade.'),
+      specs([
+        ['Lists a visitor can work', 'Filter, search and sort the rows of a list, a table or a grid, with a count of what shows, and a menu or a dialog in each row.'],
+        ['A page for each row', 'One page file builds an article, a product or a person for every row of your data.'],
+        ['Forms that follow the answers', 'Questions that depend on others, steps that check themselves, hints and errors on the field, and dates that know today.'],
+        ['One folder, several languages', 'Each page in its language and direction, with a sitemap, share cards and structured data for search engines.'],
+        ['Tools that answer', 'A declared tool brings back what the server said, asks a list its own questions, follows links and works in a list\'s row.'],
+        ['Surfaces that live on', 'Replace a whole tree in one operation, refuse answers that came too late, and let people move rows.'],
+      ]),
+      ctas([['The changelog', GH + '/blob/main/CHANGELOG.md'], ['Read the docs', DOCS]]),
     ]),
 
     featureIndex(),
@@ -267,7 +281,7 @@ const CAPS = [
   ['Checked agent editing operations', 'NPPPPP'],
   ['Browser layout assessment', 'NPPP--'],
   ['Native motion engine', 'NPPP-P'],
-  ['Selective hydration', 'NNPP--'],
+  ['Selective hydration', 'PNPP--'],
   ['Visual drag-and-drop editor', '-PNNPP'],
   ['Generative UI', 'NPPPNN'],
   ['Cross-platform native UI', '----NN'],
@@ -278,7 +292,7 @@ const capCell = (c) => [c === 'N' ? tx('p', 'Native', T.body) : tx('p', c === 'P
 const capabilities = () =>
   section([
     h2('What each one is built to do.'),
-    lead('From our reading of each project\'s public documentation in December 2026. Native: a central capability of the project. Partial: reached through an integration or more work of your own. –: not a primary capability. This compares architecture, not performance.', 720),
+    lead('From our reading of each project\'s public documentation in December 2026. Native: a central capability of the project. Partial: reached through an integration or more work of your own. –: not a primary capability. This compares architecture, not performance. Culm\'s generative UI is experimental.', 720),
     rtable(CAP_HEAD, CAPS.map(([name, v]) => [[tx('p', name, T.body)], ...[...v].map(capCell)]), { widths: [28, 12, 12, 12, 12, 12, 12] }),
   ])
 
