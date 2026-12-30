@@ -322,7 +322,7 @@ export const compare = () =>
       specs([
           ['Same assignment, different tools', 'Each builder was gpt-6.1-terra at low reasoning in Codex CLI 0.171.0 with host skills disabled. Each began with a blank home page, the same required copy and mail link, three ordered sections, system fonts and local artwork. Culm builders used the JSON MCP tools. Astro builders edited local Astro and CSS files.'],
           ['Checked in a real browser', 'Chromium verified the required visible copy, the working mail link, no horizontal scrolling, no blocked requests and no browser errors at desktop and phone width. Every site passed, and none was repaired by hand.'],
-          ['Lab results, not a ranking', 'Visitor timings are cold Chromium navigations over local HTTP with Brotli. The phone profile used 4× CPU slowdown and 150 ms latency. Short briefs are useful evidence, not a general framework ranking.'],
+          ['Lab results, not a ranking', 'We measured Astro on 26 November 2026 and Culm, with a newer version, on 5 December 2026. In the November run Culm took 68.3 s for a static site and 71.1 s for a motion site. Visitor timings are cold Chromium navigations over local HTTP with Brotli. The phone profile used 4× CPU slowdown and 150 ms latency. Short briefs are useful evidence, not a general framework ranking.'],
       ]),
       hrow([btn('Per-brief data on GitHub', GH + '/blob/main/docs/comparison/README.md', true), link('Back to Culm', '/', { size: 15 }), link('Method and records', GH + '/tree/main/docs/comparison', { size: 15 })], { gap: 28, wrap: true, align: 'center' }),
     ]),

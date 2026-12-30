@@ -17377,7 +17377,7 @@
                               "level": "p",
                               "runs": [
                                 {
-                                  "text": "Visitor timings are cold Chromium navigations over local HTTP with Brotli. The phone profile used 4× CPU slowdown and 150 ms latency. Short briefs are useful evidence, not a general framework ranking."
+                                  "text": "We measured Astro on 26 November 2026 and Culm, with a newer version, on 5 December 2026. In the November run Culm took 68.3 s for a static site and 71.1 s for a motion site. Visitor timings are cold Chromium navigations over local HTTP with Brotli. The phone profile used 4× CPU slowdown and 150 ms latency. Short briefs are useful evidence, not a general framework ranking."
                                 }
                               ]
                             },
