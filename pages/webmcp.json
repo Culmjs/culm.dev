@@ -4,7 +4,7 @@
   "title": "WebMCP declared tools",
   "slug": "/webmcp",
   "description": "Experimental: a Culm site declares which of its forms, live loads, clicks, links and island acts are tools for the browser's own agent.",
-  "image": "og.png",
+  "image": "social/webmcp.jpg",
   "jsonLd": {
     "@context": "https://schema.org",
     "@graph": [

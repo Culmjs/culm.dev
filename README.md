@@ -30,6 +30,7 @@ npm run build    # generates the pages, then writes the site to dist/
 | `scripts/features.mjs` | `/start` (the agent prompt, `AGENT_PROMPT`, also written into `llms.txt`), and one page per large feature: `/agents`, `/webmcp`, `/generative-ui`, `/reading`, `/motion`, `/trust`, and `FACTS`, every feature as concrete facts by area (a big value and a short label each), shown as tabs on the home page. |
 | `scripts/examples.json`, `scripts/examples.mjs` | The examples gallery (`/examples`) and its band on the home page: one entry per example, and the page made from them. |
 | `scripts/pictures.mjs` | Writes the 240, 360 and 640 px copies (also 960 and 1200 for the six large examples) of each `assets/examples/<name>.webp`. Needs `cwebp`; the copies are committed. |
+| `scripts/social.mjs` | Writes the share picture of each page, `assets/social/<page>.jpg` (1200×630), from the logo, the page's title and the two Culm posters. A new page needs a line in its `CARDS`; the pictures are committed. |
 | `scripts/publish.mjs` | Runs after `culm build`: lazy pictures with `srcset` and new-tab links to live examples. |
 | `scripts/flows.mjs` | The five data flows (authoring, WebMCP, generative UI, reading, hosting the MCP server), as data for `flow()`: each step names its actor and the payload that travels (a declaration, a call, a JSON line, a result). |
 | `scripts/seo.mjs` | After `culm build`: writes `robots.txt`, copies the phone icon to the site root and puts the agent prompt in `llms.txt`. Descriptions, share cards, structured data, `sitemap.xml` and `llms-full.txt` are Culm's own, from the page fields that `scripts/build-site.mjs` writes: a new page needs a line in its `DESCRIPTION` map. |
@@ -39,7 +40,7 @@ npm run build    # generates the pages, then writes the site to dist/
 | `scripts/css-budget.mjs` | Prints each page's CSS, HTML, element count and depth against Culm's ceilings. |
 | `pages/`, `data/`, `site.json` | Generated. Edit the scripts, then run `npm run gen`. |
 | `islands/copy.js`, `islands/copy.json` | The copy button on `/start`: an in-page island that puts the prompt on the clipboard. With scripts off, a link to `llms.txt` stays. |
-| `assets/`, `fonts/` | Images and the one web font. `og.png` (1200×630) and `apple-touch-icon.png` are copied from the brand kit. |
+| `assets/`, `fonts/` | Images and the one web font. `apple-touch-icon.png` is copied from the brand kit, and `og.png` stays for links shared before each page had a picture of its own. |
 | `.github/actions/culm` | The action that installs Culm, builds the site and uploads it for GitHub Pages. |
 
 Culm's CSS ceiling is 40,000 bytes a page by default. Every page of this site stays under 16,000 (`node scripts/css-budget.mjs`).

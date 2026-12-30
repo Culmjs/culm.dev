@@ -4,7 +4,7 @@
   "title": "Benchmarks and the full comparison",
   "slug": "/compare",
   "description": "Culm measured against Astro and the alternatives: agent sessions, output tokens, cost, phone paint, JavaScript, reading and generated UI, with records.",
-  "image": "og.png",
+  "image": "social/compare.jpg",
   "jsonLd": {
     "@context": "https://schema.org",
     "@graph": [

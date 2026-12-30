@@ -4,7 +4,7 @@
   "title": "Authoring with an agent",
   "slug": "/agents",
   "description": "A Culm site is one versioned JSON document. Agents change it over MCP; Culm checks every write and compiles static HTML and CSS.",
-  "image": "og.png",
+  "image": "social/agents.jpg",
   "jsonLd": {
     "@context": "https://schema.org",
     "@graph": [

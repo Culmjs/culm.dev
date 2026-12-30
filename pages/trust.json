@@ -4,7 +4,7 @@
   "title": "Safe output and trust",
   "slug": "/trust",
   "description": "Every byte of HTML through one writer and one escape, one Content Security Policy with script hashes, and the limits written down beside them.",
-  "image": "og.png",
+  "image": "social/trust.jpg",
   "jsonLd": {
     "@context": "https://schema.org",
     "@graph": [

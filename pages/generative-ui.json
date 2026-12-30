@@ -4,7 +4,7 @@
   "title": "Generative UI and surfaces",
   "slug": "/generative-ui",
   "description": "A product's model streams surface operations one line at a time. Culm checks each line, applies or refuses it, and returns a patch.",
-  "image": "og.png",
+  "image": "social/generative-ui.jpg",
   "jsonLd": {
     "@context": "https://schema.org",
     "@graph": [

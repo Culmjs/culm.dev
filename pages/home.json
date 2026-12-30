@@ -4,7 +4,7 @@
   "title": "The modern JS framework for the AI era",
   "slug": "/",
   "description": "Open-source JavaScript framework for websites an agent builds. Your agent edits one JSON document; Culm checks every change and compiles static HTML and CSS.",
-  "image": "og.png",
+  "image": "social/home.jpg",
   "jsonLd": {
     "@context": "https://schema.org",
     "@graph": [

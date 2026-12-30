@@ -4,7 +4,7 @@
   "title": "Markdown twins and llms.txt",
   "slug": "/reading",
   "description": "With one setting, Culm writes a Markdown twin beside every page, an llms.txt that lists them and an llms-full.txt that holds them, for readers that run no browser.",
-  "image": "og.png",
+  "image": "social/reading.jpg",
   "jsonLd": {
     "@context": "https://schema.org",
     "@graph": [

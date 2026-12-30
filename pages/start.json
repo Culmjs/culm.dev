@@ -4,7 +4,7 @@
   "title": "Get started with an agent",
   "slug": "/start",
   "description": "Paste one prompt into any coding agent: it creates a Culm site, connects Culm's MCP server, checks every page and builds static HTML and CSS.",
-  "image": "og.png",
+  "image": "social/start.jpg",
   "jsonLd": {
     "@context": "https://schema.org",
     "@graph": [

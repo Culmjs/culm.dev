@@ -51,7 +51,7 @@ const about = (p) => {
     { '@type': 'WebPage', '@id': at, url: at, name: p.title + ' · Culm', description: DESCRIPTION[p.slug], isPartOf: { '@id': WEBSITE['@id'] }, about: { '@id': CODE['@id'] } },
     { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Culm', item: ORIGIN + '/' }, { '@type': 'ListItem', position: 2, name: p.title, item: at }] },
   ]
-  return { description: DESCRIPTION[p.slug], image: p.slug === '/examples' ? 'examples-social.jpg' : 'og.png', jsonLd: { '@context': 'https://schema.org', '@graph': graph } }
+  return { description: DESCRIPTION[p.slug], image: p.slug === '/examples' ? 'examples-social.jpg' : `social/${p.slug.slice(1) || 'home'}.jpg`, jsonLd: { '@context': 'https://schema.org', '@graph': graph } }
 }
 
 // Core writes each <title> as `<page title> · Culm`, so no page title names Culm at its end.

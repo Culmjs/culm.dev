@@ -4,7 +4,7 @@
   "title": "Motion, GPU and graphics",
   "slug": "/motion",
   "description": "Motion is a checked field on the node: entrances, scroll tracks, pins, split text and pointer effects. CSS-only effects ship no timeline script.",
-  "image": "og.png",
+  "image": "social/motion.jpg",
   "jsonLd": {
     "@context": "https://schema.org",
     "@graph": [
